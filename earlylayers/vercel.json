@@ -1,0 +1,17 @@
+{
+  "routes": [
+    { "src": "/favicon.svg", "dest": "/favicon.svg" },
+    { "src": "/favicon.ico", "dest": "/favicon.ico" },
+    { "src": "/apple-touch-icon.png", "dest": "/apple-touch-icon.png" },
+    { "src": "/og.png", "dest": "/og.png" },
+    {
+      "src": "/.*",
+      "dest": "/maintenance.html",
+      "status": 503,
+      "headers": {
+        "Cache-Control": "no-store, max-age=0",
+        "Retry-After": "3600"
+      }
+    }
+  ]
+}

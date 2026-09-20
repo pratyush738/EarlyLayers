@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Under maintenance — EarlyLayers</title>
+  <meta name="description" content="EarlyLayers is temporarily offline for maintenance. Research records and daily notes will return shortly." />
+  <meta name="robots" content="noindex" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/x-icon" sizes="32x32" href="/favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,600;0,700;1,400&family=Public+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root{
+      --paper:#F0F1ED;
+      --ink:#15171A;
+      --indigo:#1B3557;
+      --vermilion:#C0301B;
+      --slate:#6E7580;
+      --rule:#D6D9D2;
+    }
+    *{box-sizing:border-box;}
+    body{
+      margin:0;
+      min-height:100vh;
+      display:flex;
+      flex-direction:column;
+      background:var(--paper);
+      color:var(--ink);
+      font-family:"Public Sans", system-ui, sans-serif;
+      font-size:17px;
+      line-height:1.62;
+      -webkit-font-smoothing:antialiased;
+    }
+    a{color:inherit;}
+    a:focus-visible{outline:2px solid var(--vermilion); outline-offset:3px;}
+    .wrap{width:100%; max-width:1080px; margin:0 auto; padding:0 28px;}
+    .mono{font-family:"IBM Plex Mono", ui-monospace, monospace; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; color:var(--slate);}
+    .masthead{border-bottom:1px solid var(--rule);}
+    .masthead-in{display:flex; align-items:center; padding-top:16px; padding-bottom:16px;}
+    .wordmark{font-family:"Spectral", Georgia, serif; font-weight:700; font-size:20px; letter-spacing:-0.015em; text-decoration:none; white-space:nowrap;}
+    .wordmark span{color:var(--vermilion);}
+    main{flex:1 0 auto; display:flex; align-items:center; padding:96px 0;}
+    .eyebrow{font-family:"IBM Plex Mono", monospace; font-size:12px; letter-spacing:0.14em; text-transform:uppercase; color:var(--indigo); margin:0 0 26px;}
+    h1{font-family:"Spectral", Georgia, serif; font-weight:600; font-size:clamp(32px,5vw,52px); line-height:1.14; letter-spacing:-0.02em; margin:0 0 28px; max-width:18ch;}
+    p.lede{max-width:60ch; font-size:18px; color:#33373D; margin:0 0 20px;}
+    p.detail{max-width:60ch; font-size:16px; color:#41454B; margin:0 0 34px;}
+    .contact{border-top:1px solid var(--rule); padding-top:22px; max-width:60ch;}
+    .contact a{color:var(--indigo); text-decoration-thickness:1px; text-underline-offset:3px;}
+    footer{border-top:1px solid var(--rule); padding:24px 0;}
+    footer p{margin:0 0 6px;}
+    @media (max-width:640px){ main{padding:64px 0;} }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap masthead-in">
+      <span class="wordmark">Early<span>Layers</span></span>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <p class="eyebrow">Status — temporarily offline</p>
+      <h1>The desk is down for maintenance.</h1>
+      <p class="lede">EarlyLayers is briefly offline while we work on the site. Nothing has been withdrawn — the research records and daily notes return with it.</p>
+      <p class="detail">Published records keep their URLs. Existing links will resolve again once the site is back.</p>
+      <div class="contact">
+        <p class="mono">In the meantime</p>
+        <p style="margin:8px 0 0;"><a href="mailto:research@earlylayers.xyz">research@earlylayers.xyz</a> · <a href="https://x.com/EarlyLayers">@EarlyLayers</a></p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p class="mono">EarlyLayers — Independent research, Asian onchain capital markets</p>
+      <p class="mono">Research is not investment advice</p>
+    </div>
+  </footer>
+</body>
+</html>
