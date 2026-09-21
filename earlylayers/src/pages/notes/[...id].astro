@@ -1,24 +1,30 @@
 ---
 import { getCollection, render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
+import { longDate, isoDate } from '../../lib/records';
 
 export async function getStaticPaths() {
   const entries = await getCollection('notes');
-  return entries.map(entry => ({ params: { id: entry.id }, props: { entry } }));
+  return entries.map((entry) => ({ params: { id: entry.id }, props: { entry } }));
 }
 
 const { entry } = Astro.props;
 const { Content } = await render(entry);
+const title = entry.data.title ?? 'Daily note';
+const firstPara = (entry.body ?? '').split(/\n\s*\n/).find((p) => p.trim()) ?? '';
+const description = firstPara.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/\s+/g, ' ').trim().slice(0, 200);
 ---
-<Base title={`${entry.data.title ?? 'Note'} — EarlyLayers`}>
-  <section class="article-head">
-    <div class="wrap">
-      <a class="back" href="/notes/">← All notes</a>
-      <p class="mono">{entry.data.date.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })}</p>
-      {entry.data.title ? <h1>{entry.data.title}</h1> : null}
-    </div>
-  </section>
-  <section class="band">
-    <div class="wrap"><div class="prose"><Content /></div></div>
-  </section>
+<Base title={`${title} — EarlyLayers daily note`} description={description} type="article" publishedTime={entry.data.date}>
+  <article>
+    <header class="record-head">
+      <div class="wrap">
+        <a class="back" href="/notes/">← All notes</a>
+        <p class="label">Daily note · <time datetime={isoDate(entry.data.date)}>{longDate(entry.data.date)}</time></p>
+        <h1>{title}</h1>
+      </div>
+    </header>
+    <section class="record-body">
+      <div class="wrap"><div class="prose"><Content /></div></div>
+    </section>
+  </article>
 </Base>
