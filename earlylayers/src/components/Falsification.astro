@@ -1,0 +1,13 @@
+---
+// Sits directly beneath the Position block: what would prove the position
+// wrong, and the date it settles on.
+import { longDate, isoDate } from '../lib/records';
+const { criteria, date } = Astro.props;
+---
+{(criteria || date) && (
+  <aside class="falsification" aria-label="Falsification">
+    <p class="f-label">Falsification</p>
+    {criteria && <p class="f-criteria">{criteria}</p>}
+    {date && <p class="f-date">Settles on <strong><time datetime={isoDate(date)}>{longDate(date)}</time></strong></p>}
+  </aside>
+)}

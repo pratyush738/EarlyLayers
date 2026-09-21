@@ -1,20 +1,26 @@
 ---
-import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
-import RecordCard from '../../components/RecordCard.astro';
-const research = (await getCollection('research')).sort((a, b) => a.data.record - b.data.record);
+import RecordRow from '../../components/RecordRow.astro';
+import { getRecords } from '../../lib/records';
+const records = await getRecords();
 ---
-<Base title="Research — EarlyLayers">
-  <section class="article-head">
+<Base
+  title="Research records — ELRM · EarlyLayers"
+  description="ELRM research records: dated, sourced and signed verdicts on Asian onchain capital markets — tokenized securities, settlement and stablecoin rails."
+>
+  <section class="page-head">
     <div class="wrap">
-      <p class="eyebrow">Research records</p>
-      <h1>Findings, then position.</h1>
-      <p class="hero-sub">Every record separates what the desk found from what one person concludes from it. Records in progress show their status openly rather than being hidden until publication.</p>
+      <p class="label">ELRM · Research</p>
+      <h1>Research records</h1>
+      <p class="lede">Every record ends in a dated, sourced and signed position — and states what would prove it wrong.</p>
     </div>
   </section>
-  <section class="band">
+  <section class="records-list">
     <div class="wrap">
-      {research.map(entry => <RecordCard entry={entry} />)}
+      <ul class="rows">
+        {records.map((r) => <RecordRow record={r} summary headingLevel={2} />)}
+      </ul>
+      <p class="aside-link"><a href="/notes/">Daily notes — the reading log these records are built from →</a></p>
     </div>
   </section>
 </Base>
