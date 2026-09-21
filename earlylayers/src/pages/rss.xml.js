@@ -22,7 +22,7 @@ export async function GET(context) {
 
   return rss({
     title: 'EarlyLayers',
-    description: 'An independent research desk covering onchain capital markets in Asia. Primary-source research for fund analysts and founders.',
+    description: 'EarlyLayers — independent research on Asian onchain capital markets. ELRM research records and daily notes.',
     site: context.site,
     items,
   });
