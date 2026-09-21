@@ -156,11 +156,11 @@ h3{font-size:22px; line-height:1.25; letter-spacing:-0.008em; margin:0 0 8px;}
 
 /* ---------- the house signature: Position block ---------- */
 .position{margin-top:26px; border-left:3px solid var(--violet); padding:4px 0 4px 22px;}
-.position-label{font-family:var(--mono); font-size:11.5px; font-weight:500; letter-spacing:0.14em; text-transform:uppercase; color:var(--violet); margin:0 0 12px;}
+.position .position-label{font-family:var(--mono); font-style:normal; font-size:11.5px; font-weight:500; letter-spacing:0.14em; text-transform:uppercase; line-height:1.4; color:var(--violet); margin:0 0 12px; max-width:none;}
 .position p{font-family:var(--serif); font-style:italic; font-weight:400; font-size:19px; line-height:1.55; margin:0 0 14px; max-width:62ch; color:var(--ink);}
 .position .sig{font-family:var(--mono); font-style:normal; font-size:12px; letter-spacing:0.08em; color:var(--slate); margin-top:6px;}
 .position.pending{border-left-color:var(--rule);}
-.position.pending .position-label{color:var(--slate);}
+.position.pending .position-label{color:var(--slate); font-family:var(--mono); font-size:11.5px;}
 .position.pending p{font-family:var(--sans); font-style:normal; font-size:15.5px; color:var(--slate);}
 
 /* ---------- Falsification block ---------- */
@@ -249,3 +249,15 @@ h3{font-size:22px; line-height:1.25; letter-spacing:-0.008em; margin:0 0 8px;}
 .records-list{padding:0 0 88px;}
 .verdict{margin-top:48px; max-width:var(--measure);}
 .record-body{padding-bottom:96px;}
+
+/* ---------- home: latest verdict ---------- */
+.latest{margin-bottom:56px;}
+.latest .mono{margin:0 0 10px;}
+.latest-title{font-size:clamp(24px,2.8vw,30px); line-height:1.2; margin:0 0 4px; max-width:28ch;}
+.latest-title a{color:var(--ink); text-decoration:none;}
+.latest-title a:hover{text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:4px;}
+.latest-meta{display:flex; flex-wrap:wrap; gap:8px 26px; margin:22px 0 0; font-family:var(--mono); font-size:12.5px; letter-spacing:0.04em; color:var(--slate);}
+.latest-meta strong{color:var(--ink); font-weight:500;}
+.subhead{font-family:var(--mono); font-size:12.5px; font-weight:500; letter-spacing:0.12em; text-transform:uppercase; margin:0 0 12px;}
+h4.row-title{font-size:clamp(18px,2vw,20px);}
+.page-tail{height:72px;}

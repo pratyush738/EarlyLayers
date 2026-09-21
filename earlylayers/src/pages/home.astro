@@ -1,0 +1,95 @@
+---
+import Base from '../layouts/Base.astro';
+import PositionBlock from '../components/PositionBlock.astro';
+import RecordRow from '../components/RecordRow.astro';
+import StatusBadge from '../components/StatusBadge.astro';
+import Subscribe from '../components/Subscribe.astro';
+import { getRecords, isPublished, recordNo, recordUrl, longDate, isoDate } from '../lib/records';
+
+const records = await getRecords();
+const latest = records.find((r) => isPublished(r.entry));
+const recent = records.slice(0, 5);
+---
+<Base
+  title="EarlyLayers — Research that checks what onchain capital markets claim to fix"
+  description="EarlyLayers is an independent research institution on Asian onchain capital markets. ELRM publishes dated, sourced and signed verdicts, each stating what would prove it wrong."
+>
+  <section class="hero" slot="hero">
+    <div class="wrap">
+      <p class="label">Independent institution · Asian onchain capital markets</p>
+      <h1>Research that checks what onchain capital markets claim to fix.</h1>
+      <p class="sub">ELRM publishes dated, sourced and signed verdicts on Asian onchain capital markets — each one stating what would prove it wrong.</p>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="deliver-h">
+    <div class="wrap split">
+      <div class="split-label">
+        <p class="label">Section 01 · What we deliver</p>
+        <h2 id="deliver-h">Verdicts, not commentary</h2>
+      </div>
+      <div class="body-copy">
+        <p class="lede">EarlyLayers reads the primary record — filings, disclosures, governance records, and Japanese- and Korean-language releases — on the day it publishes, and tests what onchain capital-market projects announce against what they have actually built.</p>
+        <p>Through ELRM, every record ends in a position: dated, sourced, signed by name, with the evidence that would prove it wrong and the date on which it settles. Corrections are published in place and linked both ways. EarlyLayers takes no payment from the entities it covers.</p>
+        <ul class="deliver">
+          <li>
+            <span class="name">ELRM</span>
+            <p class="what">Research records and signed verdicts on Asian onchain capital markets</p>
+            <StatusBadge tone="live" label="Live" />
+          </li>
+          <li>
+            <span class="name">More to come</span>
+            <p class="what">Further work is in development and will be announced when it is ready</p>
+            <StatusBadge tone="revised" label="Coming soon" />
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="verdict-h">
+    <div class="wrap split">
+      <div class="split-label">
+        <p class="label">Section 02 · ELRM</p>
+        <h2 id="verdict-h">Latest verdict</h2>
+      </div>
+      <div>
+        {latest && (
+          <div class="latest">
+            <p class="mono">Record {recordNo(latest.entry.data.record)} · <time datetime={isoDate(latest.entry.data.date)}>{longDate(latest.entry.data.date)}</time></p>
+            <h3 class="latest-title"><a href={recordUrl(latest.entry)}>{latest.entry.data.title}</a></h3>
+            <PositionBlock position={latest.entry.data.position} date={latest.entry.data.date} />
+            <p class="latest-meta">
+              {latest.entry.data.falsification_date && (
+                <span>Settles on <strong><time datetime={isoDate(latest.entry.data.falsification_date)}>{longDate(latest.entry.data.falsification_date)}</time></strong></span>
+              )}
+              {latest.corrects && (
+                <span>Corrects <a href={recordUrl(latest.corrects)}>Record {recordNo(latest.corrects.data.record)}</a></span>
+              )}
+              <span><a href={recordUrl(latest.entry)}>Read the record →</a></span>
+            </p>
+          </div>
+        )}
+
+        <h3 class="subhead">All records</h3>
+        <ul class="rows">
+          {recent.map((r) => <RecordRow record={r} relations={false} headingLevel={4} />)}
+        </ul>
+        <p class="aside-link"><a href="/research/">All research records →</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="subscribe-h">
+    <div class="wrap split">
+      <div class="split-label">
+        <p class="label">Section 03</p>
+        <h2 id="subscribe-h">Subscribe</h2>
+      </div>
+      <div>
+        <p class="lede">Every ELRM record and daily note, sent when it publishes.</p>
+        <Subscribe id="home-subscribe-email" />
+      </div>
+    </div>
+  </section>
+</Base>
