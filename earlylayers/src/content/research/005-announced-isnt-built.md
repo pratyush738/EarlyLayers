@@ -6,6 +6,13 @@ date: 2026-08-04
 status: published
 sources: 9
 summary: "Record 004 described SBI's tokenization activity as a vertically integrated approach. The documentary record as of July 2026 supported less: a small operating security-token market, a proof-of-concept L1, a live yen stablecoin whose settlement role had been tested only with a stand-in token on testnet, and a partnership announced in aspirational language. This record revises the characterization and documents how the desk came to publish it — the phrase was Startale's own, adopted without testing against the record. The revision is about our method as much as SBI's strategy."
+gaps: [5, 6]
+entities: [sbi-holdings, odx, ondo]
+position_short: "SBI distribution thesis holds; characterisation revised"
+position_status: held
+falsification_date: 2028-12-31
+falsification_criteria: "Verifiable evidence by 31 December 2028 that ODX/START, Strium, and JPYSC settlement operate in production on a shared issuance or settlement layer, with the Ondo channel distributing assets issued on it."
+supersedes: 004-sbi-distribution-thesis
 position: |
   1. What stands. The Record 004 position and its 31 December 2028 criteria — regulated issuance, institutional customers, measurable adoption — are unchanged. Nothing in this record tested them. The revision is to the description, not the position.
 
