@@ -261,3 +261,34 @@ h3{font-size:22px; line-height:1.25; letter-spacing:-0.008em; margin:0 0 8px;}
 .subhead{font-family:var(--mono); font-size:12.5px; font-weight:500; letter-spacing:0.12em; text-transform:uppercase; margin:0 0 12px;}
 h4.row-title{font-size:clamp(18px,2vw,20px);}
 .page-tail{height:72px;}
+
+/* ---------- entry page ---------- */
+.entry{min-height:100vh; min-height:100svh; display:flex; flex-direction:column; align-items:center; padding:28px 28px 24px; text-align:center;}
+.entry-domain{margin:0; font-family:var(--mono); font-size:12.5px; letter-spacing:0.18em; text-transform:uppercase; color:var(--sky);}
+.entry-center{flex:1 0 auto; display:flex; flex-direction:column; align-items:center; justify-content:center; padding:36px 0; width:100%; max-width:860px;}
+.entry-lockup{display:flex; align-items:center; gap:26px; text-align:left;}
+.entry-mark{width:120px; height:120px; flex-shrink:0;}
+.entry-word{margin:0; font-size:76px; line-height:1; color:#fff;}
+.entry-word .wordmark{display:block;}
+.entry-tagline{margin:12px 0 0; font-family:var(--serif); font-style:italic; font-size:21px; color:var(--sky);}
+.entry-brief{font-family:var(--serif); font-size:21px; line-height:1.55; color:var(--on-navy-soft); max-width:60ch; margin:40px 0 0;}
+.entry-actions{display:flex; flex-wrap:wrap; justify-content:center; gap:12px; margin-top:34px;}
+.entry-handles{margin-top:30px; color:var(--on-navy);}
+.entry-handles .handles{justify-content:center;}
+.entry-legal{margin:0; max-width:92ch; font-family:var(--mono); font-size:11.5px; line-height:1.6; letter-spacing:0.02em; color:var(--on-navy-muted);}
+.legal-short{display:none;}
+@media (max-width:640px){
+  .entry{padding:20px 20px 18px;}
+  .entry-center{padding:22px 0;}
+  .entry-lockup{flex-direction:column; gap:16px; text-align:center;}
+  .entry-mark{width:88px; height:88px;}
+  .entry-word{font-size:42px;}
+  .entry-tagline{font-size:17px; margin-top:8px;}
+  .entry-brief{font-size:16.5px; margin-top:24px;}
+  .entry-actions{margin-top:24px; width:100%;}
+  .entry-actions .btn{flex:1 1 100%;}
+  .entry-handles{margin-top:22px;}
+  .entry-handles .handles{gap:8px 20px;}
+  .legal-long{display:none;}
+  .legal-short{display:inline;}
+}
