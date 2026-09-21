@@ -1,0 +1,24 @@
+---
+// Social and contact handles with inline stroke icons. No icon library.
+const { label = 'EarlyLayers contacts', short = false } = Astro.props;
+---
+<ul class="handles" aria-label={label}>
+  <li>
+    <a href="https://x.com/EarlyLayers" rel="me">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h4.2L20 20h-4.2z"/><path d="M19.5 4 13.4 10.9M4.5 20l6.1-6.9"/></svg>
+      <span>@EarlyLayers<span class="sr-only"> on X</span></span>
+    </a>
+  </li>
+  <li>
+    <a href="mailto:research@earlylayers.xyz">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg>
+      <span>{short ? 'Email' : 'research@earlylayers.xyz'}</span>
+    </a>
+  </li>
+  <li>
+    <a href="/subscribe/">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="1.5"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>
+      <span>Newsletter</span>
+    </a>
+  </li>
+</ul>

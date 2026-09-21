@@ -1,15 +1,23 @@
 ---
 import '../styles/global.css';
-const { title, description = "An independent research desk covering onchain capital markets in Asia. Primary-source research for fund analysts and founders." } = Astro.props;
-const path = Astro.url.pathname;
-const ogImage = new URL('/og.png', Astro.site);
-const nav = [
-  { href: '/research', label: 'Research' },
-  { href: '/notes', label: 'Daily notes' },
-  { href: '/about', label: 'About' },
-  { href: '/#standards', label: 'Standards' },
-  { href: '/#subscribe', label: 'Subscribe' },
-];
+import SiteHeader from '../components/SiteHeader.astro';
+import SiteFooter from '../components/SiteFooter.astro';
+import { BRIEF, SITE_NAME } from '../lib/site';
+
+const {
+  title,
+  description = BRIEF,
+  image = '/og.png',
+  imageAlt = 'EarlyLayers — independent research on Asian onchain capital markets',
+  type = 'website',
+  publishedTime,
+  modifiedTime,
+  chrome = 'full', // 'full' = navy header + footer; 'none' = entry page
+} = Astro.props;
+
+const canonical = new URL(Astro.url.pathname, Astro.site).href;
+const ogImage = new URL(image, Astro.site).href;
+const iso = (d) => (d ? new Date(d).toISOString() : undefined);
 ---
 <!DOCTYPE html>
 <html lang="en">
@@ -18,45 +26,52 @@ const nav = [
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>{title}</title>
   <meta name="description" content={description} />
+  <link rel="canonical" href={canonical} />
+  <meta name="theme-color" content="#0B0F2E" />
+
+  <meta property="og:site_name" content={SITE_NAME} />
   <meta property="og:title" content={title} />
   <meta property="og:description" content={description} />
-  <meta property="og:type" content="website" />
+  <meta property="og:type" content={type} />
+  <meta property="og:url" content={canonical} />
   <meta property="og:image" content={ogImage} />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content={imageAlt} />
+  {type === 'article' && publishedTime && <meta property="article:published_time" content={iso(publishedTime)} />}
+  {type === 'article' && modifiedTime && <meta property="article:modified_time" content={iso(modifiedTime)} />}
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:image" content={ogImage} />
   <meta name="twitter:site" content="@EarlyLayers" />
   <meta name="twitter:creator" content="@EarlyLayers" />
+  <meta name="twitter:title" content={title} />
+  <meta name="twitter:description" content={description} />
+  <meta name="twitter:image" content={ogImage} />
+  <meta name="twitter:image:alt" content={imageAlt} />
+
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="icon" type="image/x-icon" sizes="32x32" href="/favicon.ico" />
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
   <link rel="sitemap" href="/sitemap-index.xml" />
   <link rel="alternate" type="application/rss+xml" title="EarlyLayers" href="/rss.xml" />
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,600;0,700;1,400&family=Public+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Manrope:wght@800&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <slot name="head" />
 </head>
 <body>
-  <header class="masthead">
-    <div class="wrap masthead-in">
-      <a class="wordmark" href="/">Early<span>Layers</span></a>
-      <nav aria-label="Primary">
-        {nav.map(item => (
-          <a href={item.href} aria-current={path.startsWith(item.href) && item.href !== '/' ? 'page' : undefined}>{item.label}</a>
-        ))}
-      </nav>
-    </div>
-  </header>
-
-  <main>
+  {chrome === 'full' ? (
+    <>
+      <a class="skip" href="#main">Skip to content</a>
+      <div class="band-navy top-band">
+        <SiteHeader />
+        <slot name="hero" />
+      </div>
+      <main id="main"><slot /></main>
+      <SiteFooter />
+    </>
+  ) : (
     <slot />
-  </main>
-
-  <footer>
-    <div class="wrap foot-in">
-      <p class="mono">EarlyLayers — Independent research, Asian onchain capital markets</p>
-      <p class="mono"><a href="/disclosure/">Disclosure</a> · <a href="/rss.xml">RSS</a> · <a href="https://x.com/EarlyLayers">X</a> · <a href="mailto:research@earlylayers.xyz">research@earlylayers.xyz</a></p>
-      <p class="mono">Research is not investment advice</p>
-    </div>
-  </footer>
+  )}
 </body>
 </html>

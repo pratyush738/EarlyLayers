@@ -1,0 +1,6 @@
+---
+// Solid-fill status badge. Colour carries meaning only:
+// live = royal, revised/pending = amber, missed = vermilion, neutral = grey.
+const { tone = 'neutral', label } = Astro.props;
+---
+<span class={`badge ${tone}`}>{label}</span>

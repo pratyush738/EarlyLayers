@@ -1,0 +1,5 @@
+---
+// Manrope 800 — used for the EarlyLayers wordmark only.
+const { size, class: className } = Astro.props;
+---
+<span class:list={['wordmark', className]} style={size ? `font-size:${size}` : undefined}>EarlyLayers</span>

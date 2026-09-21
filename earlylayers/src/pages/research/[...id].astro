@@ -1,7 +1,7 @@
 ---
 import { getCollection, render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
-import Position from '../../components/Position.astro';
+import Position from '../../components/PositionBlock.astro';
 
 export async function getStaticPaths() {
   const entries = await getCollection('research', e => e.data.status === 'published');
