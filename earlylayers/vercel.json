@@ -2,8 +2,20 @@
   "redirects": [
     { "source": "/about", "destination": "/home/", "statusCode": 301 },
     { "source": "/about/", "destination": "/home/", "statusCode": 301 },
-    { "source": "/disclosure", "destination": "/home/", "statusCode": 301 },
-    { "source": "/disclosure/", "destination": "/home/", "statusCode": 301 },
+    { "source": "/notes", "destination": "/research/", "statusCode": 301 },
+    { "source": "/notes/", "destination": "/research/", "statusCode": 301 },
+    { "source": "/notes/:slug*", "destination": "/research/", "statusCode": 301 },
     { "source": "/sitemap.xml", "destination": "/sitemap-index.xml", "statusCode": 301 }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+        { "key": "X-Frame-Options", "value": "DENY" },
+        { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=()" }
+      ]
+    }
   ]
 }
