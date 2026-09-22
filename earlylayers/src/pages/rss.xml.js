@@ -25,5 +25,7 @@ export async function GET(context) {
     description: 'EarlyLayers — independent research on Asian onchain capital markets. ELRM research records and daily notes.',
     site: context.site,
     items,
+    xmlns: { atom: 'http://www.w3.org/2005/Atom' },
+    customData: `<atom:link href="${new URL('/rss.xml', context.site)}" rel="self" type="application/rss+xml" />`,
   });
 }
