@@ -1,0 +1,27 @@
+---
+import LogoMark from './LogoMark.astro';
+import Wordmark from './Wordmark.astro';
+import Handles from './Handles.astro';
+import { LEGAL_NOTICE } from '../lib/site';
+---
+<footer class="site-footer band-navy">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="/" aria-label="EarlyLayers — entry page">
+          <LogoMark size={34} />
+          <Wordmark />
+        </a>
+        <p class="tagline">Position Early. Think Long-Term.</p>
+      </div>
+      <div>
+        <Handles label="Contact EarlyLayers" />
+        <p class="legal">{LEGAL_NOTICE}</p>
+      </div>
+    </div>
+    <div class="foot-base">
+      <p>EarlyLayers · ELRM — EarlyLayers Research &amp; Management</p>
+      <p><a href="/research/">Research</a> · <a href="/notes/">Notes</a> · <a href="/rss.xml">RSS</a></p>
+    </div>
+  </div>
+</footer>

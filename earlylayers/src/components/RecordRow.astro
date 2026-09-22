@@ -1,0 +1,27 @@
+---
+// One record in a list: number, title, date, status — plus, optionally, the
+// one-line summary and correction relations.
+import StatusBadge from './StatusBadge.astro';
+import { recordNo, recordUrl, isPublished, oneLine, listDate, isoDate, STATUS } from '../lib/records';
+
+const { record, summary = false, relations = true, headingLevel = 3 } = Astro.props;
+const { entry, corrects, correctedBy } = record;
+const d = entry.data;
+const live = isPublished(entry);
+const st = STATUS[d.status];
+const H = `h${Math.min(Math.max(headingLevel, 2), 6)}`; // h2–h6, as the caller's outline needs
+const refLink = (r) => (isPublished(r) ? `<a href="${recordUrl(r)}">Record ${recordNo(r.data.record)}</a>` : `Record ${recordNo(r.data.record)}`);
+---
+<li class="row">
+  <span class="row-no">Record {recordNo(d.record)}</span>
+  <div class="row-body">
+    <H class="row-title">{live ? <a href={recordUrl(entry)}>{d.title}</a> : d.title}</H>
+    {summary && <p class="row-summary">{oneLine(entry)}</p>}
+    {relations && corrects && <p class="row-rel">Corrects <Fragment set:html={refLink(corrects)} /></p>}
+    {relations && correctedBy && <p class="row-rel">Corrected by <Fragment set:html={refLink(correctedBy)} /></p>}
+  </div>
+  <div class="row-meta">
+    <span class="row-date">{live ? <time datetime={isoDate(d.date)}>{listDate(entry)}</time> : listDate(entry)}</span>
+    <StatusBadge tone={st.tone} label={st.label} />
+  </div>
+</li>

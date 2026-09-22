@@ -1,0 +1,11 @@
+---
+// The "layers wipe": three full-screen panels in the logo colours.
+// mode="in"  — entry page: parked below the viewport, sweeps in on Enter.
+// mode="out" — home page: shown only on arrival from Enter, sweeps away upward.
+const { mode = 'in' } = Astro.props;
+---
+<div class={mode === 'out' ? 'el-wipe is-out' : 'el-wipe is-parked'} aria-hidden="true" data-el-wipe>
+  <div style="background:#7FC4F2"></div>
+  <div style="background:#2F4FD8"></div>
+  <div style="background:#6A3FD8"></div>
+</div>

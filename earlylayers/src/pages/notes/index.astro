@@ -1,29 +1,34 @@
 ---
 import { getCollection, render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
+import { longDate, isoDate } from '../../lib/records';
 const notes = (await getCollection('notes')).sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
-const rendered = await Promise.all(notes.map(async n => ({ note: n, Content: (await render(n)).Content })));
+const rendered = await Promise.all(notes.map(async (n) => ({ note: n, Content: (await render(n)).Content })));
 ---
-<Base title="Daily notes — EarlyLayers">
-  <section class="article-head">
+<Base
+  title="Daily notes — EarlyLayers"
+  description="The EarlyLayers reading log: one observation a day from the primary record on Asian onchain capital markets. The notes accumulate into ELRM research records."
+>
+  <section class="page-head">
     <div class="wrap">
-      <p class="eyebrow">Daily notes</p>
+      <p class="label">EarlyLayers · Daily notes</p>
       <h1>The reading log, made public.</h1>
-      <p class="hero-sub">One observation a day. Not news — the thing in the document that hasn't been picked up yet. These accumulate into the research records.</p>
+      <p class="lede">One observation a day. Not news — the thing in the document that hasn't been picked up yet. These accumulate into the ELRM research records.</p>
     </div>
   </section>
-  <section class="band">
+  <section class="records-list">
     <div class="wrap">
-      <div class="notes">
+      <ol class="notes" reversed>
         {rendered.map(({ note, Content }) => (
-          <div class="note">
-            <time datetime={note.data.date.toISOString().slice(0,10)}>
-              {note.data.date.toLocaleDateString('en-GB', { day: '2-digit', month: 'short', year: 'numeric' })}
-            </time>
-            <div class="note-body"><Content /></div>
-          </div>
+          <li class="note">
+            <time datetime={isoDate(note.data.date)}>{longDate(note.data.date)}</time>
+            <div class="note-body">
+              {note.data.title && <h2 class="note-title"><a href={`/notes/${note.id}/`}>{note.data.title}</a></h2>}
+              <Content />
+            </div>
+          </li>
         ))}
-      </div>
+      </ol>
     </div>
   </section>
 </Base>

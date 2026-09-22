@@ -6,6 +6,13 @@ date: 2026-07-29
 status: published
 sources: 2
 summary: "SBI Group's approximately US$50 million investment in Startale Group changes the nature of the relationship. What was a distribution partnership around tokenized securities infrastructure now spans issuance, settlement, and distribution — with SBI holding direct economic exposure to the infrastructure it intends to distribute."
+entities: [sbi-holdings, startale]
+position_status: held
+falsification_date: 2028-12-31
+falsification_criteria: "By 31 December 2028, I would expect to see regulated issuance, institutional customers, or measurable product adoption that demonstrates the investment has translated into commercial execution. If those signals fail to emerge — or if competing platforms achieve comparable distribution without similar ownership structures — then the case for vertical integration weakens significantly."
+corrected_by: 005-announced-isnt-built
+# TODO(Pratyush): position_short — the one-line verdict shown in record lists (falls back to the summary's first sentence).
+# TODO(Pratyush): gaps — which of the ten structural gaps this record addresses.
 position: |
   The SBI investment makes the distribution thesis materially more credible.
 

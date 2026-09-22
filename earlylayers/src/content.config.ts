@@ -1,18 +1,39 @@
-import { defineCollection, z } from 'astro:content';
+import { defineCollection, reference, z } from 'astro:content';
 import { glob } from 'astro/loaders';
 
 const research = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/research' }),
-  schema: z.object({
-    record: z.number(),                    // 1, 2, 3 — the record number
-    title: z.string(),
-    subject: z.string(),                   // entity or theme under examination
-    date: z.coerce.date(),
-    status: z.enum(['published', 'drafting', 'research']),
-    summary: z.string(),                   // one-paragraph findings summary for the index
-    sources: z.number().optional(),        // count of primary sources read
-    position: z.string().optional(),       // your thesis. Omit while status is not published.
-  }),
+  schema: z
+    .object({
+      record: z.number().int().positive(),   // 1, 2, 3 — displayed as "Record 001"
+      title: z.string(),
+      subject: z.string(),                   // entity or theme under examination
+      date: z.coerce.date(),
+      status: z.enum(['published', 'drafting', 'research']),
+      summary: z.string(),                   // one-paragraph findings summary
+      sources: z.number().optional(),        // count of primary sources read
+      position: z.string().optional(),       // your thesis. Omit while status is not published.
+
+      // --- v2 extensions. All optional: existing records validate without them. ---
+      gaps: z.array(z.number().int().min(1).max(10)).optional(),   // which of the ten structural gaps; stored, not rendered yet
+      entities: z.array(z.string()).optional(),                     // slugs or names, shown in the metadata strip
+      position_short: z.string().optional(),                        // one-line verdict for lists
+      falsification_date: z.coerce.date().optional(),               // the date the position settles on
+      falsification_criteria: z.string().optional(),                // what would prove the position wrong
+      position_status: z.enum(['open', 'held', 'revised', 'falsified', 'vindicated']).optional(),
+      supersedes: reference('research').nullable().optional(),      // a record this one corrects
+      corrected_by: reference('research').nullable().optional(),    // a later record that corrects this one
+    })
+    .superRefine((d, ctx) => {
+      // The house rule: nothing publishes without a signed position.
+      if (d.status === 'published' && !d.position?.trim()) {
+        ctx.addIssue({
+          code: z.ZodIssueCode.custom,
+          path: ['position'],
+          message: 'A record with status: published must carry a signed position. Add `position:` or set status back to drafting.',
+        });
+      }
+    }),
 });
 
 const notes = defineCollection({

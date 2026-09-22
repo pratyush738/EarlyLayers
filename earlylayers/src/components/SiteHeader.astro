@@ -1,0 +1,19 @@
+---
+import LogoMark from './LogoMark.astro';
+import Wordmark from './Wordmark.astro';
+const path = Astro.url.pathname;
+const current = (href) => (path.startsWith(href) ? 'page' : undefined);
+---
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="brand" href="/" aria-label="EarlyLayers — entry page">
+      <LogoMark size={30} />
+      <Wordmark />
+    </a>
+    <nav class="site-nav" aria-label="Primary">
+      <a class="nav-text" href="/research/" aria-current={current('/research')}>Research</a>
+      <a class="nav-text" href="https://x.com/EarlyLayers">X</a>
+      <a class="btn" href="/subscribe/" aria-current={current('/subscribe')}>Subscribe</a>
+    </nav>
+  </div>
+</header>

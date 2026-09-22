@@ -1,38 +1,72 @@
 ---
-import { getCollection, render } from 'astro:content';
+import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
-import Position from '../../components/Position.astro';
+import PositionBlock from '../../components/PositionBlock.astro';
+import Falsification from '../../components/Falsification.astro';
+import StatusBadge from '../../components/StatusBadge.astro';
+import {
+  getRecords, isPublished, recordNo, recordUrl, longDate, isoDate, entityName, STATUS, POSITION_STATUS,
+} from '../../lib/records';
 
 export async function getStaticPaths() {
-  const entries = await getCollection('research', e => e.data.status === 'published');
-  return entries.map(entry => ({ params: { id: entry.id }, props: { entry } }));
+  const records = await getRecords();
+  return records
+    .filter((r) => isPublished(r.entry))
+    .map((r) => ({ params: { id: r.entry.id }, props: r }));
 }
 
-const { entry } = Astro.props;
+const { entry, corrects, correctedBy } = Astro.props;
 const { Content } = await render(entry);
 const d = entry.data;
-const num = String(d.record).padStart(3, '0');
+const num = recordNo(d.record);
+const st = STATUS[d.status];
+const ps = d.position_status ? POSITION_STATUS[d.position_status] : null;
 ---
-<Base title={`${d.title} — EarlyLayers`} description={d.summary}>
+<Base
+  title={`${d.title} — ELRM Record ${num}`}
+  description={d.position_short ? `${d.position_short}. ${d.summary}` : d.summary}
+  type="article"
+  publishedTime={d.date}
+>
   <article>
-    <section class="article-head">
+    <header class="record-head">
       <div class="wrap">
         <a class="back" href="/research/">← All records</a>
-        <p class="subject">Record {num} · Subject — {d.subject}</p>
+
+        {correctedBy && isPublished(correctedBy) && (
+          <div class="notice" role="note">
+            <p class="n-label">Correction</p>
+            <p>Record {recordNo(correctedBy.data.record)}, <a href={recordUrl(correctedBy)}>“{correctedBy.data.title}”</a>, corrects this record. This record is kept as published, with its updates.</p>
+          </div>
+        )}
+        {corrects && (
+          <div class="notice" role="note">
+            <p class="n-label">Correction</p>
+            <p>This record corrects Record {recordNo(corrects.data.record)}, <a href={recordUrl(corrects)}>“{corrects.data.title}”</a>.</p>
+          </div>
+        )}
+
+        <p class="label">ELRM · Record {num}</p>
         <h1>{d.title}</h1>
-        <div class="meta-row">
-          <span class="mono">{d.date.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })}</span>
-          {d.sources ? <span class="mono">{d.sources} primary sources</span> : null}
+        <p class="subject">{d.subject}</p>
+
+        <div class="meta-strip">
+          <span><span class="k">Published</span><time datetime={isoDate(d.date)}>{longDate(d.date)}</time></span>
+          <span><span class="k">Status</span><StatusBadge tone={st.tone} label={st.label} /></span>
+          {ps && <span><span class="k">Position</span><StatusBadge tone={ps.tone} label={ps.label} /></span>}
+          {d.sources ? <span>{d.sources} primary sources</span> : null}
+          {d.entities?.length ? <span><span class="k">Entities</span>{d.entities.map(entityName).join(' · ')}</span> : null}
         </div>
       </div>
-    </section>
+    </header>
 
-    <section>
+    <section class="record-body">
       <div class="wrap">
-        <p class="section-label">Findings</p>
+        <p class="label findings-label">Findings</p>
         <div class="prose"><Content /></div>
-        <div style="max-width:var(--measure); margin-top:44px;">
-          <Position position={d.position} date={d.date} />
+        <div class="verdict">
+          <PositionBlock position={d.position} date={d.date} />
+          <Falsification criteria={d.falsification_criteria} date={d.falsification_date} />
         </div>
       </div>
     </section>
