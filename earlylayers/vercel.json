@@ -4,7 +4,7 @@
     { "source": "/about/", "destination": "/home/", "statusCode": 301 },
     { "source": "/notes", "destination": "/research/", "statusCode": 301 },
     { "source": "/notes/", "destination": "/research/", "statusCode": 301 },
-    { "source": "/notes/:slug*", "destination": "/research/", "statusCode": 301 },
+    { "source": "/notes/:path(.*)", "destination": "/research/", "statusCode": 301 },
     { "source": "/sitemap.xml", "destination": "/sitemap-index.xml", "statusCode": 301 }
   ],
   "headers": [
