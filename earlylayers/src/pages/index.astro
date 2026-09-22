@@ -13,7 +13,7 @@ import { BRIEF, LEGAL_NOTICE, LEGAL_NOTICE_SHORT, TAGLINE } from '../lib/site';
     // The pre-v2 home page lived at / and was shared with section anchors.
     // Fragments never reach the server, so they can't be 301'd — map them here.
     (function () {
-      var map = { '#subscribe': '/subscribe/', '#research': '/research/', '#notes': '/research/', '#standards': '/home/' };
+      var map = { '#subscribe': '/subscribe/', '#research': '/research/', '#notes': '/notes/', '#standards': '/home/' };
       var to = map[location.hash];
       if (to) location.replace(to);
     })();
