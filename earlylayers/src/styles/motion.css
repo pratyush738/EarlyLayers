@@ -1,0 +1,87 @@
+/* Entry motion (addendum §3–§5). CSS keyframes only; transform, opacity and
+   clip-path only, so nothing shifts layout. Every animated element's resting
+   style is its final state: if animation never runs, the page is correct. */
+
+/* Polygons are written out literally: custom properties don't interpolate
+   inside @keyframes in every browser. Each diamond and its logo layer have
+   six points in the same order; the bottom rhombus is padded with edge
+   midpoints to match. */
+@keyframes elIn     { from { opacity: 0; transform: translateY(-18%); } to { opacity: 1; transform: none; } }
+@keyframes elMorphT { from { clip-path: polygon(14% 37%, 50% 25%, 86% 37%, 68% 43%, 50% 49%, 14% 37%); }
+                      to   { clip-path: polygon(4% 27.6%, 59.3% 8%, 96% 22.1%, 80% 40%, 59.3% 32.3%, 4% 51.9%); } }
+@keyframes elMorphM { from { clip-path: polygon(14% 50%, 50% 38%, 86% 50%, 68% 56%, 50% 62%, 14% 50%); }
+                      to   { clip-path: polygon(4% 57.9%, 59.3% 38.3%, 96% 52.4%, 80% 70.3%, 59.3% 62.6%, 4% 82.2%); } }
+@keyframes elMorphB { from { clip-path: polygon(14% 63%, 50% 51%, 86% 63%, 68% 69%, 50% 75%, 32% 69%); }
+                      to   { clip-path: polygon(4% 88.6%, 59.3% 68.1%, 96% 82.6%, 77.6% 90.3%, 59.3% 98%, 31.6% 93.3%); } }
+@keyframes elSlide  { from { transform: translateX(var(--el-slide, 255px)); } to { transform: none; } }
+@keyframes elRise   { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+@keyframes elFade   { from { opacity: 0; } to { opacity: 1; } }
+
+/* ---------- the animated mark (entry page only) ---------- */
+.el-mark  { position: relative; flex-shrink: 0; width: 120px; height: 120px; }
+.el-plate { position: absolute; inset: 0; }
+
+.el-t { background: linear-gradient(45deg, #3E7FE0 30%, #A8E4FA 85%);
+        clip-path: polygon(4% 27.6%, 59.3% 8%, 96% 22.1%, 80% 40%, 59.3% 32.3%, 4% 51.9%);
+        animation: elIn .5s cubic-bezier(.2,.7,.2,1) .34s both,
+                   elMorphT .85s cubic-bezier(.65,0,.35,1) .8s both; }
+.el-m { background: linear-gradient(45deg, #2A3CC6 35%, #5A93EC 80%);
+        clip-path: polygon(4% 57.9%, 59.3% 38.3%, 96% 52.4%, 80% 70.3%, 59.3% 62.6%, 4% 82.2%);
+        animation: elIn .5s cubic-bezier(.2,.7,.2,1) .2s both,
+                   elMorphM .85s cubic-bezier(.65,0,.35,1) .8s both; }
+.el-b { background: linear-gradient(45deg, #5A36D0 40%, #8F55EA 90%);
+        clip-path: polygon(4% 88.6%, 59.3% 68.1%, 96% 82.6%, 77.6% 90.3%, 59.3% 98%, 31.6% 93.3%);
+        animation: elIn .5s cubic-bezier(.2,.7,.2,1) .06s both,
+                   elMorphB .85s cubic-bezier(.65,0,.35,1) .8s both; }
+
+.el-slide { flex-shrink: 0; animation: elSlide .8s cubic-bezier(.65,0,.35,1) 1.45s both; }
+
+.el-lbl { animation: elFade .8s ease .1s both; }
+.el-r1  { animation: elRise .7s cubic-bezier(.2,.7,.2,1) 1.85s both; }  /* wordmark + tagline */
+.el-r2  { animation: elRise .7s cubic-bezier(.2,.7,.2,1) 1.95s both; }  /* brief */
+.el-r3  { animation: elRise .7s cubic-bezier(.2,.7,.2,1) 2.10s both; }  /* buttons */
+.el-r4  { animation: elRise .7s cubic-bezier(.2,.7,.2,1) 2.20s both; }  /* handles */
+.el-r6  { animation: elFade .8s ease 2.40s both; }                     /* legal line */
+
+@media (max-width: 640px) {
+  .el-mark { width: 92px; height: 92px; }
+  .el-slide { animation: none; }
+  .el-r1 { animation-delay: 1.50s; } .el-r2 { animation-delay: 1.60s; }
+  .el-r3 { animation-delay: 1.75s; } .el-r4 { animation-delay: 1.85s; }
+  .el-r6 { animation-delay: 2.05s; }
+}
+
+/* ---------- layers wipe: entry -> home ---------- */
+.el-wipe { position: fixed; inset: 0; z-index: 1000; pointer-events: none; overflow: hidden; }
+.el-wipe > div { position: absolute; inset: 0; transform: translateY(100%); }
+
+/* Entry page: parked below the viewport; sweeps in and holds on click.
+   visibility keeps the parked panels out of paint and hit-testing. */
+.el-wipe.is-parked { visibility: hidden; }
+@keyframes elWipeIn  { from { transform: translateY(100%); } to { transform: translateY(0); } }
+.el-wipe.is-in { visibility: visible; }
+.el-wipe.is-in > div { animation: elWipeIn .5s cubic-bezier(.7,0,.3,1) both; }
+
+/* Home page: rendered only on arrival from Enter; starts covered, sweeps out.
+   Scoped to .is-out — hiding .el-wipe globally would also hide the entry wipe. */
+.el-wipe.is-out { display: none; }
+html.el-arriving .el-wipe.is-out { display: block; }
+@keyframes elWipeOut { from { transform: translateY(0); } to { transform: translateY(-100%); } }
+.el-wipe.is-out > div { transform: translateY(0); animation: elWipeOut .55s cubic-bezier(.7,0,.3,1) .05s both; }
+
+.el-wipe > div:nth-child(2) { animation-delay: .07s; }
+.el-wipe > div:nth-child(3) { animation-delay: .14s; }
+.el-wipe.is-out > div:nth-child(2) { animation-delay: .12s; }
+.el-wipe.is-out > div:nth-child(3) { animation-delay: .19s; }
+
+html.el-arriving .hero-label { animation: elRise .7s cubic-bezier(.2,.7,.2,1) .45s both; }
+html.el-arriving .hero-h1    { animation: elRise .7s cubic-bezier(.2,.7,.2,1) .55s both; }
+html.el-arriving .hero-sub   { animation: elRise .7s cubic-bezier(.2,.7,.2,1) .65s both; }
+
+/* ---------- reduced motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .el-plate, .el-slide, .el-lbl, .el-r1, .el-r2, .el-r3, .el-r4, .el-r6,
+  .el-wipe, .el-wipe > div, html.el-arriving .hero-label,
+  html.el-arriving .hero-h1, html.el-arriving .hero-sub { animation: none !important; }
+  .el-wipe { display: none !important; }
+}

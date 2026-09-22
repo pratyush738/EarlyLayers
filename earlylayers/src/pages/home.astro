@@ -1,5 +1,7 @@
 ---
+import '../styles/motion.css';
 import Base from '../layouts/Base.astro';
+import Wipe from '../components/Wipe.astro';
 import PositionBlock from '../components/PositionBlock.astro';
 import RecordRow from '../components/RecordRow.astro';
 import StatusBadge from '../components/StatusBadge.astro';
@@ -14,11 +16,47 @@ const recent = records.slice(0, 5);
   title="EarlyLayers — Research that checks what onchain capital markets claim to fix"
   description="EarlyLayers is an independent research institution on Asian onchain capital markets. ELRM publishes dated, sourced and signed verdicts, each stating what would prove it wrong."
 >
+  <script is:inline slot="head">
+    // Arriving from Enter on the entry page: play the wipe out. Any other way of
+    // reaching /home (shared link, refresh, back, typed URL) has no flag.
+    try {
+      var t = +sessionStorage.getItem('elWipe');
+      if (t) {
+        sessionStorage.removeItem('elWipe');
+        if (Date.now() - t < 10000 && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+          document.documentElement.classList.add('el-arriving');
+        }
+      }
+    } catch (_) {}
+  </script>
+
+  <Fragment slot="overlay">
+    <Wipe mode="out" />
+    <script is:inline>
+      (function () {
+        var wipe = document.querySelector('[data-el-wipe]');
+        if (!wipe) return;
+        if (!document.documentElement.classList.contains('el-arriving')) { wipe.remove(); return; }
+        var done = function () { if (wipe.parentNode) wipe.remove(); };
+        wipe.lastElementChild.addEventListener('animationend', done);
+        setTimeout(done, 1500); // in case animationend never fires (e.g. background tab)
+        // Once the hero has risen in, drop the arrival state so a back/forward-cache
+        // restore of this page comes back clean.
+        var settle = function () { document.documentElement.classList.remove('el-arriving'); };
+        addEventListener('DOMContentLoaded', function () {
+          var sub = document.querySelector('.hero-sub');
+          if (sub) sub.addEventListener('animationend', settle, { once: true });
+        });
+        setTimeout(settle, 2200);
+      })();
+    </script>
+  </Fragment>
+
   <section class="hero" slot="hero">
     <div class="wrap">
-      <p class="label">Independent institution · Asian onchain capital markets</p>
-      <h1>Research that checks what onchain capital markets claim to fix.</h1>
-      <p class="sub">ELRM publishes dated, sourced and signed verdicts on Asian onchain capital markets — each one stating what would prove it wrong.</p>
+      <p class="label hero-label">Independent institution · Asian onchain capital markets</p>
+      <h1 class="hero-h1">Research that checks what onchain capital markets claim to fix.</h1>
+      <p class="sub hero-sub">ELRM publishes dated, sourced and signed verdicts on Asian onchain capital markets — each one stating what would prove it wrong.</p>
     </div>
   </section>
 

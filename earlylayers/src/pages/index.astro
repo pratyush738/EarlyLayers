@@ -1,10 +1,11 @@
 ---
 // Entry page. Full-viewport navy, no header or nav. Direct links to any other
 // page open that page directly — nothing routes through here.
+import '../styles/motion.css';
 import Base from '../layouts/Base.astro';
-import LogoMark from '../components/LogoMark.astro';
 import Wordmark from '../components/Wordmark.astro';
 import Handles from '../components/Handles.astro';
+import Wipe from '../components/Wipe.astro';
 import { BRIEF, LEGAL_NOTICE, LEGAL_NOTICE_SHORT, TAGLINE } from '../lib/site';
 ---
 <Base title="EarlyLayers — Independent research on Asian onchain capital markets" description={BRIEF} chrome="none">
@@ -19,30 +20,78 @@ import { BRIEF, LEGAL_NOTICE, LEGAL_NOTICE_SHORT, TAGLINE } from '../lib/site';
   </script>
 
   <main class="entry band-navy" id="main">
-    <p class="entry-domain">EarlyLayers.xyz</p>
+    <p class="entry-domain el-lbl">EarlyLayers.xyz</p>
 
     <div class="entry-center">
-      <div class="entry-lockup">
-        <LogoMark class="entry-mark" size={120} />
-        <div class="entry-name">
+      <div class="entry-lockup el-lockup">
+        <div class="el-slide">
+          <!-- Built from plates, not the SVG, so each layer can morph with clip-path.
+               The accessible name comes from the wordmark h1 beside it. -->
+          <div class="el-mark" aria-hidden="true">
+            <div class="el-plate el-b"></div>
+            <div class="el-plate el-m"></div>
+            <div class="el-plate el-t"></div>
+          </div>
+        </div>
+        <div class="entry-name el-r1">
           <h1 class="entry-word"><Wordmark /></h1>
           <p class="entry-tagline">{TAGLINE}</p>
         </div>
       </div>
+      <script is:inline>
+        // The mark starts centred over the lock-up and slides left into place.
+        // Measured before first paint rather than hard-coded.
+        (function () {
+          var lockup = document.querySelector('.el-lockup');
+          var mark = document.querySelector('.el-mark');
+          if (lockup && mark) lockup.style.setProperty('--el-slide', (lockup.offsetWidth / 2 - mark.offsetWidth / 2) + 'px');
+        })();
+      </script>
 
-      <p class="entry-brief">{BRIEF}</p>
+      <p class="entry-brief el-r2">{BRIEF}</p>
 
-      <div class="entry-actions">
-        <a class="btn" href="/home/">Enter EarlyLayers</a>
+      <div class="entry-actions el-r3">
+        <a class="btn" href="/home/" data-el-enter>Enter EarlyLayers</a>
         <a class="btn btn-outline" href="/research/">Read the research</a>
       </div>
 
-      <div class="entry-handles"><Handles short label="Contact EarlyLayers" /></div>
+      <div class="entry-handles el-r4"><Handles short label="Contact EarlyLayers" /></div>
     </div>
 
-    <p class="entry-legal">
+    <p class="entry-legal el-r6">
       <span class="legal-long">{LEGAL_NOTICE}</span>
       <span class="legal-short">{LEGAL_NOTICE_SHORT}</span>
     </p>
   </main>
+
+  <Wipe mode="in" />
+
+  <script is:inline>
+    (function () {
+      var enter = document.querySelector('[data-el-enter]');
+      var wipe = document.querySelector('[data-el-wipe]');
+      if (!enter || !wipe) return;
+
+      enter.addEventListener('click', function (e) {
+        // Only a plain left click plays the wipe. Modified clicks (new tab/window,
+        // download) and reduced motion navigate normally — it's a real link.
+        if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+        if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        e.preventDefault();
+        wipe.classList.remove('is-parked');
+        wipe.classList.add('is-in');
+        setTimeout(function () {
+          // Timestamped, so a navigation that never completes can't leave a flag
+          // that replays the wipe on some later visit to /home.
+          try { sessionStorage.setItem('elWipe', String(Date.now())); } catch (_) {}
+          location.href = enter.href;
+        }, 640); // all three panels cover the screen by now
+      });
+
+      // The back/forward cache restores this page exactly as it was left: covered.
+      addEventListener('pageshow', function (e) {
+        if (e.persisted) { wipe.classList.remove('is-in'); wipe.classList.add('is-parked'); }
+      });
+    })();
+  </script>
 </Base>
