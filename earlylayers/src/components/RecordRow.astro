@@ -9,7 +9,7 @@ const { entry, corrects, correctedBy } = record;
 const d = entry.data;
 const live = isPublished(entry);
 const st = STATUS[d.status];
-const H = headingLevel === 2 ? 'h2' : 'h3';
+const H = `h${Math.min(Math.max(headingLevel, 2), 6)}`; // h2–h6, as the caller's outline needs
 const refLink = (r) => (isPublished(r) ? `<a href="${recordUrl(r)}">Record ${recordNo(r.data.record)}</a>` : `Record ${recordNo(r.data.record)}`);
 ---
 <li class="row">
