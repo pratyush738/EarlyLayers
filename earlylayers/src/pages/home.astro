@@ -7,10 +7,12 @@ import RecordRow from '../components/RecordRow.astro';
 import StatusBadge from '../components/StatusBadge.astro';
 import Subscribe from '../components/Subscribe.astro';
 import { getRecords, isPublished, recordNo, recordUrl, longDate, isoDate } from '../lib/records';
+import { getCollection } from 'astro:content';
 
 const records = await getRecords();
 const latest = records.find((r) => isPublished(r.entry));
 const recent = records.slice(0, 5);
+const latestNotes = (await getCollection('notes')).sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf()).slice(0, 3);
 ---
 <Base
   title="EarlyLayers — Research that checks what onchain capital markets claim to fix"
@@ -114,6 +116,17 @@ const recent = records.slice(0, 5);
           {recent.map((r) => <RecordRow record={r} relations={false} headingLevel={4} />)}
         </ul>
         <p class="aside-link"><a href="/research/">All research records →</a></p>
+
+        <h3 class="subhead subhead-notes">Latest notes</h3>
+        <ul class="note-rows">
+          {latestNotes.map((n) => (
+            <li class="note-row">
+              <time datetime={isoDate(n.data.date)}>{longDate(n.data.date)}</time>
+              <h4 class="note-row-title"><a href={`/notes/${n.id}/`}>{n.data.title ?? 'Daily note'}</a></h4>
+            </li>
+          ))}
+        </ul>
+        <p class="aside-link"><a href="/notes/">All notes →</a></p>
       </div>
     </div>
   </section>
@@ -125,7 +138,7 @@ const recent = records.slice(0, 5);
         <h2 id="subscribe-h">Subscribe</h2>
       </div>
       <div>
-        <p class="lede">Every ELRM record, sent when it publishes.</p>
+        <p class="lede">Every ELRM record and daily note, sent when it publishes.</p>
         <Subscribe id="home-subscribe-email" />
       </div>
     </div>
