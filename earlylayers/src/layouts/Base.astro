@@ -13,6 +13,7 @@ const {
   publishedTime,
   modifiedTime,
   chrome = 'full', // 'full' = navy header + footer; 'none' = entry page
+  noindex = false,
 } = Astro.props;
 
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
@@ -29,7 +30,7 @@ const FONTS = 'https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;5
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>{title}</title>
   <meta name="description" content={description} />
-  <link rel="canonical" href={canonical} />
+  {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
   <meta name="theme-color" content="#0B0F2E" />
 
   <meta property="og:site_name" content={SITE_NAME} />

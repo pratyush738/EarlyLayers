@@ -20,7 +20,6 @@ const records = await getRecords();
       <ul class="rows">
         {records.map((r) => <RecordRow record={r} summary headingLevel={2} />)}
       </ul>
-      <p class="aside-link"><a href="/notes/">Daily notes — the reading log these records are built from →</a></p>
     </div>
   </section>
 </Base>
