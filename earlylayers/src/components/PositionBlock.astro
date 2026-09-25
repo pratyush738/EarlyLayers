@@ -1,7 +1,7 @@
 ---
 // The signature element: the analyst's own thesis, kept visually and
 // structurally separate from the desk's findings.
-const { position, signature = 'Pratyush, EarlyLayers', date } = Astro.props;
+const { position, signature = 'Pratyush Ranjan, EarlyLayers', date } = Astro.props;
 const paragraphs = position ? position.trim().split(/\n\s*\n/) : [];
 const stamp = date
   ? new Date(date).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })

@@ -2,6 +2,7 @@
   "redirects": [
     { "source": "/about", "destination": "/home/", "statusCode": 301 },
     { "source": "/about/", "destination": "/home/", "statusCode": 301 },
+    { "source": "/notes", "destination": "/notes/", "statusCode": 301 },
     { "source": "/sitemap.xml", "destination": "/sitemap-index.xml", "statusCode": 301 }
   ],
   "headers": [

@@ -22,7 +22,7 @@ export async function GET(context) {
 
   return rss({
     title: 'EarlyLayers',
-    description: 'EarlyLayers — independent research on Asian onchain capital markets. ELRM research records and daily notes.',
+    description: 'EarlyLayers — independent research on Asian onchain capital markets. ELRM research records and notes.',
     site: context.site,
     items,
     xmlns: { atom: 'http://www.w3.org/2005/Atom' },

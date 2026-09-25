@@ -6,14 +6,14 @@ const notes = (await getCollection('notes')).sort((a, b) => b.data.date.valueOf(
 const rendered = await Promise.all(notes.map(async (n) => ({ note: n, Content: (await render(n)).Content })));
 ---
 <Base
-  title="Daily notes — EarlyLayers"
-  description="The EarlyLayers reading log: one observation a day from the primary record on Asian onchain capital markets. The notes accumulate into ELRM research records."
+  title="Notes — EarlyLayers"
+  description="The EarlyLayers reading log: short observations from the primary record on Asian onchain capital markets, published as they arise. The notes accumulate into ELRM research records."
 >
   <section class="page-head">
     <div class="wrap">
-      <p class="label">EarlyLayers · Daily notes</p>
+      <p class="label">EarlyLayers · Notes</p>
       <h1>The reading log, made public.</h1>
-      <p class="lede">One observation a day. Not news — the thing in the document that hasn't been picked up yet. These accumulate into the ELRM research records.</p>
+      <p class="lede">Short observations from the reading, published as they arise. Not news — the thing in the document that hasn't been picked up yet. These accumulate into the ELRM research records.</p>
     </div>
   </section>
   <section class="records-list">

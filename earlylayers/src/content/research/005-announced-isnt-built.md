@@ -73,7 +73,7 @@ Record 001 states this desk's refusal in one line: we do not restate a project's
 
 The SBI–Ondo announcement was published on 16 July 2026, thirteen days before Record 004. It was public and in a primary source at the time of writing, and we did not consult it.
 
-## Correction to our note of 4 August 2026
+## Correction to [our note of 4 August 2026](/notes/2026-08-04/)
 
 We wrote that the partnership "covers tokenizing Japanese assets for global investors." Against the release's own language — 目指します (aims to), 検討します (will consider) — that is firmer than the source supports. The release announces an aim and matters under consideration; it does not describe existing coverage. We repeated, at smaller scale, the error this record documents.
 
