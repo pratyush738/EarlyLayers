@@ -69,7 +69,7 @@ const latestNotes = (await getCollection('notes')).sort((a, b) => b.data.date.va
         <h2 id="deliver-h">Verdicts, not commentary</h2>
       </div>
       <div class="body-copy">
-        <p class="lede">EarlyLayers reads the primary record — filings, disclosures, governance records, and Japanese- and Korean-language releases — on the day it publishes, and tests what onchain capital-market projects announce against what they have actually built.</p>
+        <p class="lede">EarlyLayers reads the primary record — filings, disclosures, governance records, and Japanese- and Korean-language releases — and tests what onchain capital-market projects announce against what they have actually built.</p>
         <p>Through ELRM, every record ends in a position: dated, sourced, signed by name, with the evidence that would prove it wrong and the date on which it settles. Corrections are published in place and linked both ways. EarlyLayers takes no payment from the entities it covers.</p>
         <ul class="deliver">
           <li>
@@ -122,7 +122,7 @@ const latestNotes = (await getCollection('notes')).sort((a, b) => b.data.date.va
           {latestNotes.map((n) => (
             <li class="note-row">
               <time datetime={isoDate(n.data.date)}>{longDate(n.data.date)}</time>
-              <h4 class="note-row-title"><a href={`/notes/${n.id}/`}>{n.data.title ?? 'Daily note'}</a></h4>
+              <h4 class="note-row-title"><a href={`/notes/${n.id}/`}>{n.data.title ?? 'Note'}</a></h4>
             </li>
           ))}
         </ul>
@@ -138,7 +138,7 @@ const latestNotes = (await getCollection('notes')).sort((a, b) => b.data.date.va
         <h2 id="subscribe-h">Subscribe</h2>
       </div>
       <div>
-        <p class="lede">Every ELRM record and daily note, sent when it publishes.</p>
+        <p class="lede">Every ELRM record and note, by email.</p>
         <Subscribe id="home-subscribe-email" />
       </div>
     </div>

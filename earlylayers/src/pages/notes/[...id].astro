@@ -10,16 +10,21 @@ export async function getStaticPaths() {
 
 const { entry } = Astro.props;
 const { Content } = await render(entry);
-const title = entry.data.title ?? 'Daily note';
+const title = entry.data.title ?? 'Note';
 const firstPara = (entry.body ?? '').split(/\n\s*\n/).find((p) => p.trim()) ?? '';
-const description = firstPara.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/\s+/g, ' ').trim().slice(0, 200);
+const plain = firstPara.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/[*_`]/g, '').replace(/\s+/g, ' ').trim();
+// A sentence ends at . ! or ? followed by a space or the end, but not after a single-capital
+// initial (so "J.P. Morgan" doesn't end one).
+const firstSentence = plain.match(/^.+?(?<!\b[A-Z])[.!?](?=\s|$)/)?.[0] ?? plain;
+// Page-specific description: the note's first sentence, cut at a word boundary if it runs long.
+const description = firstSentence.length <= 200 ? firstSentence : firstSentence.slice(0, 200).replace(/\s+\S*$/, '') + '…';
 ---
-<Base title={`${title} — EarlyLayers daily note`} description={description} type="article" publishedTime={entry.data.date}>
+<Base title={`${title} — EarlyLayers note`} description={description} type="article" publishedTime={entry.data.date}>
   <article>
     <header class="record-head">
       <div class="wrap">
         <a class="back" href="/notes/">← All notes</a>
-        <p class="label">Daily note · <time datetime={isoDate(entry.data.date)}>{longDate(entry.data.date)}</time></p>
+        <p class="label">Note · <time datetime={isoDate(entry.data.date)}>{longDate(entry.data.date)}</time></p>
         <h1>{title}</h1>
       </div>
     </header>

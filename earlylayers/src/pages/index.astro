@@ -6,7 +6,7 @@ import Base from '../layouts/Base.astro';
 import Wordmark from '../components/Wordmark.astro';
 import Handles from '../components/Handles.astro';
 import Wipe from '../components/Wipe.astro';
-import { BRIEF, LEGAL_NOTICE, LEGAL_NOTICE_SHORT, TAGLINE } from '../lib/site';
+import { BRIEF, LEGAL_NOTICE, TAGLINE } from '../lib/site';
 ---
 <Base title="EarlyLayers — Independent research on Asian onchain capital markets" description={BRIEF} chrome="none">
   <script is:inline slot="head">
@@ -58,10 +58,7 @@ import { BRIEF, LEGAL_NOTICE, LEGAL_NOTICE_SHORT, TAGLINE } from '../lib/site';
       <div class="entry-handles el-r4"><Handles short label="Contact EarlyLayers" /></div>
     </div>
 
-    <p class="entry-legal el-r6">
-      <span class="legal-long">{LEGAL_NOTICE}</span>
-      <span class="legal-short">{LEGAL_NOTICE_SHORT}</span>
-    </p>
+    <p class="entry-legal el-r6">{LEGAL_NOTICE}</p>
   </main>
 
   <Wipe mode="in" />
