@@ -1,6 +1,6 @@
 # EarlyLayers
 
-Independent research desk — Asian onchain capital markets. earlylayers.xyz
+EarlyLayers — independent research on Asian onchain capital markets, published through ELRM. earlylayers.xyz
 
 Astro static site. No database, no CMS, no build service to maintain.
 
