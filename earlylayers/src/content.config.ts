@@ -1,6 +1,13 @@
 import { defineCollection, reference, z } from 'astro:content';
 import { glob } from 'astro/loaders';
 
+// Keep publication dates stable. Revisions record when readers were told what changed.
+const revisions = z.array(z.object({
+  date: z.coerce.date(),
+  kind: z.enum(['Update', 'Correction', 'Revision']),
+  text: z.string().min(1), // Markdown; rendered on the page and in RSS.
+})).default([]);
+
 const research = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/research' }),
   schema: z
@@ -9,6 +16,7 @@ const research = defineCollection({
       title: z.string(),
       subject: z.string(),                   // entity or theme under examination
       date: z.coerce.date(),
+      revisions,
       status: z.enum(['published', 'drafting', 'research']),
       summary: z.string(),                   // one-paragraph findings summary
       sources: z.number().optional(),        // count of primary sources read
@@ -41,6 +49,7 @@ const notes = defineCollection({
   schema: z.object({
     date: z.coerce.date(),
     title: z.string().optional(),
+    revisions,
   }),
 });
 

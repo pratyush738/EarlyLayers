@@ -1,8 +1,8 @@
 ---
 import Base from '../../layouts/Base.astro';
 import RecordRow from '../../components/RecordRow.astro';
-import { getRecords } from '../../lib/records';
-const records = await getRecords();
+import { getRecords, isPublished } from '../../lib/records';
+const records = (await getRecords()).filter(r => isPublished(r.entry));
 ---
 <Base
   title="Research records — ELRM · EarlyLayers"

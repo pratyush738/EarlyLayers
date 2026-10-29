@@ -3,6 +3,15 @@ record: 4
 title: "The distribution thesis is becoming a capital allocation thesis"
 subject: "SBI Holdings / Startale Group"
 date: 2026-07-29
+revisions:
+  - date: 2026-08-02
+    kind: Update
+    text: >-
+      SBI Group holds 59% of the voting rights in Osaka Digital Exchange, which already operates Japan's first secondary market for security tokens. That complicates the vertical-integration reading advanced here — see the note [ODX complicates my SBI thesis](/notes/2026-08-02/).
+  - date: 2026-08-04
+    kind: Correction
+    text: >-
+      [Record 005](/research/005-announced-isnt-built/) revises the characterization advanced here. The position below is unchanged; the description of SBI's approach as vertical integration is not.
 status: published
 sources: 2
 summary: "SBI Group's approximately US$50 million investment in Startale Group changes the nature of the relationship. What was a distribution partnership around tokenized securities infrastructure now spans issuance, settlement, and distribution — with SBI holding direct economic exposure to the infrastructure it intends to distribute."
@@ -40,10 +49,6 @@ Taken together, these announcements suggest that SBI's role is evolving from a d
 That distinction is important. Distribution agreements can be replaced. Equity ownership creates longer-term incentives around product development, ecosystem growth and commercial execution. Whether this strategy succeeds remains uncertain, but the public record increasingly points toward a vertically integrated approach rather than a series of isolated partnerships.
 
 For readers following Asian onchain capital markets, the investment should therefore be read not as a standalone financing event, but as another signal that SBI intends to participate across infrastructure, settlement and distribution simultaneously.
-
-**Update, 2 August 2026:** SBI Group holds 59% of the voting rights in Osaka Digital Exchange, which already operates Japan's first secondary market for security tokens. That complicates the vertical-integration reading advanced here — see the note [ODX complicates my SBI thesis](/notes/2026-08-02/).
-
-**Update, 4 August 2026:** Record 005 revises the characterization advanced here. The position below is unchanged; the description of SBI's approach as vertical integration is not.
 
 ## Sources
 

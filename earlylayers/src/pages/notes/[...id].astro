@@ -2,6 +2,8 @@
 import { getCollection, render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import { longDate, isoDate } from '../../lib/records';
+import RevisionHistory from '../../components/RevisionHistory.astro';
+import { lastUpdated } from '../../lib/publication.js';
 
 export async function getStaticPaths() {
   const entries = await getCollection('notes');
@@ -19,17 +21,18 @@ const firstSentence = plain.match(/^.+?(?<!\b[A-Z])[.!?](?=\s|$)/)?.[0] ?? plain
 // Page-specific description: the note's first sentence, cut at a word boundary if it runs long.
 const description = firstSentence.length <= 200 ? firstSentence : firstSentence.slice(0, 200).replace(/\s+\S*$/, '') + '…';
 ---
-<Base title={`${title} — EarlyLayers note`} description={description} type="article" publishedTime={entry.data.date}>
+<Base title={`${title} — EarlyLayers note`} description={description} type="article" publishedTime={entry.data.date} modifiedTime={lastUpdated(entry)}>
   <article>
     <header class="record-head">
       <div class="wrap">
         <a class="back" href="/notes/">← All notes</a>
         <p class="label">Note · <time datetime={isoDate(entry.data.date)}>{longDate(entry.data.date)}</time></p>
         <h1>{title}</h1>
+        {lastUpdated(entry) && <p class="label">Updated <time datetime={isoDate(lastUpdated(entry))}>{longDate(lastUpdated(entry))}</time></p>}
       </div>
     </header>
     <section class="record-body">
-      <div class="wrap"><div class="prose"><Content /></div></div>
+      <div class="wrap"><div class="prose"><RevisionHistory revisions={entry.data.revisions} /><Content /></div></div>
     </section>
   </article>
 </Base>
