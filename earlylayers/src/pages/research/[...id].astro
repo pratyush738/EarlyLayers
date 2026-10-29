@@ -4,6 +4,8 @@ import Base from '../../layouts/Base.astro';
 import PositionBlock from '../../components/PositionBlock.astro';
 import Falsification from '../../components/Falsification.astro';
 import StatusBadge from '../../components/StatusBadge.astro';
+import RevisionHistory from '../../components/RevisionHistory.astro';
+import { lastUpdated } from '../../lib/publication.js';
 import {
   getRecords, isPublished, recordNo, recordUrl, longDate, isoDate, entityName, STATUS, POSITION_STATUS,
 } from '../../lib/records';
@@ -27,6 +29,7 @@ const ps = d.position_status ? POSITION_STATUS[d.position_status] : null;
   description={d.position_short ? `${d.position_short}. ${d.summary}` : d.summary}
   type="article"
   publishedTime={d.date}
+  modifiedTime={lastUpdated(entry)}
 >
   <article>
     <header class="record-head">
@@ -52,6 +55,7 @@ const ps = d.position_status ? POSITION_STATUS[d.position_status] : null;
 
         <div class="meta-strip">
           <span><span class="k">Published</span><time datetime={isoDate(d.date)}>{longDate(d.date)}</time></span>
+          {lastUpdated(entry) && <span><span class="k">Updated</span><time datetime={isoDate(lastUpdated(entry))}>{longDate(lastUpdated(entry))}</time></span>}
           <span><span class="k">Status</span><StatusBadge tone={st.tone} label={st.label} /></span>
           {ps && <span><span class="k">Position</span><StatusBadge tone={ps.tone} label={ps.label} /></span>}
           {d.sources ? <span>{d.sources} primary sources</span> : null}
@@ -62,6 +66,7 @@ const ps = d.position_status ? POSITION_STATUS[d.position_status] : null;
 
     <section class="record-body">
       <div class="wrap">
+        <RevisionHistory revisions={d.revisions} />
         <p class="label findings-label">Findings</p>
         <div class="prose"><Content /></div>
         <div class="verdict">

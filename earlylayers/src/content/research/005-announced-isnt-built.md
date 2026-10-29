@@ -3,6 +3,15 @@ record: 5
 title: "Announced isn't built"
 subject: "SBI Holdings — the integration thesis, revised"
 date: 2026-08-04
+revisions:
+  - date: 2026-09-26
+    kind: Update
+    text: >-
+      Added a link from the correction section to the [original note of 4 August](/notes/2026-08-04/), which received its correction notice on this date. The correction itself was already in this record when it was published on 4 August. Findings and position unchanged.
+  - date: 2026-10-29
+    kind: Revision
+    text: >-
+      Added this publication history to distinguish the original correction from the later notice on the note. Findings and position unchanged.
 status: published
 sources: 9
 summary: "Record 004 described SBI's tokenization activity as a vertically integrated approach. The documentary record as of July 2026 supported less: a small operating security-token market, a proof-of-concept L1, a live yen stablecoin whose settlement role had been tested only with a stand-in token on testnet, and a partnership announced in aspirational language. This record revises the characterization and documents how the desk came to publish it — the phrase was Startale's own, adopted without testing against the record. The revision is about our method as much as SBI's strategy."

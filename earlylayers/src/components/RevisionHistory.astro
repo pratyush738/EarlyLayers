@@ -1,0 +1,10 @@
+---
+import { publicationHtml, revisionMarkdown } from '../lib/publication.js';
+const { revisions = [] } = Astro.props;
+---
+{revisions.length > 0 && (
+  <aside class="notice revision-history" aria-label="Updates and corrections">
+    <p class="n-label">Updates and corrections</p>
+    <div set:html={publicationHtml(revisionMarkdown(revisions))} />
+  </aside>
+)}

@@ -9,7 +9,7 @@ import Subscribe from '../components/Subscribe.astro';
 import { getRecords, isPublished, recordNo, recordUrl, longDate, isoDate } from '../lib/records';
 import { getCollection } from 'astro:content';
 
-const records = await getRecords();
+const records = (await getRecords()).filter(r => isPublished(r.entry));
 const latest = records.find((r) => isPublished(r.entry));
 const recent = records.slice(0, 5);
 const latestNotes = (await getCollection('notes')).sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf()).slice(0, 3);
@@ -76,11 +76,6 @@ const latestNotes = (await getCollection('notes')).sort((a, b) => b.data.date.va
             <span class="name">ELRM</span>
             <p class="what">Research records and signed verdicts on Asian onchain capital markets</p>
             <StatusBadge tone="live" label="Live" />
-          </li>
-          <li>
-            <span class="name">More to come</span>
-            <p class="what">Further work is in development and will be announced when it is ready</p>
-            <StatusBadge tone="revised" label="Coming soon" />
           </li>
         </ul>
       </div>
