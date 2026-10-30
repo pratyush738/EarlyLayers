@@ -1,6 +1,6 @@
 ---
 record: 2
-title: "A landscape primer: what Strium is actually building, from the primary record"
+title: "Strium: Testing the Exchange-Layer Thesis"
 subject: "Strium / Startale Group"
 date: 2026-08-15
 status: drafting
