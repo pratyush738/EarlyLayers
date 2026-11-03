@@ -134,3 +134,15 @@ The stronger corporate evidence supports economic alignment; it does not establi
 ### Publication decision and next handoff
 
 This is a research update, **not a signed position or approval to publish**. Research/editor must next obtain the versioned technical package and entity/ownership mapping; then instrument and permission documents, counterparty corroboration and activity evidence. Editor conflict/holdings review and exact-text approval remain required. Older source-register entries are not automatically reverified by this addendum.
+
+### Follow-up evidence check — 3 November 2026
+
+**Website operator identified.** The [Strium privacy policy](https://strium.org/privacy-policy), last revised February 2026, names SBI Startale Labs Pte. Ltd., registration 202541123H, as the website operator. Its opening paragraph was read in a rendered browser. This identifies a website role, not an authorised trading venue.
+
+**Independent entity identity.** The [ACRA S-entities dataset](https://data.gov.sg/datasets/d_df7d2d661c0c11a7c367c9ee4bf896c1/view), filtered by that UEN in the browser, matches the name, records incorporation on 15 September 2025 and lists Live Company in its 14 October 2026 snapshot. Registration does not establish operations, shareholders, capital or securities permissions. The direct metadata API returned 403; the browser dataset row supplied the corroboration.
+
+**Public developer material has a different scope.** Startale's [documentation index](https://docs.startale.com/llms.txt) and [Networks page](https://docs.startale.com/concepts/networks) describe the App SDK on Soneium and Ethereum. Those endpoints and chain IDs are not Strium network configuration.
+
+The official documentation links to [StartaleGroup on GitHub](https://github.com/StartaleGroup). A scoped repository-name/description search returned no Strium repository. Code search found internal project-name references in the App SDK's workflow templates, including [this file at commit 44c3b0](https://github.com/StartaleGroup/app-sdk/blob/44c3b0616bd6a205eece45450f60a40159984114/.claude-lib/shared/.github/workflows/sync-to-projects.yml). A branch label is not a chain implementation, deployment or activity receipt. The inspected tree's 501 entries are a path inventory, not a full code audit. Private or differently named repositories remain outside this conclusion.
+
+Bounded MAS/FSA and product-term searches established no Strium-specific permission or instrument document; search misses do not prove that authorisations or documents do not exist. No network endpoint was guessed or transaction fabricated. The next handoff is a versioned technical/deployment package, website-to-developer/venue/issuer role map, current ownership evidence, product and permission terms, and independently corroborated usage. No counterparty was contacted.
