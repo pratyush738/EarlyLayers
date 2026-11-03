@@ -93,3 +93,45 @@ The evidence justifies a research record about the strategic logic and execution
 9. [Japan FSA, financial instruments business classification and transferable rights](https://www.fsa.go.jp/en/policy/marketentry/guidebook/reference1.html)
 
 *Documented-source cut-off: 31 October 2026. Some Japanese SBI pages are rendered through JavaScript or indexed content and need a second browser-level link/content check before publication. This is not a completed link, licensing, or onchain audit.*
+
+## Dated research addendum — 3 November 2026
+
+This addendum updates the 31 October evidence inventory above against repository main `26c4544ef7037ab9f769afe509a3ae93b4b8d080`. It supersedes the earlier blanket unknowns only where specified below. The original cut-off and wording remain visible for traceability. Status remains **drafting**; the frontmatter date remains an unapproved placeholder.
+
+### Funding and entity evidence: narrower unknowns
+
+**Documented sponsor closing statement.** Startale's [26 March announcement](https://startale.com/en/blog/sbi-fundraise), opening funding paragraphs, explicitly reports a US$50m second close completing a US$63m Series A. The earlier paragraph describes only SBI's agreement language; it must not imply that no closing statement exists.
+
+**Documented counterparty disclosure.** SBI's [5 June shareholder-meeting notice](https://www.sbigroup.co.jp/investors/share/pdf/28th_convocation_notice.pdf), printed/PDF p.8, describes Startale as an equity-method affiliate. Its p.42 lists Sota Watanabe as a director of **SBI Startale Labs Pte. Ltd.** from September 2025. These narrow the affiliation and entity-name gaps. They do not establish a current Strium operator cap table, its permissions or paid-in capital.
+
+**Documented proposed ratios.** SBI's [1 May results presentation](https://www.sbigroup.co.jp/investors/library/presentation/pdf/presen260501.pdf#page=103), printed p.102 / PDF page 103, gives a planned development JV split of SBI 40% / Startale 60% and marketing JV split of SBI 60% / Startale 40%. The slide says the JVs are planned (設立予定). These are disclosed proposed ratios, not a verified current shareholder register. The slide does not map the development company conclusively to the legal entity above.
+
+### Architecture: sponsor design statements, with attribution limits
+
+Startale's undated [Senior DevOps / Infrastructure Engineer vacancy](https://startale.com/en/career/4016929008), About the Role, explicitly associates Strium with an onchain order book and a trading-specific consensus layer. This is **sponsor design evidence**, not an implementation specification or benchmark.
+
+A related [Senior Rust Blockchain Engineer vacancy](https://startale.com/ja/career/4922565008), About Us / Position Overview / Responsibilities, describes an SBI-partnered exchange project with a custom state transition and consensus layer, and Rust order-book/matching work. The body does **not name Strium**. Connecting every component to Strium is therefore an **inference**, not an established specification. The requirement's Solana/Cosmos SDK/Substrate examples do not identify the project's framework.
+
+The DevOps page also uses production-oriented language, while the Rust page describes early development. Neither is dated. Record this ambiguity; do not use recruitment language to date a launch, establish customers, identify deployed software or infer validator ownership.
+
+### Deployment and comparison decisions
+
+The [Strium homepage](https://strium.org/), Release / waitlist, still describes the testnet as forthcoming when inspected on 3 November. No official chain ID, RPC, explorer, genesis or reproducible deployment was established in the bounded source/search pass. This is an evidence limit, not proof of non-existence.
+
+Startale's [28 October company announcement](https://www.startale.com/en/blog/cb-insights-fintech-100), About Startale Group, still describes Strium as being developed. That sponsor description does not independently resolve deployment maturity.
+
+| Question | Current classification | Evidence still needed |
+| --- | --- | --- |
+| Parent financing and affiliation | Closing reported by Startale; affiliation disclosed by SBI | Current register/accounts if precise ownership or cash completion is asserted |
+| JV ownership and operator identity | Proposed percentages and a candidate legal entity documented; current mapping unknown | Dated entity registration, current shareholders, development/operator agreement |
+| Exchange design | Sponsor description available; related Rust implementation attribution provisional | Versioned specification/code, named framework, reproducible tests |
+| Public testnet and validator control | Unknown | Official endpoint/configuration, observable blocks, validator/admission/governance records |
+| Securities products, permissions and legal/cash finality | Unknown for Strium | Named entity and permission scope; offering/custody/redemption terms; complete settlement path |
+| Repeat external activity and liquidity | Unknown | Executed trades, independent counterparties, depth/spreads, failures and repeat use |
+
+The stronger corporate evidence supports economic alignment; it does not establish the shared operating architecture tested by Record 005's 31 December 2028 falsifier. Records 004/005 and their signed positions remain unchanged. Any eventual public correction needs its own dated, reciprocal trace.
+
+### Publication decision and next handoff
+
+This is a research update, **not a signed position or approval to publish**. Research/editor must next obtain the versioned technical package and entity/ownership mapping; then instrument and permission documents, counterparty corroboration and activity evidence. Editor conflict/holdings review and exact-text approval remain required. Older source-register entries are not automatically reverified by this addendum.
+
