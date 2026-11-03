@@ -1,4 +1,5 @@
-import { defineCollection, reference, z } from 'astro:content';
+import { defineCollection, reference } from 'astro:content';
+import { z } from 'astro/zod';
 import { glob } from 'astro/loaders';
 
 // Keep publication dates stable. Revisions record when readers were told what changed.
@@ -36,7 +37,7 @@ const research = defineCollection({
       // The house rule: nothing publishes without a signed position.
       if (d.status === 'published' && !d.position?.trim()) {
         ctx.addIssue({
-          code: z.ZodIssueCode.custom,
+          code: 'custom',
           path: ['position'],
           message: 'A record with status: published must carry a signed position. Add `position:` or set status back to drafting.',
         });
