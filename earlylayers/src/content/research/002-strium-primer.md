@@ -134,4 +134,3 @@ The stronger corporate evidence supports economic alignment; it does not establi
 ### Publication decision and next handoff
 
 This is a research update, **not a signed position or approval to publish**. Research/editor must next obtain the versioned technical package and entity/ownership mapping; then instrument and permission documents, counterparty corroboration and activity evidence. Editor conflict/holdings review and exact-text approval remain required. Older source-register entries are not automatically reverified by this addendum.
-
