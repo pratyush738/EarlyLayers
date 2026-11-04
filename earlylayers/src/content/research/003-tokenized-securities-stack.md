@@ -2,13 +2,21 @@
 record: 3
 title: "Tokens, registers and cash are different layers"
 subject: "Tokenized securities — documentary comparison"
-date: 2026-09-01
-status: research
+date: 2026-11-05
+status: published
 sources: 18
+position_kind: documentary
+position_short: "Compare instruments, registers and cash separately"
 summary: "ODX's public rules describe T+2 securities and bank-money settlement with separate performance triggers. A currently listed Ichigo instrument's historical prospectus places the beneficiary register with a trustee and investor access with an intermediary. Singapore's regulator records establish DigiFT's permissions, while its public platform terms leave product-specific rights to other documents. Korea's preliminary permissions and proposed rules belong to a separate chronology. These documents support a comparison of legal and operational boundaries; they do not support a ranking of measured settlement performance."
+position: |
+  The useful unit of comparison is an instrument inside a legal and settlement process. A chain name, a licence and a sponsor relationship cannot substitute for that work.
+  
+  ODX's public documents let me identify a listed instrument, the register described in its historical offer, a bank-money settlement sequence and a correction procedure. They do not let me certify current contractual completeness or executed settlement. DigiFT's permissions are established, but its public platform terms cannot answer the product-level questions left to other documents. Korea's regulatory chronology is not evidence of an operating token market's settlement.
+  
+  I would describe these as distinct arrangements with different evidence boundaries. I would not describe them as interchangeable token exchanges or as a demonstrated shared production stack. I will revisit the comparison when definitive current instrument/rulebook documents or independently corroborated settlement evidence become available, and review the Korean rulemaking position after 4 February 2027. This is a present documentary judgment, not a forecast of which venue wins.
 ---
 
-**Publication review — 5 November 2026.** Unpublished candidate; source cut-off 5 November 2026 IST. The frontmatter date remains a draft placeholder. The position below is proposed for explicit editor approval and is not an approved signature. The prior dated research matrix and addendum are preserved in commit `1d0e9099adca0a0b8e2d40b19ff694410812d6fc`. No earlier signed record is amended.
+**Source cut-off: 5 November 2026 IST.** Responsible editor: Pratyush Ranjan.
 
 “Tokenized securities” is too broad a comparison unit. A token can represent a contractual entitlement, a register entry can determine whose transfer is recognised, and cash can move through a separate institution. The evidence for one layer does not establish the others.
 
@@ -187,11 +195,3 @@ Startale / SBI Global Asset Management / DigiFT / 15 Jul 2026. [JPYSC-model test
 
 Sponsor technical-verification statement; Ethereum testnet and stand-in token limits explicit. Not mainnet settlement or a product offer.
 
-
-## Proposed position — editor approval pending
-
-The useful unit of comparison is an instrument inside a legal and settlement process. A chain name, a licence and a sponsor relationship cannot substitute for that work.
-
-ODX's public documents let me identify a listed instrument, the register described in its historical offer, a bank-money settlement sequence and a correction procedure. They do not let me certify current contractual completeness or executed settlement. DigiFT's permissions are established, but its public platform terms cannot answer the product-level questions left to other documents. Korea's regulatory chronology is not evidence of an operating token market's settlement.
-
-I would describe these as distinct arrangements with different evidence boundaries. I would not describe them as interchangeable token exchanges or as a demonstrated shared production stack. I will revisit the comparison when definitive current instrument/rulebook documents or independently corroborated settlement evidence become available, and review the Korean rulemaking position after 4 February 2027. This is a present documentary judgment, not a forecast of which venue wins.
