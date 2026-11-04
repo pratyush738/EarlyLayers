@@ -22,6 +22,7 @@ const research = defineCollection({
       summary: z.string(),                   // one-paragraph findings summary
       sources: z.number().optional(),        // count of primary sources read
       position: z.string().optional(),       // your thesis. Omit while status is not published.
+      position_kind: z.enum(['forecast', 'documentary']).optional(), // existing analytical records default to forecast
 
       // --- v2 extensions. All optional: existing records validate without them. ---
       gaps: z.array(z.number().int().min(1).max(10)).optional(),   // which of the ten structural gaps; stored, not rendered yet
