@@ -21,7 +21,21 @@ export function inspect(html) {
   return data;
 }
 
-export function audit(pages, assets, xml = '') {
+export function researchStates(dir = new URL('../src/content/research/', import.meta.url)) {
+  return readdirSync(dir).filter(name => name.endsWith('.md')).map(name => {
+    const source = readFileSync(new URL(name, typeof dir === 'string' ? pathToFileURL(path.resolve(dir) + path.sep) : dir), 'utf8');
+    const header = /^---\r?\n([\s\S]*?)\r?\n---(?:\r?\n|$)/.exec(source)?.[1];
+    const status = /^status:\s*(published|drafting|research)\s*$/m.exec(header ?? '')?.[1];
+    if (!status) throw new Error(`${name}: missing or unsupported research status`);
+    return { id: name.replace(/\.md$/, ''), status };
+  });
+}
+
+export function unpublishedResearch(dir) {
+  return researchStates(dir).filter(r => r.status !== 'published').map(r => r.id);
+}
+
+export function audit(pages, assets, xml = '', research = researchStates()) {
   const errors = [];
   for (const [route, page] of pages) {
     const fail = message => errors.push(`${route}: ${message}`);
@@ -46,7 +60,13 @@ export function audit(pages, assets, xml = '') {
     }
   }
   const exposed = [...pages.keys()].join('\n') + xml + [...pages.values()].flatMap(p => p.links).join('\n');
-  if (/research\/(002-strium-primer|003-tokenized-securities-stack)/.test(exposed)) errors.push('unpublished research exposed in routes, links, sitemap or RSS');
+  for (const { id, status } of research) {
+    if (status === 'published') {
+      if (!pages.has(`/research/${id}/`)) errors.push(`published research missing route: ${id}`);
+    } else if (exposed.includes('/research/' + id)) {
+      errors.push(`unpublished research exposed in routes, links, sitemap or RSS: ${id}`);
+    }
+  }
   return errors;
 }
 

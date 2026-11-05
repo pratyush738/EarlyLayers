@@ -47,24 +47,22 @@ test('record IDs, numbers, and states are unique and well formed', () => {
   }
 });
 
-test('published analytical records contain signed positions and falsification criteria', () => {
+test('published records contain positions and sources; forecasts also require falsifiers and dates', () => {
   for (const r of published) {
     assert.match(r.head, /^position:\s*\|/m, r.name + ': missing signed position');
     const num = Number(field(r.head, 'record'));
     // Record 001 is the founding charter, not a market forecast.
     if (num === 1) continue;
     assert.ok(Number(field(r.head, 'sources')) >= 1, r.name + ': missing primary-source count');
+    if (field(r.head, 'position_kind') === 'documentary') {
+      continue;
+    }
     assert.ok(field(r.head, 'falsification_criteria'), r.name + ': missing testable criteria');
     assert.ok(field(r.head, 'falsification_date'), r.name + ': missing review horizon');
   }
 });
 
-test('unfinished Strium and comparison records remain outside public routes and RSS', () => {
-  for (const name of ['002-strium-primer.md', '003-tokenized-securities-stack.md']) {
-    const r = records.find(r => r.name === name);
-    assert.ok(r, name);
-    assert.notEqual(field(r.head, 'status'), 'published', name);
-  }
+test('research routes and feeds filter entries by publication state', () => {
   assert.match(load('src/pages/research/index.astro'), /filter\(r\s*=>\s*isPublished\(r\.entry\)\)/);
   assert.match(load('src/pages/research/\[...id\].astro'), /filter\(\(r\)\s*=>\s*isPublished\(r\.entry\)\)/);
   assert.match(load('src/pages/rss.xml.js'), /filter\(r\s*=>\s*isPublished\(r\.entry\)\)/);
