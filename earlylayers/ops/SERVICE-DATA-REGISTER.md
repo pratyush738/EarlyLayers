@@ -2,7 +2,20 @@
 
 **Prepared 9 November 2026 · Owner: Pratyush Ranjan · Partial verification.** This internal register records observed configuration and dated evidence. It is not a completed privacy, access, legal or disaster-recovery audit. Raw invoices, subscriber lists, private email bodies/headers, reply tokens, authentication state and credentials do not belong here.
 
-## Latest live Admin checkpoint — 9 November 2026
+## Latest reactivation checkpoint — 9 November 2026, after owner action
+
+- [x] Live Admin subscription list now shows **Google Workspace Business Base: Active**, 3 assigned licences, Flexible Plan. This supersedes the earlier suspension checkpoint below.
+- [x] research@earlylayers.xyz inbox opens. New activation and ₹300 payment-received notices are visible at **02:38 IST on 9 Nov**; payment notice states applied 8 Nov (provider date). The owner performed the payment; no payment was executed by this programme work.
+- [x] Fresh owner-only round-trip test `ELFORGE-20261109-MAIL-01`: personal owner Gmail → research@ received at **02:39 IST**; research@ reply → owner personal Gmail INBOX at **02:40:03 IST**. Exact reference/body and single owner recipient checked. Reply Authentication-Results: **SPF pass, DKIM pass, DMARC pass for earlylayers.xyz**. This verifies the two tested paths at that time, not all senders or future delivery.
+- [x] Admin transaction view inspected read-only: October 3-seat usage ₹360.00 plus displayed Integrated GST ₹64.80; total incremental October charges ₹424.80. ₹849.60 was a payment/accumulated balance, not the monthly rate. The earlier November balance ₹70.80 predates the owner's new ₹300 payment; current resulting balance was not rechecked and is not inferred.
+- [ ] Remaining provider charges, current invoice/tax/proration, enabled future collection and whole monthly cash headroom reconciled.
+- [ ] Wider provider access/MFA/recovery, off-device backup and representative DMARC-report analysis completed.
+
+Previously observed recurring plan fields: ₹120/user/month × 3 = ₹360 **estimated** monthly bill; next billing displayed 1 Dec. October tax is historical observed billing, not a tax opinion or guaranteed future charge. Domain registration now appears Active in the subscription list; that badge is **not** evidence of a paid renewal or changed expiry deadline. No domain detail, payment, renewal or DNS action was taken; owner-deferred renewal remains unresolved.
+
+The two controlled test messages used only previously authorized owner accounts. No subscriber campaign, newsletter resend, outside contact or X action occurred. Raw email headers, payment identifiers and private unrelated mailbox content are excluded from this register. Actual mail receipt IDs remain in restricted local evidence; the programme tracker records only necessary summaries.
+
+## Earlier live Admin checkpoint — 9 November, before reactivation
 
 Owner-opened Google Admin page was inspected read-only in the existing earlylayers.xyz Chrome profile, signed in as research@earlylayers.xyz. **Google Workspace Business Base is Suspended.** The detail page displays “On 3 Nov 2026”; the 6 Nov email is a later notification, not a verified suspension-onset date.
 

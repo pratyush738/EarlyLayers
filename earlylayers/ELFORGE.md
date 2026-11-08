@@ -22,7 +22,11 @@ Current checkpoint: **9 November 2026**. This is an internal working register, n
 | Domain | Owner deferred earlylayers.xyz renewal; recorded deadline 19 Dec 2026. | Owner action remains pending; no renewal, payment or DNS change authorized by this checkpoint. |
 | Institutional readiness | Scope and buyer hypotheses recorded; 60-step queue is proposed for review. | Independent reviewer, backup operator, counsel, customer demand, legal assessment and recovery exercise remain unverified/unfilled. |
 
-## Latest 9 November live Workspace check
+## Latest 9 November reactivation and delivery receipt
+
+**Workspace now Active**, verified in live Admin after owner action; research@ inbox accessible. New activation and ₹300 payment-received notices visible 02:38 IST. Fresh authorized owner-only round trip `ELFORGE-20261109-MAIL-01`: business inbox received 02:39, reply reached personal owner INBOX **02:40:03 IST**, SPF/DKIM/DMARC pass for earlylayers.xyz. Two tested paths only; no subscriber newsletter or X send. October Admin transactions show ₹360 usage + ₹64.80 Integrated GST; full current cost total and future collection remain unreconciled. The earlier ₹70.80 balance predates the new payment and is not a current-balance claim. Prior suspension observations below are preserved as history. Domain Active badge does not establish renewal/payment/expiry; no domain action taken. [Full limits](ops/SERVICE-DATA-REGISTER.md).
+
+## Earlier 9 November live Workspace check
 
 Google Admin was inspected read-only in the owner's existing session: **Business Base is Suspended**, Flexible Plan, **₹120/user/month, 3 assigned licences, ₹360 estimated monthly bill**, next billing **1 Dec 2026**. Payment account separately shows balance ₹70.80 and last payment ₹849.60 on 2 Nov. The detail page displays “On 3 Nov 2026”; 6 Nov is the notice date, not an inferred onset date. This supersedes the earlier unknown-current-state observations below. No payment, saved method, tax information, licence, domain or service settings changed. Reactivation and post-reactivation mail verification remain open; the full service-cost total remains unreconciled. See [latest service register](ops/SERVICE-DATA-REGISTER.md).
 
