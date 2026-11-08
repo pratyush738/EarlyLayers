@@ -22,6 +22,12 @@ Current checkpoint: **9 November 2026**. This is an internal working register, n
 | Domain | Owner deferred earlylayers.xyz renewal; recorded deadline 19 Dec 2026. | Owner action remains pending; no renewal, payment or DNS change authorized by this checkpoint. |
 | Institutional readiness | Scope and buyer hypotheses recorded; 60-step queue is proposed for review. | Independent reviewer, backup operator, counsel, customer demand, legal assessment and recovery exercise remain unverified/unfilled. |
 
+## 9 November continuation — service and recovery evidence
+
+[Service/data/recovery register](ops/SERVICE-DATA-REGISTER.md) records the current partial inventory. **Newer mail evidence:** a Google-authenticated 6 Nov 11:03 IST notice reports Workspace suspended again after the 3 Nov activation. Current Admin status/charge and mail availability remain unverified; browser inspection timed out and owner input was requested. No payment was attempted. Do not infer current mail operation from prior receipts.
+
+Vercel member read identifies one confirmed OWNER; MFA/recovery and other service rosters remain open. Billing charges returned costs_not_found, not zero. GitHub branch-protection read returned integration-access 403; rulesets returned a plan restriction. No protection enforcement, paid-plan change or repository-visibility change claimed. The local source-only restore verified 69 tracked file blobs; off-device and provider/private-state recovery remain open.
+
 ## Historical snapshot — 31 October 2026
 
 The following original register is retained verbatim for traceability. Its statements apply to that date and are superseded where the current checkpoint above supplies newer evidence.

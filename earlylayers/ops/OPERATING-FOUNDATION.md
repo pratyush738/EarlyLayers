@@ -84,3 +84,9 @@ The data inventory must identify each dataset/provider, purpose, fields, owner/a
 ## Control of decisions
 
 Use review branches and exact Vercel previews for releases; preserve dated corrections and research history. Keep newsletter and X approvals separate. No unattended queue edit, purchase, outreach, hire, domain renewal or new publication follows from accepting this foundation. [The ordered queue](ELFORGE-IMPLEMENTATION.md) states what proof closes each step. Record decisions and material exceptions in issue #11; keep raw private account data out of public outputs.
+
+## Progress reporting and current operational evidence
+
+Owner preference recorded 9 Nov: include a concise checklist in progress updates and final status, distinguishing verified completion, prepared work, open gates and the next active step. Do not use one “done” count for the full programme when evidence covers only part of a step.
+
+The [service/data/recovery register](SERVICE-DATA-REGISTER.md) now records observed source flows, actual access/cost read results and restore limits. A newer authenticated 6 Nov Google notice reports suspension; live Workspace status is pending. No monthly total can be stated until actual invoices and charges are reconciled.

@@ -17,7 +17,7 @@ Checkpoint: **9 November 2026**. Owner: **Pratyush Ranjan**. Sequence follows th
 | 3 | Define coverage universe and initial readers | Recorded hypothesis | Japan/Hong Kong depth anchors, selective Singapore/Korea, research/strategy/risk readers. Validate demand later; do not claim existing buyers. |
 | 4 | Assign accountability | Partial | Founder accountability recorded; appoint and verify independent reviewer, backup operator and qualified counsel. A responsibility label is not staffing evidence. |
 | 5 | Set capacity and cadence | Capacity confirmed; trial pending | 9 Nov owner: more than 24 hours/week. Proposed 24-hour allocation in foundation; log two weeks of actual hours before promising output/service cadence. |
-| 6 | Prepare an actual budget | Range confirmed; reconciliation open | 9 Nov owner: 2k–5k/month, working INR assumption. Collect existing invoices/renewals and quotes; retain new-purchase approvals. PDF example costs are not approved spend. |
+| 6 | Prepare an actual budget | Range confirmed; scoped cost checks incomplete | 9 Nov owner: 2k–5k/month, working INR assumption. Collect existing invoices/renewals and quotes; retain new-purchase approvals. PDF example costs are not approved spend. |
 | 7 | Maintain independence and conflict register | Template prepared; current register open | Covered entities/affiliates, holdings, advisory/commercial/referral and cross-venture interests; fresh dated declaration and decisions. 5 Nov release declaration is not perpetual. |
 | 8 | Obtain written legal-scope assessment | Brief outlined; assessment open | Actual services, customers, jurisdictions, compensation and privacy/rights facts assessed by qualified counsel before the affected paid launch. No engagement or legal opinion claimed. |
 
@@ -25,12 +25,12 @@ Checkpoint: **9 November 2026**. Owner: **Pratyush Ranjan**. Sequence follows th
 
 | Step | Deliverable | Current state | Acceptance evidence / next gate |
 | ---: | --- | --- | --- |
-| 9 | Map data and rights | Open; fields outlined | Inventory provider/data/purpose/access/location/retention/deletion/rights/redistribution, including subscriber suppression and private operational records. |
-| 10 | Review account access and credentials | Open | Named service owners, MFA/recovery, least privilege, stale grants and secret handling checked in actual accounts; exclude credentials from receipts. |
+| 9 | Map data and rights | Partial inventory prepared; provider/rights review open | Inventory provider/data/purpose/access/location/retention/deletion/rights/redistribution, including subscriber suppression and private operational records. |
+| 10 | Review account access and credentials | Vercel owner verified; wider access/recovery open | Named service owners, MFA/recovery, least privilege, stale grants and secret handling checked in actual accounts; exclude credentials from receipts. |
 | 11 | Establish continuity arrangements | Open | Named backup, authorized decisions, recovery contacts/configuration and absence limits accepted by a real person. |
-| 12 | Back up and restore | Open | Document encrypted/restricted backups and perform an isolated restore with dated outcome, gaps and recovery time; a backup file alone does not close this. |
+| 12 | Back up and restore | Local source restore verified; broader recovery open | Document encrypted/restricted backups and perform an isolated restore with dated outcome, gaps and recovery time; a backup file alone does not close this. |
 | 13 | Write and exercise incident procedures | Open | Research error, compromised account, source withdrawal, mail failure, conflicts and founder absence; owner, containment, notification and recovery exercise. |
-| 14 | Enforce release controls | Partial | Existing tests/audits and review practice exist; verify actual branch rules, required checks, reviewer coverage and documented exceptions without claiming an unreadable setting is enabled. |
+| 14 | Enforce release controls | Manual review evidenced; enforcement unverified | Existing tests/audits and review practice exist; verify actual branch rules, required checks, reviewer coverage and documented exceptions without claiming an unreadable setting is enabled. |
 | 15 | Maintain dependencies | Initial upgrade resolved; recurring control open | Astro 7.4.5 / Node 24 on main; 9 Nov audit has 0 known vulnerabilities. For later advisories: isolated PR, compatibility research, full tests, exact preview and rollback receipt. |
 | 16 | Fix discovery ordering if needed | Open; recheck required | Compare featured versus newest-by-date behaviour on current home/research and document the intended ordering before a UI change. |
 | 17 | Publish verifiable author/About information | Open | Actual identity/background, scope and business responsibility; no unsupported credentials or institutional claims. |
@@ -122,3 +122,15 @@ These are planning allocations, not claims that the work is done. Access, invoic
 ## How to update this queue
 
 For each material change, record step number, as-of date, responsible person, exact artifact/version, test/review receipt, unresolved limits and next gate. Use review branches and Vercel preview for site releases. Put current pointers and concise receipts in issue #11; preserve historical snapshots rather than editing past evidence to look current. Store private subscriber, credential, reply-token, billing and detailed mail-report data outside public artifacts.
+
+## 9 November service-inventory continuation
+
+- [x] Service/data inventory prepared from current source and scoped provider/mail reads; see [register](SERVICE-DATA-REGISTER.md).
+- [x] Vercel membership lists one confirmed owner; full MFA/recovery review remains open.
+- [x] Local tracked-source archive restored; all 69 blobs match released main.
+- [ ] Live Workspace Admin status verified after newer 6 Nov suspension notice.
+- [ ] Actual charges and residual cash calculated; available reads do not establish zero cost.
+- [ ] Provider rights/retention, other service grants and recovery verified.
+- [ ] Off-device/provider/private-state recovery exercised.
+
+Branch protection is unreadable through the current integration and rulesets returned a plan restriction. Preserve private visibility and manual exact-head review; do not represent enforcement as enabled. The new mail notice takes priority over any assumption of continued activation, while prior successful delivery receipts remain valid for their dates.
