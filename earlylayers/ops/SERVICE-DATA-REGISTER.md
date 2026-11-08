@@ -2,7 +2,33 @@
 
 **Prepared 9 November 2026 · Owner: Pratyush Ranjan · Partial verification.** This internal register records observed configuration and dated evidence. It is not a completed privacy, access, legal or disaster-recovery audit. Raw invoices, subscriber lists, private email bodies/headers, reply tokens, authentication state and credentials do not belong here.
 
-## Current checkpoint and immediate priority
+## Latest live Admin checkpoint — 9 November 2026
+
+Owner-opened Google Admin page was inspected read-only in the existing earlylayers.xyz Chrome profile, signed in as research@earlylayers.xyz. **Google Workspace Business Base is Suspended.** The detail page displays “On 3 Nov 2026”; the 6 Nov email is a later notification, not a verified suspension-onset date.
+
+| Live field | Observed value | Interpretation / limit |
+| --- | --- | --- |
+| Subscription status | Suspended | Live Admin evidence supersedes the earlier unknown-current-state checkpoint below. Not reactivated here. |
+| Payment plan | Flexible Plan | Displayed recurring rate, not a new purchase or accepted contract. |
+| Rate | ₹120.00 INR per user/month | Actual displayed rate; tax/proration and final invoice not established by this field. |
+| Assigned licences | 3 | Current licence count; no user/account identities audited or licences changed. |
+| Estimated monthly bill | ₹360.00 INR | Provider estimate, not final tax-inclusive total or actual collection. |
+| Next billing date | 1 Dec 2026 | Displayed date; not a promise that service resumes or payment succeeds. |
+| Payment-account balance | ₹70.80 | Balance shown separately; do not treat as monthly rate or assert overdue status. |
+| Last payment | ₹849.60 on 2 Nov | Prior payment receipt shown in Admin; not proof of continued activation. |
+| Available action | Add payment method | No method added, saved, changed or submitted. Stored payment-card display does not establish an enabled method or successful future collection. |
+
+- [x] Live Workspace status and recurring rate verified.
+- [x] Prior payment and current displayed balance read.
+- [ ] Workspace reactivated by the owner and live status reconfirmed.
+- [ ] Mail operation/reply path reconfirmed with authorized accounts after reactivation; no fresh send/receive test here.
+- [ ] Final Workspace invoice/tax/proration and other services reconciled; the desk's full monthly total and residual cash remain unknown.
+
+The billing page also displays a missing-GSTIN warning. This is a provider notice, not a tax determination; no tax information was entered or changed. No payment-account ID, card details, tax identifier or credential is retained in this register. Domain renewal remains owner-deferred and untouched.
+
+## Earlier 9 November checkpoint — retained history
+
+The observations below predate the live check above. Unknown Workspace status/rate statements and unchecked verification tasks are superseded by the latest table; other open controls remain open.
 
 - [x] Current production/main and documentation review branch identified.
 - [x] Capacity recorded: more than 24 hours/week; 24 hours scheduled for planning.

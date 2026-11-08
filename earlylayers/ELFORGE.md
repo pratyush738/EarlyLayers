@@ -22,6 +22,10 @@ Current checkpoint: **9 November 2026**. This is an internal working register, n
 | Domain | Owner deferred earlylayers.xyz renewal; recorded deadline 19 Dec 2026. | Owner action remains pending; no renewal, payment or DNS change authorized by this checkpoint. |
 | Institutional readiness | Scope and buyer hypotheses recorded; 60-step queue is proposed for review. | Independent reviewer, backup operator, counsel, customer demand, legal assessment and recovery exercise remain unverified/unfilled. |
 
+## Latest 9 November live Workspace check
+
+Google Admin was inspected read-only in the owner's existing session: **Business Base is Suspended**, Flexible Plan, **₹120/user/month, 3 assigned licences, ₹360 estimated monthly bill**, next billing **1 Dec 2026**. Payment account separately shows balance ₹70.80 and last payment ₹849.60 on 2 Nov. The detail page displays “On 3 Nov 2026”; 6 Nov is the notice date, not an inferred onset date. This supersedes the earlier unknown-current-state observations below. No payment, saved method, tax information, licence, domain or service settings changed. Reactivation and post-reactivation mail verification remain open; the full service-cost total remains unreconciled. See [latest service register](ops/SERVICE-DATA-REGISTER.md).
+
 ## 9 November continuation — service and recovery evidence
 
 [Service/data/recovery register](ops/SERVICE-DATA-REGISTER.md) records the current partial inventory. **Newer mail evidence:** a Google-authenticated 6 Nov 11:03 IST notice reports Workspace suspended again after the 3 Nov activation. Current Admin status/charge and mail availability remain unverified; browser inspection timed out and owner input was requested. No payment was attempted. Do not infer current mail operation from prior receipts.

@@ -134,3 +134,13 @@ For each material change, record step number, as-of date, responsible person, ex
 - [ ] Off-device/provider/private-state recovery exercised.
 
 Branch protection is unreadable through the current integration and rulesets returned a plan restriction. Preserve private visibility and manual exact-head review; do not represent enforcement as enabled. The new mail notice takes priority over any assumption of continued activation, while prior successful delivery receipts remain valid for their dates.
+
+## Latest live Workspace checkpoint — 9 November
+
+- [x] Owner-opened Admin page inspected: Workspace Business Base **Suspended**; ₹120/user/month × 3 assigned licences = ₹360 estimated monthly bill, next billing 1 Dec.
+- [x] Displayed balance ₹70.80 and last payment ₹849.60 on 2 Nov read separately from the recurring rate.
+- [ ] Owner reactivation completed and live status reconfirmed.
+- [ ] Mail operation/reply path reconfirmed after reactivation; no new send/receive test.
+- [ ] Final invoice/tax/proration and other provider charges reconciled.
+
+This supersedes the earlier unchecked live-status task; it does not close step 6 (whole cost reconciliation), step 10 (full access/recovery) or step 24 (future distribution). No payment, payment-method, tax, licence, domain or account-setting change was made. See the [latest register](SERVICE-DATA-REGISTER.md).
