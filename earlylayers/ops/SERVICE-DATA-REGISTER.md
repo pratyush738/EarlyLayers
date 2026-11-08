@@ -2,6 +2,10 @@
 
 **Prepared 9 November 2026 · Owner: Pratyush Ranjan · Partial verification.** This internal register records observed configuration and dated evidence. It is not a completed privacy, access, legal or disaster-recovery audit. Raw invoices, subscriber lists, private email bodies/headers, reply tokens, authentication state and credentials do not belong here.
 
+## Latest cost/access and dependency review — 9 November 2026
+
+See the [scoped review and preservation-first plan](COST-ACCESS-REVIEW-2026-11-09.md). Buttondown is Free (3 billable subscribers, no invoices displayed); Vercel Hobby Active and Cloudflare zone/Workers Free plans verified. With explicit owner approval, Vercel **Improve models with my data** was disabled, saved and confirmed off after reload; prospective only. Google owner is super-admin with 2-step ON and recovery configured; two dormant licensed users have no admin role/integrations, 2-step OFF and no security recovery contacts. Four Last-seven-days mail-log queries returned 0 for them; research@ positive control returned 21. Custom aliases/root routing/source references show no dependency in the reviewed scope; both 1 MB mailboxes require preservation and older/per-user/external dependencies remain open. No user/licence, DNS, paid plan or account permission changed. Potential ₹240/month pre-tax saving is conditional, not realised. Hobby commercial eligibility/paid-hosting decision remains open under provider terms. Earlier unknown plan/MFA statements below are dated history, superseded only within this review's scope.
+
 ## Latest reactivation checkpoint — 9 November 2026, after owner action
 
 - [x] Live Admin subscription list now shows **Google Workspace Business Base: Active**, 3 assigned licences, Flexible Plan. This supersedes the earlier suspension checkpoint below.
