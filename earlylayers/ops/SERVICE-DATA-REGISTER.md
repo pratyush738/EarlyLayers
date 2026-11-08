@@ -1,0 +1,131 @@
+# ELFORGE service, cost, data and recovery register
+
+**Prepared 9 November 2026 · Owner: Pratyush Ranjan · Partial verification.** This internal register records observed configuration and dated evidence. It is not a completed privacy, access, legal or disaster-recovery audit. Raw invoices, subscriber lists, private email bodies/headers, reply tokens, authentication state and credentials do not belong here.
+
+## Latest reactivation checkpoint — 9 November 2026, after owner action
+
+- [x] Live Admin subscription list now shows **Google Workspace Business Base: Active**, 3 assigned licences, Flexible Plan. This supersedes the earlier suspension checkpoint below.
+- [x] research@earlylayers.xyz inbox opens. New activation and ₹300 payment-received notices are visible at **02:38 IST on 9 Nov**; payment notice states applied 8 Nov (provider date). The owner performed the payment; no payment was executed by this programme work.
+- [x] Fresh owner-only round-trip test `ELFORGE-20261109-MAIL-01`: personal owner Gmail → research@ received at **02:39 IST**; research@ reply → owner personal Gmail INBOX at **02:40:03 IST**. Exact reference/body and single owner recipient checked. Reply Authentication-Results: **SPF pass, DKIM pass, DMARC pass for earlylayers.xyz**. This verifies the two tested paths at that time, not all senders or future delivery.
+- [x] Admin transaction view inspected read-only: October 3-seat usage ₹360.00 plus displayed Integrated GST ₹64.80; total incremental October charges ₹424.80. ₹849.60 was a payment/accumulated balance, not the monthly rate. The earlier November balance ₹70.80 predates the owner's new ₹300 payment; current resulting balance was not rechecked and is not inferred.
+- [ ] Remaining provider charges, current invoice/tax/proration, enabled future collection and whole monthly cash headroom reconciled.
+- [ ] Wider provider access/MFA/recovery, off-device backup and representative DMARC-report analysis completed.
+
+Previously observed recurring plan fields: ₹120/user/month × 3 = ₹360 **estimated** monthly bill; next billing displayed 1 Dec. October tax is historical observed billing, not a tax opinion or guaranteed future charge. Domain registration now appears Active in the subscription list; that badge is **not** evidence of a paid renewal or changed expiry deadline. No domain detail, payment, renewal or DNS action was taken; owner-deferred renewal remains unresolved.
+
+The two controlled test messages used only previously authorized owner accounts. No subscriber campaign, newsletter resend, outside contact or X action occurred. Raw email headers, payment identifiers and private unrelated mailbox content are excluded from this register. Actual mail receipt IDs remain in restricted local evidence; the programme tracker records only necessary summaries.
+
+## Earlier live Admin checkpoint — 9 November, before reactivation
+
+Owner-opened Google Admin page was inspected read-only in the existing earlylayers.xyz Chrome profile, signed in as research@earlylayers.xyz. **Google Workspace Business Base is Suspended.** The detail page displays “On 3 Nov 2026”; the 6 Nov email is a later notification, not a verified suspension-onset date.
+
+| Live field | Observed value | Interpretation / limit |
+| --- | --- | --- |
+| Subscription status | Suspended | Live Admin evidence supersedes the earlier unknown-current-state checkpoint below. Not reactivated here. |
+| Payment plan | Flexible Plan | Displayed recurring rate, not a new purchase or accepted contract. |
+| Rate | ₹120.00 INR per user/month | Actual displayed rate; tax/proration and final invoice not established by this field. |
+| Assigned licences | 3 | Current licence count; no user/account identities audited or licences changed. |
+| Estimated monthly bill | ₹360.00 INR | Provider estimate, not final tax-inclusive total or actual collection. |
+| Next billing date | 1 Dec 2026 | Displayed date; not a promise that service resumes or payment succeeds. |
+| Payment-account balance | ₹70.80 | Balance shown separately; do not treat as monthly rate or assert overdue status. |
+| Last payment | ₹849.60 on 2 Nov | Prior payment receipt shown in Admin; not proof of continued activation. |
+| Available action | Add payment method | No method added, saved, changed or submitted. Stored payment-card display does not establish an enabled method or successful future collection. |
+
+- [x] Live Workspace status and recurring rate verified.
+- [x] Prior payment and current displayed balance read.
+- [ ] Workspace reactivated by the owner and live status reconfirmed.
+- [ ] Mail operation/reply path reconfirmed with authorized accounts after reactivation; no fresh send/receive test here.
+- [ ] Final Workspace invoice/tax/proration and other services reconciled; the desk's full monthly total and residual cash remain unknown.
+
+The billing page also displays a missing-GSTIN warning. This is a provider notice, not a tax determination; no tax information was entered or changed. No payment-account ID, card details, tax identifier or credential is retained in this register. Domain renewal remains owner-deferred and untouched.
+
+## Earlier 9 November checkpoint — retained history
+
+The observations below predate the live check above. Unknown Workspace status/rate statements and unchecked verification tasks are superseded by the latest table; other open controls remain open.
+
+- [x] Current production/main and documentation review branch identified.
+- [x] Capacity recorded: more than 24 hours/week; 24 hours scheduled for planning.
+- [x] Cash range recorded: 2k–5k/month, working assumption INR. Actual total and remaining headroom are **unknown**.
+- [x] Service and source-code data-flow inventory prepared below; gaps remain explicit.
+- [x] Vercel membership read: one confirmed OWNER, account `pratyush738`.
+- [x] Tracked-source archive restored into an isolated local directory; all 69 file blobs verified against main.
+- [ ] Live Google Admin subscription status and actual charge confirmed after the newer suspension notice.
+- [ ] Actual recurring charges reconciled and current plan/invoice evidence captured.
+- [ ] All service roles, MFA, recovery, grants, retention and rights verified.
+- [ ] Off-device backup and full operational restore demonstrated.
+
+**Priority change:** the connected personal mailbox contains a Google-authenticated notice dated **6 November 2026, 11:03:41 IST**, reporting that Google Workspace Business Base for earlylayers.xyz was suspended because no payment method was enabled and that all users' services were unavailable. This is newer than the authenticated **3 November, 11:02:41 IST** activation email. Both are historical receipts; the current Admin console state is **not yet verified**. Scoped Google/Workspace searches through 9 Nov found no later activation notice in this mailbox; that search cannot prove no reactivation occurred elsewhere.
+
+The browser connection timed out during the live Admin check. Owner input was requested for current subscription status and monthly charge, without payment details. Do not infer present inbound, reply forwarding or DMARC-report collection from 5 Nov delivery receipts. Before a new send relying on research@ contact/reply support, reconfirm the mailbox path with authorized accounts. Do not resend Record 003. No payment or domain renewal was attempted.
+
+## 1. Services, ownership, access and costs — steps 6, 10–11, 14, 24
+
+| Service / resource | Ownership and evidence observed | Actual cost / renewal evidence | Open checks and next action |
+| --- | --- | --- | --- |
+| Google Workspace / research@earlylayers.xyz | Owner previously completed Admin verification; connected Gmail is the owner's **personal** mailbox, not research@. New 6 Nov suspension notice supersedes assuming continued activation. | Amount, plan charge, paid-through date and enabled payment method unverified. No attributable invoice found in scoped personal-mailbox search, 1 Aug–9 Nov. Absence of a message is not a zero charge. | Verify live subscription/status/charge with owner; check actual service availability before any fresh mail claim. Admin roster, MFA, recovery and billing role remain open. No purchase/payment authorized here. |
+| Vercel / early-layers-y9qp / early-layers team | Current project metadata ties it to the correct team. Member listing returns one confirmed OWNER `pratyush738`, totalCount 1. Project reports SSO protection for all_except_custom_domains; this is deployment protection, not proof of user MFA. | Team charge endpoint for 1 Nov inclusive–9 Nov exclusive UTC returned 404 costs_not_found. Available team metadata did not return a billing plan. **Total and plan remain unknown**, not free. | Check actual plan/invoices/usage and renewal; review owner MFA/recovery and integration access. No member, protection or plan changes made. |
+| GitHub / private EarlyLayers repository | Main `2e96a0cc25e63c55e6830b881a72ef69437ea816`; review PR #17 remains open. Repository under `pratyush738`; full collaborator/account MFA audit not available through this connection. | No repository/account plan invoice reviewed. Do not attribute all founder GitHub costs to EarlyLayers without evidence. | Branch-protection read: 403 Resource not accessible by integration. Ruleset read: 403 requesting GitHub Pro or public visibility. Enforcement is **not verified**. Keep repo private, preserve manual exact-head review; any paid-plan/access change is separate. |
+| Buttondown / EarlyLayers newsletter | Existing publishing account and manual workflow were verified during 3–5 Nov work. Exact 003 edition sent once on 5 Nov with approval and provider/owned-inbox receipts. | Owner declined the proposed $9/month upgrade. Current invoiced amount/renewal not inspected today; do not assume free or upgrade. | Verify current account owner/roles/MFA, actual plan, suppression, exports, retention and recovery when available. Future edition/audience approval remains separate. No send, signup or setting change today. |
+| Cloudflare / earlylayers.xyz DNS | Owner previously authenticated; current owner roster, role grants and MFA/recovery not re-read today. Google MX/DKIM/DMARC work has dated receipts in issue #11. | Current plan/charge unverified; scoped connected-mailbox search provided no attributable invoice. | Review account access and export DNS configuration using authorized access; do not infer registrar identity from DNS hosting. No DNS change here. |
+| Domain registration / earlylayers.xyz | Owner explicitly deferred renewal; recorded deadline 19 Dec 2026. DNS hosting and registrar are separate responsibilities. | Renewal charge/registrar billing not reconciled; do not treat as paid or add an invented monthly amount. | Owner-deferred; no renewal, payment, billing action or reminder automation created here. |
+| X / EarlyLayers and private X manager | Manager checkpoint main `c50e13dbbedadc087197a2b52a72fab48d2261c7`; 8 Nov run 42509398264 / job 128818959062 reports nothing_due, approved 5 / published 9. This is a runner summary, not verification of each X receipt. | Run reports reserved USD 0.475; documented USD 2.50 allowance/cap is a control, **not an invoice or actual charged spend**. No matching invoice found in personal mailbox, 1 Oct–9 Nov. | Preserve private ledger and uncertain-attempt controls; current developer account, billing cycle, invoices and permissions unverified. Do not add a second publisher, retry uncertain attempts or edit the queue. |
+| Local research / website workspace | Private source, intermediate research and output evidence reside on the founder's computer. Git-tracked source can be reconstructed as tested below. | Founder time 24 planned hours/week; cash draw, device and backup charges unspecified. | Full-device encryption, access, off-device copy, recovery custodian and private research/export handling not audited. Do not confuse local restore with resilient backup. |
+
+**Cost reconciliation rule:** maintain supplier/resource, scope, actual currency, amount, tax, frequency, next billing date, paid-through date, evidence location, owner approval and cancellation route. Current verified monthly sum and remaining budget are **not calculable**. No FX conversion or residual cash is invented. Record exact invoice details in restricted storage; expose only necessary aggregates. The ₹2,000–₹5,000 planning range is not blanket permission for a new charge.
+
+## 2. Observed data flows — step 9
+
+```mermaid
+flowchart TD
+  G[Private GitHub source including draft research] --> B[Vercel build and tests]
+  B --> P[Published static site and feeds]
+  R[Reader browser] --> P
+  R --> F[Google Fonts CSS and font services]
+  R -->|Email form POST| N[Buttondown subscription service]
+  N -->|Approved editions| I[Subscriber inboxes]
+  I -->|Newsletter replies| Q[Buttondown reply forwarding]
+  Q --> M[research@ Google Workspace mailbox]
+  A[Mail authentication reports] --> M
+  XG[Private X manager and ledger] --> XA[GitHub Actions publisher]
+  XA --> XP[X API and public posts]
+```
+
+Flow edges are based on application source and prior dated operational receipts. They do not prove current mail availability, provider retention, transfer safeguards or source redistribution rights. Vercel and font requests can expose ordinary network/request metadata to providers; actual collected fields and retention require provider/account review.
+
+## 3. Data and rights inventory
+
+| ID / asset | Purpose and observed fields / flow | Access, retention and rights status | Required completion evidence |
+| --- | --- | --- | --- |
+| D01 — private source and build inputs | Markdown notes/research including unpublished 002, code/configuration, Git history; private GitHub → Vercel build. Build status controls exclude drafting/research routes and feeds. | Private repository confirmed. Exact collaborator grants, provider source/build/log retention, deletion and recovery terms **unverified**. Draft exclusion from public output is tested; it does not prevent authorized build provider access. | Named access owners, least-privilege grant review, private draft handling, log/artifact retention and deletion/recovery process. |
+| D02 — published research and feeds | Public articles, citations, signed positions, revision metadata, RSS and sitemap; generated static output. | Public material is intentionally accessible. No standalone licence file found in tracked main; that is not a licence assessment. Third-party source rights remain document-specific. | Define the desk's reuse/citation terms and verify rights for exports/samples; preserve version/correction trace. Do not assume public source pages grant full republication rights. |
+| D03 — reader requests and font loads | Vercel site delivery; Base.astro loads Google Fonts stylesheet and font endpoints. | Provider request metadata, locations/transfers and retention not inspected. No application analytics/fetch/cookie instrumentation found in source scan; this does not exclude platform logging or injected scripts. | Current provider settings/terms, minimal field inventory, retention and accurate privacy notice. No new analytics activated here. |
+| D04 — entry animation storage | index.astro stores sessionStorage key elWipe with a timestamp; home.astro reads/removes it for transition behaviour. | Source indicates browser-session UI state, not an email or subscriber ID. Error handling tolerates storage failure. Browser lifetime and removal edge cases not freshly audited. | Document this state accurately in privacy/storage review; verify no unrelated state introduced by later changes. |
+| D05 — newsletter subscription and delivery | Subscribe.astro directly POSTs email plus embed=1 to Buttondown. Prior provider workflow handles confirmation, welcome, suppression and campaign events; newsletter provider sees more than this one form field. | Only form payload and dated send receipts inspected here. Full current provider data model, lawful processing basis, consent receipts, suppression retention, deletion/export and transfer safeguards **unverified**. Open/click tracking off was verified 5 Nov, not rechecked today. | Current account/settings review, privacy basis and retention/deletion decisions, least-privilege exports, explicit edition/audience approval and suppression gate. Do not publish subscriber identifiers. |
+| D06 — mail and forwarded replies | Google Workspace business mailbox, personal owner QA inbox, Buttondown reply routing and human correspondence. | New suspension notice makes current availability uncertain. Live delegations, retention, forwarding scope, access, deletion and business/personal separation not audited. | Current Admin state, actual mailbox path, owner-authorized controlled checks if needed, verified delegation/retention and a recovery route. No test sent here. |
+| D07 — DMARC aggregate reports | Intended aggregate reports to research@ under p=none monitoring; includes sending/authentication evidence and potentially IP/provider identifiers. | DNS TXT verified 9 Nov via 1.1.1.1. Current actual report collection/window/content unavailable; no raw reports extracted. Current mailbox uncertainty may affect collection. | Restore/verify mailbox access first; inspect representative reports, sender/alignment exceptions and retention/privacy handling. Do not strengthen policy without evidence. |
+| D08 — X schedule and publisher state | Private manifest/SQLite ledger, source fingerprints, reservations/attempt states/post IDs; GitHub Actions → X API. | Prior operational docs identify private ledger as authoritative. No full SQLite extraction or token inspection in this checkpoint. Account permissions, log retention and off-device/private-ledger recovery unverified. | Authorized current ledger/post reconciliation, protected secrets and tested no-double-post recovery plan. Preserve caps and uncertain-attempt stop rules. |
+| D09 — invoices and account identity evidence | Minimum supplier/cost/period/currency and approval evidence for operations. Connected personal Gmail searched only for relevant service invoices/notices. | No relevant current invoice established. Current mailbox/provider coverage is incomplete. No payment-method details retained in this register. | Actual invoices and responsible account owners; restricted storage with agreed retention and access. No financial account action. |
+| D10 — source archives, claim dossiers and metrics | Primary documents, dates/URLs/pages, classifications, research notes, aggregate readership/delivery and buyer feedback where legitimately available. | Existing local research/output evidence is not a complete unified source register. No fresh field readership or demand dataset established; permissions/licences and personal-data retention vary by source. | Source/claim IDs, document rights and update dates, provenance, restricted private evidence, valid denominators, consent where applicable and retention decisions. |
+
+**Inventory limits:** these are identified asset classes and observed flows, not a final record of processing activities, approved retention schedule, DPA review or legal opinion. Provider subprocessors, location/transfer terms, detailed licences, customer data and consent evidence require explicit further work. Do not invent a retention period to fill a cell.
+
+## 4. Backup and recovery checkpoint — steps 11–13
+
+A local source archive was generated from exact released main `2e96a0cc25e63c55e6830b881a72ef69437ea816`, restored into a separate directory and each of its **69 tracked files** checked against the corresponding Git blob. The local evidence receipt is `elforge-source-restore-2026-11-09.json`. An initial extraction helper was incompatible with the installed Python version; a portable extraction with path/type validation completed the restore. Failed attempts are not counted as successful tests.
+
+Restored dependency installation, tests/build and public-output parity are recorded separately after completion. This exercise covers **tracked-source reconstruction on the same computer**. It excludes off-device disaster recovery, provider configuration exports, Google mail, subscriber/suppression lists, billing records, authentication/recovery credentials, private X SQLite state and untracked source research. Local copies on one device are not protection against device loss.
+
+Proposed recovery sequence (not yet a fully tested procedure): establish trusted owner/backup authority → recover access with the provider's legitimate recovery process → verify source commit and private state → restore to an isolated non-production environment → validate build/content and provider state without sending → check suppression and X uncertain attempts → obtain required release/send authority → verify production and preserve receipts. Never start a second X publisher or retry an uncertain attempt just to prove recovery.
+
+Before closing steps 11–13, name a real backup person, agree authority limits, select restricted/off-device backup storage with an approved cost, document what is excluded and demonstrate the relevant restores. Do not copy live secrets or entire mailboxes to a repository as a shortcut.
+
+## 5. Evidence index and next gates
+
+- [Issue #11 — dated programme receipts](https://github.com/pratyush738/EarlyLayers/issues/11).
+- [PR #17 — internal foundation review](https://github.com/pratyush738/EarlyLayers/pull/17); current head and checks must be read before merge.
+- [Vercel project](https://vercel.com/early-layers/early-layers-y9qp); member/configuration reads on 9 Nov, no settings changed.
+- [8 Nov X runner receipt](https://github.com/pratyush738/earlylayers-x-manager/actions/runs/42509398264); read-only.
+- Mail evidence in restricted owner mailbox: 3 Nov activation and 6 Nov suspension, both SPF/DKIM/DMARC pass for google.com; only dates/status are recorded here. No private mail body or credential-bearing links copied to GitHub.
+- Tracked source references: [subscription form](../src/components/Subscribe.astro), [external fonts](../src/layouts/Base.astro), [entry state](../src/pages/index.astro), [home state](../src/pages/home.astro), [build configuration](../astro.config.mjs).
+
+Next: obtain live Workspace status and actual charges; reconcile existing costs; verify remaining account roles/recovery; decide data retention and rights with appropriate review; extend source restore to an approved off-device/provider recovery plan. Continue safe dossier/research preparation while account evidence is pending. No domain renewal, payment, external outreach, hire, new newsletter or X queue change is part of this checkpoint.

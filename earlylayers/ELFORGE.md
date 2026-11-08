@@ -1,3 +1,47 @@
+# ELFORGE — current implementation register
+
+Current checkpoint: **9 November 2026**. This is an internal working register, not a certification. The 31 October snapshot below is retained as dated history; its open boxes and package/page counts are not the current baseline.
+
+- [Ordered 60-step implementation queue](ops/ELFORGE-IMPLEMENTATION.md): status, dependencies and evidence needed for each step.
+- [Operating foundation](ops/OPERATING-FOUNDATION.md): scope, accountability, capacity, budget and unresolved governance decisions.
+- [Issue #11](https://github.com/pratyush738/EarlyLayers/issues/11): release receipts and dated decisions. New checkpoints supersede older status statements without deleting history.
+
+## Current verified baseline
+
+| Area | Current state and evidence | Remaining limit / next gate |
+| --- | --- | --- |
+| Production | Main `2e96a0cc25e63c55e6830b881a72ef69437ea816`, [PR #16](https://github.com/pratyush738/EarlyLayers/pull/16); Vercel `dpl_7Eo9WKWr7Z3Dwp4xMsRG7uuiCD1V` READY, exact main SHA verified 9 Nov. [Deployment](https://vercel.com/early-layers/early-layers-y9qp/7Eo9WKWr7Z3Dwp4xMsRG7uuiCD1V). | No production change in this checkpoint. |
+| Record 003 | Published. Public page, research index, RSS and sitemap HTTP 200 on 9 Nov; RSS has 14 items and includes 003. | Documentary evidence and signed analysis have stated limits; no new source-by-source verification today. |
+| Record 002 | [PR #15](https://github.com/pratyush738/EarlyLayers/pull/15) remains draft at `c229322033ee266725f69df1ae4eac971f277f97`. Public route returns expected 404; excluded from RSS/sitemap on 9 Nov. | Evidence, reviewed signed position and exact publication approval remain required. |
+| Dependencies | Current lockfile uses Astro 7.4.5 / Node 24. Fresh `npm audit --json` on 9 Nov reports 0 known vulnerabilities. | A point-in-time advisory check, not a permanent security guarantee. Maintain isolated upgrade/release validation. |
+| Public routes | Home, research, 003, methodology, disclosure, subscribe, RSS and sitemap fetched on 9 Nov; expected statuses. HTTPS www 308 preserves the 003 path to apex, independently 200. | HTTP/text checks only. No fresh comprehensive browser, accessibility, source or performance audit claimed. |
+| Newsletter | Approved 003 edition sent once to 3 subscribers on 5 Nov; provider delivered events plus one owned-inbox receipt. [Receipt](https://github.com/pratyush738/EarlyLayers/issues/11#issuecomment-6653931643). | No resend. No new send/receive test or current subscriber count inferred. Each future finished edition and audience needs approval. |
+| Mail / DMARC | 9 Nov public TXT through resolver 1.1.1.1: `v=DMARC1; p=none; rua=mailto:research@earlylayers.xyz`. Prior Google activation and authorized mail tests are dated receipts in issue #11. | No fresh mailbox check, aggregate-report analysis or enforcement decision today. Buttondown's authentication is distinct from the Google domain's. |
+| X distribution | Read-only current manager main `c50e13dbbedadc087197a2b52a72fab48d2261c7`. [8 Nov run](https://github.com/pratyush738/earlylayers-x-manager/actions/runs/42509398264) succeeded; job 128818959062 reports `nothing_due`, ledger summary approved 5 / published 9. | Summary counts are not individual post verification or approval of a new queue. Historical manifest is not the live ledger. No queue, schedule, allowance or publisher changes. |
+| Capacity / cash | Owner confirmed 9 Nov: more than 24 hours/week; initial cash 2k–5k/month, potentially more later. Plan with 24 hours and ₹2,000–₹5,000 as the working INR assumption. | Flexibility is not approval of extra spend. Obtain actual recurring costs and quotes; no new purchase approved here. |
+| Domain | Owner deferred earlylayers.xyz renewal; recorded deadline 19 Dec 2026. | Owner action remains pending; no renewal, payment or DNS change authorized by this checkpoint. |
+| Institutional readiness | Scope and buyer hypotheses recorded; 60-step queue is proposed for review. | Independent reviewer, backup operator, counsel, customer demand, legal assessment and recovery exercise remain unverified/unfilled. |
+
+## Latest 9 November reactivation and delivery receipt
+
+**Workspace now Active**, verified in live Admin after owner action; research@ inbox accessible. New activation and ₹300 payment-received notices visible 02:38 IST. Fresh authorized owner-only round trip `ELFORGE-20261109-MAIL-01`: business inbox received 02:39, reply reached personal owner INBOX **02:40:03 IST**, SPF/DKIM/DMARC pass for earlylayers.xyz. Two tested paths only; no subscriber newsletter or X send. October Admin transactions show ₹360 usage + ₹64.80 Integrated GST; full current cost total and future collection remain unreconciled. The earlier ₹70.80 balance predates the new payment and is not a current-balance claim. Prior suspension observations below are preserved as history. Domain Active badge does not establish renewal/payment/expiry; no domain action taken. [Full limits](ops/SERVICE-DATA-REGISTER.md).
+
+## Earlier 9 November live Workspace check
+
+Google Admin was inspected read-only in the owner's existing session: **Business Base is Suspended**, Flexible Plan, **₹120/user/month, 3 assigned licences, ₹360 estimated monthly bill**, next billing **1 Dec 2026**. Payment account separately shows balance ₹70.80 and last payment ₹849.60 on 2 Nov. The detail page displays “On 3 Nov 2026”; 6 Nov is the notice date, not an inferred onset date. This supersedes the earlier unknown-current-state observations below. No payment, saved method, tax information, licence, domain or service settings changed. Reactivation and post-reactivation mail verification remain open; the full service-cost total remains unreconciled. See [latest service register](ops/SERVICE-DATA-REGISTER.md).
+
+## 9 November continuation — service and recovery evidence
+
+[Service/data/recovery register](ops/SERVICE-DATA-REGISTER.md) records the current partial inventory. **Newer mail evidence:** a Google-authenticated 6 Nov 11:03 IST notice reports Workspace suspended again after the 3 Nov activation. Current Admin status/charge and mail availability remain unverified; browser inspection timed out and owner input was requested. No payment was attempted. Do not infer current mail operation from prior receipts.
+
+Vercel member read identifies one confirmed OWNER; MFA/recovery and other service rosters remain open. Billing charges returned costs_not_found, not zero. GitHub branch-protection read returned integration-access 403; rulesets returned a plan restriction. No protection enforcement, paid-plan change or repository-visibility change claimed. The local source-only restore verified 69 tracked file blobs; off-device and provider/private-state recovery remain open.
+
+## Historical snapshot — 31 October 2026
+
+The following original register is retained verbatim for traceability. Its statements apply to that date and are superseded where the current checkpoint above supplies newer evidence.
+
+---
+
 # ELFORGE — institutional improvement tracker
 
 Updated 31 October 2026. Treat `done` as verified work only; all other items retain their open status. This file is a working task register, **not** a certification that the whole website has been audited.
