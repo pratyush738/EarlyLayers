@@ -1,0 +1,124 @@
+# ELFORGE — ordered implementation queue
+
+Checkpoint: **9 November 2026**. Owner: **Pratyush Ranjan**. Sequence follows the 60-step blueprint implementation list. This is a living internal queue, not 60 completed controls. [Current baseline](../ELFORGE.md) and [operating foundation](OPERATING-FOUNDATION.md) carry the supporting facts and decisions. Issue [#11](https://github.com/pratyush738/EarlyLayers/issues/11) retains dated release and distribution receipts.
+
+**Status rules:** “verified” means the specified dated evidence exists; “recorded” means a scope/plan is written, not that demand or competence is proved; “partial/open” keeps missing evidence visible; “deferred/conditional” is not a commitment. The present review PR proposes these documents; adoption/merge is separate from preparation. Keep factual corrections dated and additive.
+
+**Execution order:** follow the numbered sequence. Independent desk work can overlap, but a later paid launch cannot bypass independent review, legal, rights, conflict, privacy, terms or pricing gates. Blocked evidence does not stop unrelated safe work. No fixed launch dates until capacity, costs and gating evidence support them.
+
+**Resources confirmed 9 Nov:** owner can provide more than 24 hours/week; plan with 24 scheduled hours and extra buffer. Initial cash range is 2k–5k/month (working assumption INR, ₹2,000–₹5,000); actual invoices and quotes still need reconciliation. Future expansion is not approved expenditure. Proposed weekly allocation is in the foundation document.
+
+## 1. Establish the foundation
+
+| Step | Deliverable | Current state | Acceptance evidence / next gate |
+| ---: | --- | --- | --- |
+| 1 | Reconcile current status | Baseline verified; register prepared | Main/preview/production SHAs, current tracker and distribution receipts, expected draft exclusion; retain dated history. See ../ELFORGE.md. Review this documentation PR before treating the register as adopted. |
+| 2 | Confirm research scope | Recorded scope | Bounded Asian onchain capital-market infrastructure mandate in OPERATING-FOUNDATION.md; proposed additions require an explicit scope decision. |
+| 3 | Define coverage universe and initial readers | Recorded hypothesis | Japan/Hong Kong depth anchors, selective Singapore/Korea, research/strategy/risk readers. Validate demand later; do not claim existing buyers. |
+| 4 | Assign accountability | Partial | Founder accountability recorded; appoint and verify independent reviewer, backup operator and qualified counsel. A responsibility label is not staffing evidence. |
+| 5 | Set capacity and cadence | Capacity confirmed; trial pending | 9 Nov owner: more than 24 hours/week. Proposed 24-hour allocation in foundation; log two weeks of actual hours before promising output/service cadence. |
+| 6 | Prepare an actual budget | Range confirmed; reconciliation open | 9 Nov owner: 2k–5k/month, working INR assumption. Collect existing invoices/renewals and quotes; retain new-purchase approvals. PDF example costs are not approved spend. |
+| 7 | Maintain independence and conflict register | Template prepared; current register open | Covered entities/affiliates, holdings, advisory/commercial/referral and cross-venture interests; fresh dated declaration and decisions. 5 Nov release declaration is not perpetual. |
+| 8 | Obtain written legal-scope assessment | Brief outlined; assessment open | Actual services, customers, jurisdictions, compensation and privacy/rights facts assessed by qualified counsel before the affected paid launch. No engagement or legal opinion claimed. |
+
+## 2. Make operations and the public platform dependable
+
+| Step | Deliverable | Current state | Acceptance evidence / next gate |
+| ---: | --- | --- | --- |
+| 9 | Map data and rights | Open; fields outlined | Inventory provider/data/purpose/access/location/retention/deletion/rights/redistribution, including subscriber suppression and private operational records. |
+| 10 | Review account access and credentials | Open | Named service owners, MFA/recovery, least privilege, stale grants and secret handling checked in actual accounts; exclude credentials from receipts. |
+| 11 | Establish continuity arrangements | Open | Named backup, authorized decisions, recovery contacts/configuration and absence limits accepted by a real person. |
+| 12 | Back up and restore | Open | Document encrypted/restricted backups and perform an isolated restore with dated outcome, gaps and recovery time; a backup file alone does not close this. |
+| 13 | Write and exercise incident procedures | Open | Research error, compromised account, source withdrawal, mail failure, conflicts and founder absence; owner, containment, notification and recovery exercise. |
+| 14 | Enforce release controls | Partial | Existing tests/audits and review practice exist; verify actual branch rules, required checks, reviewer coverage and documented exceptions without claiming an unreadable setting is enabled. |
+| 15 | Maintain dependencies | Initial upgrade resolved; recurring control open | Astro 7.4.5 / Node 24 on main; 9 Nov audit has 0 known vulnerabilities. For later advisories: isolated PR, compatibility research, full tests, exact preview and rollback receipt. |
+| 16 | Fix discovery ordering if needed | Open; recheck required | Compare featured versus newest-by-date behaviour on current home/research and document the intended ordering before a UI change. |
+| 17 | Publish verifiable author/About information | Open | Actual identity/background, scope and business responsibility; no unsupported credentials or institutional claims. |
+| 18 | Review privacy, reuse and contact promises | Open | Match actual providers, data retention, rights/licences and response capability; obtain appropriate review before claiming legal adequacy. |
+| 19 | Improve long-form navigation | Open | Usable contents navigation, clear publication/revision dates, sources and correction trace on representative research pages, verified in preview. |
+| 20 | Provide portable research and citation versions | Open | Readable print/PDF, stable citations, version/date and disclosure; verify exports preserve links and meaning. |
+| 21 | Complete expanded accessibility QA | Partial historical checks; expanded gate open | Actual screen-reader, OS reduced motion, keyboard, 200% zoom and physical-device tasks with browser/device/version and failures recorded. Do not turn HTTP checks into accessibility claims. |
+| 22 | Measure performance honestly | Open | Repeatable lab results with conditions; real field metrics only where available and sufficiently sampled. No invented traffic, conversions or Core Web Vitals. |
+| 23 | Analyse representative DMARC reports | Monitoring DNS verified; analysis open | 9 Nov p=none TXT through 1.1.1.1. Actual representative report window, legitimate senders/alignment and exceptions needed before enforcement; no reports must remain no evidence. |
+| 24 | Preserve controlled distribution | Partial | 003 sent once to 3 with provider/owned-inbox receipts on 5 Nov. Future exact edition/audience approval and suppression check; fresh private X ledger/source review before queue changes. No new sends here. |
+
+## 3. Build a repeatable research system
+
+| Step | Deliverable | Current state | Acceptance evidence / next gate |
+| ---: | --- | --- | --- |
+| 25 | Define research schema and stable IDs | Open | Consistent source, claim, entity, instrument, process and publication IDs; preserve versions and provenance. |
+| 26 | Create the source register | Open; existing research inputs to reconcile | Issuer/title/language/page, publication/effective/retrieval dates, exact URL, archive/hash/version and rights. Access failure is an exception, not verification. |
+| 27 | Build entity dossiers | Open | Ownership and roles: developer/operator/issuer/custodian, claimed permissions versus verified authorization; date and primary evidence. |
+| 28 | Record instrument and settlement rights | Open | Transfer/register/redemption/cash/failure rules and applicable documents. Announcements do not establish actual operating or legal finality. |
+| 29 | Classify every material claim | Partial practice; unified register open | Documented fact, attributed sponsor claim, analytical inference or unknown; exact support/contradiction and claim scope. Do not infer non-existence from missing evidence. |
+| 30 | Create a source refresh queue | Open | Review dates, material-change triggers, sensitivity/rights and stale or inaccessible evidence, with an accountable owner. |
+| 31 | Add independent review | Open; role unfilled | Suitable real reviewer, conflict/scope agreement, recorded challenges/resolutions and sign-off. Founder self-checking is not independent review; engagement needs an approved scope/cost. |
+| 32 | Maintain signed position register | Partial publications; consolidated register open | Dated position, uncertainty, forecast falsifier and review horizon where applicable; preserve historical assessments and charter exceptions. |
+| 33 | Operationalise corrections | Existing published procedure; recurring exercise open | Visible dated trace, original publication date/history, linked corrections and documented subscriber-notification decision; do not silently overwrite. |
+| 34 | Audit historic accuracy and consistency | Open beyond dated release audits | Exact primary documents/links, chronology, classification and cross-page consistency with dated exceptions; reachability is not factual verification. |
+| 35 | Build initial dossier set | Open | Target six or an explicitly narrower verified scope, including non-SBI systems and Record 003 follow-ups; no volume claim without completed dossiers. |
+| 36 | Resolve Record 002 publication gate | Open; stays draft | Adequate source support, bounded defensible argument, reviewed signed position and exact publication approval after preview/source checks. Narrow scope or keep unpublished if evidence is insufficient. |
+
+## 4. Validate a reader job before building a larger product
+
+| Step | Deliverable | Current state | Acceptance evidence / next gate |
+| ---: | --- | --- | --- |
+| 37 | Define useful metrics | Open | Claim traceability/review/corrections/delivery, qualified repeat use and commercial outcomes, with denominators, windows and privacy limits. |
+| 38 | Choose one recurring reader job | Candidate recorded; validation open | Test the foundation candidate against actual team decisions, frequency and present alternatives; choose one bounded job. |
+| 39 | Prepare a sample research package | Open | Comparable dossiers, material-change log and bounded questions; rights/source limits visible; reviewed sample, no fabricated operating evidence. |
+| 40 | Build a simple prototype | Open | PDF/CSV/discussion format sufficient to test the job; avoid expensive software before repeated real use. |
+| 41 | Prepare interviews and shortlist | Open | Clear questions, eligible prospects, consent and reviewed sample. Preparation does not authorize messages. |
+| 42 | Conduct ten professional interviews | Open; outreach requires explicit authorization | Real authorized conversations, anonymised evidence of needs/current workflow and consent; target ten is not a completed metric. |
+| 43 | Identify recurring demand from five teams | Open hypothesis | Five real qualified teams describe recurring problems; record denominator and dissent. Do not substitute compliments or audience count. |
+| 44 | Recruit three eligible design partners | Open | Actual agreements, conflict checks and permitted use; covered-entity compensation rule remains unchanged. |
+| 45 | Observe at least two prototype uses | Open | Repeat tasks, usefulness, feedback and delivery cost recorded with consent; distinguish attendance from actual use. |
+| 46 | Decide whether to proceed or pivot | Open | Use observed demand, alternatives and founder costs to choose a narrower offer, change it or stop. No feature expansion merely to meet the plan. |
+
+## 5. Prepare and test a bounded commercial offer
+
+| Step | Deliverable | Current state | Acceptance evidence / next gate |
+| ---: | --- | --- | --- |
+| 47 | Prepare supplier information pack | Open | True business identity, scope/process/sample, independence, privacy/security evidence and actual controls; no certification claims without proof. |
+| 48 | Prepare reviewed service terms | Open | Deliverables, named users, internal reuse/redistribution, fee/cancellation, support, confidentiality and liability for the actual service; legal review unresolved. |
+| 49 | Check legal eligibility and conflicts | Open | Customer/affiliates versus covered universe, product/jurisdiction perimeter, current interests and written decisions before accepting fees. |
+| 50 | Approve actual pricing and expenditure | Open | Cost/quote evidence, founder hours and approved service scope; choose viable prices and obtain explicit purchase/engagement approvals. Planning range is not authorization. |
+| 51 | Run two bounded paid pilots | Open; gated | Two eligible six-week pilots after legal/conflict/terms/pricing gates, with real questions, deliverables and feedback. No payments from covered entities. |
+| 52 | Deliver agreed research service | Open | Updates and bounded analyst support with correction handling; no customer editorial veto, guarantee or unsupported regulated service. |
+| 53 | Measure pilot economics and outcomes | Open | Actual cash collected, direct costs, hours, repeat use, concentration and renewal evidence, with dates/denominators. |
+| 54 | Offer recurring team licences if earned | Open; conditional | Paid use, affordable delivery, customer eligibility and renewal evidence support expansion; do not prebuild subscriptions before this gate. |
+
+## 6. Scale only where real demand and economics justify it
+
+| Step | Deliverable | Current state | Acceptance evidence / next gate |
+| ---: | --- | --- | --- |
+| 55 | Build a modest research room | Deferred; conditional | Reviewed dossiers, comparisons and changes supporting tested jobs, after repeat-use evidence. |
+| 56 | Add published-only search and exports | Deferred; conditional | Consistent metadata/versioning, permissioned exports and rights checks; draft research must remain excluded. |
+| 57 | Add APIs or integrations only if needed | Deferred; conditional | Multiple real clients need stable data (planning trigger: at least three), adequate rights, support and economics; no speculative API platform. |
+| 58 | Add private workspace capabilities | Deferred; conditional | Real requirement for access roles, saved comparisons or SSO, with security/privacy ownership and tested permissions. |
+| 59 | Add specialists, data and external feedback | Deferred; conditional | Economics and need support appropriate hires/data/roundtables/academic or outside review; consent for testimonials, conflict checks and explicit engagement approvals. |
+| 60 | Run recurring governance reviews | Open; proposed cadence | Weekly operations, monthly editorial/source/financial, quarterly strategy; repeat access, restore and incident reviews. Track customer concentration and independence; recurring habit needs actual dated receipts. |
+
+## First execution cycle — proposed 24 hours
+
+1. Finish and review this baseline/foundation change; preserve the older register (3h).
+2. Reconcile existing service costs and account ownership using authorized accounts; identify missing invoices/access (3h).
+3. Inventory datasets, rights and recovery requirements without copying unnecessary personal data (4h).
+4. Apply a small source/claim schema to one current dossier and record contradictions and unknowns (8h).
+5. Prepare reviewer/counsel briefs and a minimal sample; no hiring or outreach yet (4h).
+6. Review actual hours, evidence gaps, costs and next priorities with the owner (2h).
+
+These are planning allocations, not claims that the work is done. Access, invoice retrieval or an owner's factual declaration may require input; log the missing evidence and continue independent preparation.
+
+## Standing constraints and release gates
+
+- Record 002 stays unpublished in draft PR #15 until its material evidence, signed position and exact publication approval gates close. Record 003 is already published; do not republish or resend it to create an artificial milestone.
+- Current public independence terms prohibit compensation from covered projects in any form at any time. No business-model exception is introduced by this plan.
+- New newsletters require approval of the finished edition and audience. Approved X schedule/publisher/allowance remain unchanged; read the actual current ledger before future distribution decisions, never blindly retry uncertain attempts.
+- Domain renewal is owner-deferred, recorded deadline **19 Dec 2026**. Do not renew, pay or change it in this programme checkpoint.
+- No fabricated legal/regulatory/deployment verification, current mail tests, real-device accessibility, independent review, readership, customer or revenue claims. An unavailable metric remains unavailable.
+- Separate approvals are needed for paid commitments, outreach, hires, new publication and changed account/publishing authority. Prepare concrete drafts/briefs before requesting those decisions.
+- Native apps, broad terminals, elaborate billing and paid ads are deferred. Trading signals, execution, custody and asset management remain outside this research scope.
+
+## How to update this queue
+
+For each material change, record step number, as-of date, responsible person, exact artifact/version, test/review receipt, unresolved limits and next gate. Use review branches and Vercel preview for site releases. Put current pointers and concise receipts in issue #11; preserve historical snapshots rather than editing past evidence to look current. Store private subscriber, credential, reply-token, billing and detailed mail-report data outside public artifacts.
