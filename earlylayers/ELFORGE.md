@@ -6,7 +6,11 @@ Current checkpoint: **9 November 2026**. This is an internal working register, n
 - [Operating foundation](ops/OPERATING-FOUNDATION.md): scope, accountability, capacity, budget and unresolved governance decisions.
 - [Issue #11](https://github.com/pratyush738/EarlyLayers/issues/11): release receipts and dated decisions. New checkpoints supersede older status statements without deleting history.
 
-## Current verified baseline
+## Latest cost/access pointer — 9 November 2026
+
+[Current scoped review](ops/COST-ACCESS-REVIEW-2026-11-09.md): live provider plans, approved prospective Vercel model-sharing opt-out, Google MFA/role checks, dormant-mailbox evidence and an unexecuted preservation-first consolidation plan. Remaining migration, hosting eligibility, costs, rights and recovery gates are explicit. [Issue #11](https://github.com/pratyush738/EarlyLayers/issues/11) carries the latest release/decision receipts. Commit references below are dated checkpoints, not a claim that the live branch never advances.
+
+## Initial verified baseline — start of 9 November review
 
 | Area | Current state and evidence | Remaining limit / next gate |
 | --- | --- | --- |

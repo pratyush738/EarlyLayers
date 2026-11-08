@@ -17,7 +17,7 @@ Checkpoint: **9 November 2026**. Owner: **Pratyush Ranjan**. Sequence follows th
 | 3 | Define coverage universe and initial readers | Recorded hypothesis | Japan/Hong Kong depth anchors, selective Singapore/Korea, research/strategy/risk readers. Validate demand later; do not claim existing buyers. |
 | 4 | Assign accountability | Partial | Founder accountability recorded; appoint and verify independent reviewer, backup operator and qualified counsel. A responsibility label is not staffing evidence. |
 | 5 | Set capacity and cadence | Capacity confirmed; trial pending | 9 Nov owner: more than 24 hours/week. Proposed 24-hour allocation in foundation; log two weeks of actual hours before promising output/service cadence. |
-| 6 | Prepare an actual budget | Range confirmed; scoped cost checks incomplete | 9 Nov owner: 2k–5k/month, working INR assumption. Collect existing invoices/renewals and quotes; retain new-purchase approvals. PDF example costs are not approved spend. |
+| 6 | Prepare an actual budget | Workspace base and three free plans verified; full reconciliation open | 9 Nov owner: 2k–5k/month, working INR assumption. Collect existing invoices/renewals and quotes; retain new-purchase approvals. PDF example costs are not approved spend. |
 | 7 | Maintain independence and conflict register | Template prepared; current register open | Covered entities/affiliates, holdings, advisory/commercial/referral and cross-venture interests; fresh dated declaration and decisions. 5 Nov release declaration is not perpetual. |
 | 8 | Obtain written legal-scope assessment | Brief outlined; assessment open | Actual services, customers, jurisdictions, compensation and privacy/rights facts assessed by qualified counsel before the affected paid launch. No engagement or legal opinion claimed. |
 
@@ -25,8 +25,8 @@ Checkpoint: **9 November 2026**. Owner: **Pratyush Ranjan**. Sequence follows th
 
 | Step | Deliverable | Current state | Acceptance evidence / next gate |
 | ---: | --- | --- | --- |
-| 9 | Map data and rights | Partial inventory prepared; provider/rights review open | Inventory provider/data/purpose/access/location/retention/deletion/rights/redistribution, including subscriber suppression and private operational records. |
-| 10 | Review account access and credentials | Vercel owner verified; wider access/recovery open | Named service owners, MFA/recovery, least privilege, stale grants and secret handling checked in actual accounts; exclude credentials from receipts. |
+| 9 | Map data and rights | Partial inventory; approved Vercel training opt-out verified | Inventory provider/data/purpose/access/location/retention/deletion/rights/redistribution, including subscriber suppression and private operational records. |
+| 10 | Review account access and credentials | Google roles/MFA and selected provider checks verified; gaps open | Named service owners, MFA/recovery, least privilege, stale grants and secret handling checked in actual accounts; exclude credentials from receipts. |
 | 11 | Establish continuity arrangements | Open | Named backup, authorized decisions, recovery contacts/configuration and absence limits accepted by a real person. |
 | 12 | Back up and restore | Local source restore verified; broader recovery open | Document encrypted/restricted backups and perform an isolated restore with dated outcome, gaps and recovery time; a backup file alone does not close this. |
 | 13 | Write and exercise incident procedures | Open | Research error, compromised account, source withdrawal, mail failure, conflicts and founder absence; owner, containment, notification and recovery exercise. |
@@ -154,3 +154,14 @@ This supersedes the earlier unchecked live-status task; it does not close step 6
 - [ ] Whole current cost reconciliation, future payment collection, wider access/recovery and representative DMARC analysis remain open.
 
 Earlier reactivation/mail-verification boxes are superseded for this tested checkpoint, not deleted. Current resulting balance after the owner's new payment is unverified. No newsletter resend, third-party recipient, X action or domain renewal. The active domain-registration badge does not prove renewal payment or a changed deadline. See [latest register](SERVICE-DATA-REGISTER.md).
+
+## Cost/access checkpoint — 9 November 2026
+
+- [x] Buttondown Free, Vercel Hobby Active and Cloudflare zone/Workers Free plans inspected.
+- [x] Owner-approved Vercel training preference disabled and confirmed after reload.
+- [x] Google owner super-admin / 2-step ON; two dormant users no admin role / 2-step OFF. Wider provider MFA and organisation enforcement remain open.
+- [x] Scoped dormant-mailbox dependency investigation and preservation-first plan prepared, including positive-controlled seven-day mail logs.
+- [ ] Preservation, older/per-user/external identity checks and exact migration approval; no users/licences changed.
+- [ ] Commercial hosting eligibility/approved budget, remaining costs, rights/retention and recovery exercises.
+
+[Review and source links](COST-ACCESS-REVIEW-2026-11-09.md). Potential savings are not actual savings; a prepared migration is not an executed one.
