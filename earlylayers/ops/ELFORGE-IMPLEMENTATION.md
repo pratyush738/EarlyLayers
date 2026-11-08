@@ -2,7 +2,7 @@
 
 Checkpoint: **9 November 2026**. Owner: **Pratyush Ranjan**. Sequence follows the 60-step blueprint implementation list. This is a living internal queue, not 60 completed controls. [Current baseline](../ELFORGE.md) and [operating foundation](OPERATING-FOUNDATION.md) carry the supporting facts and decisions. Issue [#11](https://github.com/pratyush738/EarlyLayers/issues/11) retains dated release and distribution receipts.
 
-**Status rules:** “verified” means the specified dated evidence exists; “recorded” means a scope/plan is written, not that demand or competence is proved; “partial/open” keeps missing evidence visible; “deferred/conditional” is not a commitment. The present review PR proposes these documents; adoption/merge is separate from preparation. Keep factual corrections dated and additive.
+**Status rules:** “verified” means the specified dated evidence exists; “recorded” means a scope/plan is written, not that demand or competence is proved; “partial/open” keeps missing evidence visible; “deferred/conditional” is not a commitment. The foundation and subsequent controls documents were adopted through merged PRs #17–19. New proposals remain distinct from verified controls. Keep factual corrections dated and additive.
 
 **Execution order:** follow the numbered sequence. Independent desk work can overlap, but a later paid launch cannot bypass independent review, legal, rights, conflict, privacy, terms or pricing gates. Blocked evidence does not stop unrelated safe work. No fixed launch dates until capacity, costs and gating evidence support them.
 
@@ -12,7 +12,7 @@ Checkpoint: **9 November 2026**. Owner: **Pratyush Ranjan**. Sequence follows th
 
 | Step | Deliverable | Current state | Acceptance evidence / next gate |
 | ---: | --- | --- | --- |
-| 1 | Reconcile current status | Baseline verified; register prepared | Main/preview/production SHAs, current tracker and distribution receipts, expected draft exclusion; retain dated history. See ../ELFORGE.md. Review this documentation PR before treating the register as adopted. |
+| 1 | Reconcile current status | Baseline verified; register adopted in PR #17 | Main/preview/production SHAs, current tracker and distribution receipts, expected draft exclusion; retain dated history. See ../ELFORGE.md. PR #17 is merged; later checkpoints must retain dated history and current receipts. |
 | 2 | Confirm research scope | Recorded scope | Bounded Asian onchain capital-market infrastructure mandate in OPERATING-FOUNDATION.md; proposed additions require an explicit scope decision. |
 | 3 | Define coverage universe and initial readers | Recorded hypothesis | Japan/Hong Kong depth anchors, selective Singapore/Korea, research/strategy/risk readers. Validate demand later; do not claim existing buyers. |
 | 4 | Assign accountability | Partial | Founder accountability recorded; appoint and verify independent reviewer, backup operator and qualified counsel. A responsibility label is not staffing evidence. |
@@ -28,11 +28,11 @@ Checkpoint: **9 November 2026**. Owner: **Pratyush Ranjan**. Sequence follows th
 | 9 | Map data and rights | Partial inventory; approved Vercel training opt-out verified | Inventory provider/data/purpose/access/location/retention/deletion/rights/redistribution, including subscriber suppression and private operational records. |
 | 10 | Review account access and credentials | Google roles/MFA and selected provider checks verified; gaps open | Named service owners, MFA/recovery, least privilege, stale grants and secret handling checked in actual accounts; exclude credentials from receipts. |
 | 11 | Establish continuity arrangements | Open | Named backup, authorized decisions, recovery contacts/configuration and absence limits accepted by a real person. |
-| 12 | Back up and restore | Local source restore verified; broader recovery open | Document encrypted/restricted backups and perform an isolated restore with dated outcome, gaps and recovery time; a backup file alone does not close this. |
-| 13 | Write and exercise incident procedures | Open | Research error, compromised account, source withdrawal, mail failure, conflicts and founder absence; owner, containment, notification and recovery exercise. |
+| 12 | Back up and restore | Local source restore verified; two approved mailbox exports In progress; broader recovery open | Document encrypted/restricted backups and perform an isolated restore with dated outcome, gaps and recovery time; a backup file alone does not close this. |
+| 13 | Write and exercise incident procedures | Draft procedures prepared for review; exercises open | Research error, compromised account, source withdrawal, mail failure, conflicts and founder absence; owner, containment, notification and recovery exercise. |
 | 14 | Enforce release controls | Manual review evidenced; enforcement unverified | Existing tests/audits and review practice exist; verify actual branch rules, required checks, reviewer coverage and documented exceptions without claiming an unreadable setting is enabled. |
 | 15 | Maintain dependencies | Initial upgrade resolved; recurring control open | Astro 7.4.5 / Node 24 on main; 9 Nov audit has 0 known vulnerabilities. For later advisories: isolated PR, compatibility research, full tests, exact preview and rollback receipt. |
-| 16 | Fix discovery ordering if needed | Change implemented; release state in issue #11 | Browser confirmed older 005 under Latest verdict. Shared collection now sorts by original publication date, with record-number tie break; local order/draft-exclusion assertions and 16 tests / 22-page audit pass. Exact preview and production receipts must close release verification; see maintenance/2026-11-09-publication-order.md and issue #11. |
+| 16 | Fix discovery ordering if needed | Released and verified through PR #18 | Browser confirmed older 005 under Latest verdict. Shared collection now sorts by original publication date, with record-number tie break; local order/draft-exclusion assertions and 16 tests / 22-page audit pass. Exact preview and production receipts closed release verification on 9 November; see maintenance/2026-11-09-publication-order.md and issue #11. |
 | 17 | Publish verifiable author/About information | Open | Actual identity/background, scope and business responsibility; no unsupported credentials or institutional claims. |
 | 18 | Review privacy, reuse and contact promises | Open | Match actual providers, data retention, rights/licences and response capability; obtain appropriate review before claiming legal adequacy. |
 | 19 | Improve long-form navigation | Open | Usable contents navigation, clear publication/revision dates, sources and correction trace on representative research pages, verified in preview. |
@@ -165,3 +165,17 @@ Earlier reactivation/mail-verification boxes are superseded for this tested chec
 - [ ] Commercial hosting eligibility/approved budget, remaining costs, rights/retention and recovery exercises.
 
 [Review and source links](COST-ACCESS-REVIEW-2026-11-09.md). Potential savings are not actual savings; a prepared migration is not an executed one.
+
+
+## Progress and preservation checkpoint — 9 November 2026
+
+The [full 60-step status sheet](PROGRAMME-PROGRESS-2026-11-09.md) distinguishes two verified, closed dated deliverables (1 and 16), two documented planning items (2–3), partial work and open/conditional gates. This is not a claim that only two improvements shipped, nor that a larger step is complete because one control exists. Phase 1 remains unfinished while independent Phase 2 work proceeds.
+
+- [x] Exact main b373e4326c0a20043e6cb59782f5448283dd8d92 and issue #11 re-read.
+- [x] Owner-approved Google exports for noreply@ and pratyushranjan@ started 9 Nov 03:42/03:43 IST; exact single-user scopes verified; both In progress. research@ excluded. [Receipt](https://github.com/pratyush738/EarlyLayers/issues/11#issuecomment-6727884018).
+- [x] [Incident procedures](INCIDENT-PROCEDURES.md) drafted for review, covering research errors, compromise, source withdrawal, mail/site/delivery failure, conflicts and founder absence.
+- [ ] Exports complete, errors reviewed, archives downloaded and readable contents verified. Minimum documented availability is 48 hours after start; not a promised completion time.
+- [ ] Exact alias cutover/rollback and retirement approval, controlled delivery checks and actual licence/billing reduction. No account/licence change or realised saving.
+- [ ] Owner-participated incident exercises, backup operator, independent review and remaining Phase 1 gates. A procedure draft is not a drill or recovery capability.
+
+The progress and procedure additions are review artifacts until adopted. No public research, subscriber send, X schedule, hosting plan, access grant, credential or deferred domain-renewal change follows from this checkpoint.
