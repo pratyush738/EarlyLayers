@@ -1,0 +1,413 @@
+{
+  "asOfLocalDate": "2026-11-10",
+  "timezone": "Asia/Kolkata",
+  "productionSHA": "83b79368a69f4d86b5629aefb2cdcb1d25a43d37",
+  "method": "Google PageSpeed Insights normal UI; only public site URLs submitted; no site telemetry added",
+  "precision": "Metrics as displayed in UI, including rounded seconds; not extracted millisecond precision",
+  "reports": [
+    {
+      "page": "home",
+      "device": "Desktop",
+      "run": 1,
+      "reportUrl": "https://pagespeed.web.dev/analysis/https-earlylayers-xyz-home/z5z0b4lj9k?form_factor=desktop",
+      "performanceScore": 100,
+      "FCP": {
+        "value": 0.2,
+        "unit": "s"
+      },
+      "LCP": {
+        "value": 0.2,
+        "unit": "s"
+      },
+      "TBT": {
+        "value": 0.0,
+        "unit": "ms"
+      },
+      "CLS": {
+        "value": 0.044,
+        "unit": "unitless"
+      },
+      "SI": {
+        "value": 0.4,
+        "unit": "s"
+      },
+      "fieldData": "No Data",
+      "captured": "Nov 10, 2026, 12:54 AM GMT+5:30",
+      "lighthouseVersion": "13.6.0",
+      "emulation": "Desktop with Lighthouse 13.6.0",
+      "throttling": "Custom throttling (numeric settings not exposed in captured UI)",
+      "browser": "HeadlessChromium 157.0.8103.38 with lr"
+    },
+    {
+      "page": "home",
+      "device": "Desktop",
+      "run": 2,
+      "reportUrl": "https://pagespeed.web.dev/analysis/https-earlylayers-xyz-home/bu3y7e00mo?form_factor=desktop",
+      "performanceScore": 100,
+      "FCP": {
+        "value": 0.2,
+        "unit": "s"
+      },
+      "LCP": {
+        "value": 0.2,
+        "unit": "s"
+      },
+      "TBT": {
+        "value": 0.0,
+        "unit": "ms"
+      },
+      "CLS": {
+        "value": 0.044,
+        "unit": "unitless"
+      },
+      "SI": {
+        "value": 0.2,
+        "unit": "s"
+      },
+      "fieldData": "No Data",
+      "captured": "Nov 10, 2026, 12:58 AM GMT+5:30",
+      "lighthouseVersion": "13.6.0",
+      "emulation": "Desktop with Lighthouse 13.6.0",
+      "throttling": "Custom throttling (numeric settings not exposed in captured UI)",
+      "browser": "HeadlessChromium 157.0.8103.38 with lr"
+    },
+    {
+      "page": "home",
+      "device": "Mobile",
+      "run": 1,
+      "reportUrl": "https://pagespeed.web.dev/analysis/https-earlylayers-xyz-home/z5z0b4lj9k?form_factor=mobile",
+      "performanceScore": 100,
+      "FCP": {
+        "value": 0.8,
+        "unit": "s"
+      },
+      "LCP": {
+        "value": 0.8,
+        "unit": "s"
+      },
+      "TBT": {
+        "value": 0.0,
+        "unit": "ms"
+      },
+      "CLS": {
+        "value": 0.035,
+        "unit": "unitless"
+      },
+      "SI": {
+        "value": 0.8,
+        "unit": "s"
+      },
+      "fieldData": "No Data",
+      "captured": "Nov 10, 2026, 12:54 AM GMT+5:30",
+      "lighthouseVersion": "13.6.0",
+      "emulation": "Moto G Power with Lighthouse 13.6.0",
+      "throttling": "Slow 4G",
+      "browser": "HeadlessChromium 157.0.8103.38 with lr"
+    },
+    {
+      "page": "home",
+      "device": "Mobile",
+      "run": 2,
+      "reportUrl": "https://pagespeed.web.dev/analysis/https-earlylayers-xyz-home/bu3y7e00mo?form_factor=mobile",
+      "performanceScore": 100,
+      "FCP": {
+        "value": 0.8,
+        "unit": "s"
+      },
+      "LCP": {
+        "value": 0.8,
+        "unit": "s"
+      },
+      "TBT": {
+        "value": 0.0,
+        "unit": "ms"
+      },
+      "CLS": {
+        "value": 0.035,
+        "unit": "unitless"
+      },
+      "SI": {
+        "value": 0.8,
+        "unit": "s"
+      },
+      "fieldData": "No Data",
+      "captured": "Nov 10, 2026, 12:58 AM GMT+5:30",
+      "lighthouseVersion": "13.6.0",
+      "emulation": "Moto G Power with Lighthouse 13.6.0",
+      "throttling": "Slow 4G",
+      "browser": "HeadlessChromium 157.0.8103.38 with lr"
+    },
+    {
+      "page": "record003",
+      "device": "Desktop",
+      "run": 1,
+      "reportUrl": "https://pagespeed.web.dev/analysis/https-earlylayers-xyz-research-003-tokenized-securities-stack/ddzlsh9uwd?form_factor=desktop",
+      "performanceScore": 96,
+      "FCP": {
+        "value": 0.3,
+        "unit": "s"
+      },
+      "LCP": {
+        "value": 0.3,
+        "unit": "s"
+      },
+      "TBT": {
+        "value": 0.0,
+        "unit": "ms"
+      },
+      "CLS": {
+        "value": 0.126,
+        "unit": "unitless"
+      },
+      "SI": {
+        "value": 0.3,
+        "unit": "s"
+      },
+      "fieldData": "No Data",
+      "captured": "Nov 10, 2026, 12:55 AM GMT+5:30",
+      "lighthouseVersion": "13.6.0",
+      "emulation": "Desktop with Lighthouse 13.6.0",
+      "throttling": "Custom throttling (numeric settings not exposed in captured UI)",
+      "browser": "HeadlessChromium 157.0.8103.38 with lr"
+    },
+    {
+      "page": "record003",
+      "device": "Desktop",
+      "run": 2,
+      "reportUrl": "https://pagespeed.web.dev/analysis/https-earlylayers-xyz-research-003-tokenized-securities-stack/usuts0jwkt?form_factor=desktop",
+      "performanceScore": 96,
+      "FCP": {
+        "value": 0.3,
+        "unit": "s"
+      },
+      "LCP": {
+        "value": 0.3,
+        "unit": "s"
+      },
+      "TBT": {
+        "value": 0.0,
+        "unit": "ms"
+      },
+      "CLS": {
+        "value": 0.126,
+        "unit": "unitless"
+      },
+      "SI": {
+        "value": 0.3,
+        "unit": "s"
+      },
+      "fieldData": "No Data",
+      "captured": "Nov 10, 2026, 1:00 AM GMT+5:30",
+      "lighthouseVersion": "13.6.0",
+      "emulation": "Desktop with Lighthouse 13.6.0",
+      "throttling": "Custom throttling (numeric settings not exposed in captured UI)",
+      "browser": "HeadlessChromium 157.0.8103.38 with lr"
+    },
+    {
+      "page": "record003",
+      "device": "Desktop",
+      "run": 3,
+      "reportUrl": "https://pagespeed.web.dev/analysis/https-earlylayers-xyz-research-003-tokenized-securities-stack/9gb7rqyh3b?form_factor=desktop",
+      "performanceScore": 100,
+      "FCP": {
+        "value": 0.3,
+        "unit": "s"
+      },
+      "LCP": {
+        "value": 0.3,
+        "unit": "s"
+      },
+      "TBT": {
+        "value": 0.0,
+        "unit": "ms"
+      },
+      "CLS": {
+        "value": 0.0,
+        "unit": "unitless"
+      },
+      "SI": {
+        "value": 0.3,
+        "unit": "s"
+      },
+      "fieldData": "No Data",
+      "captured": "Nov 10, 2026, 1:01 AM GMT+5:30",
+      "lighthouseVersion": "13.6.0",
+      "emulation": "Desktop with Lighthouse 13.6.0",
+      "throttling": "Custom throttling (numeric settings not exposed in captured UI)",
+      "browser": "HeadlessChromium 157.0.8103.38 with lr"
+    },
+    {
+      "page": "record003",
+      "device": "Mobile",
+      "run": 1,
+      "reportUrl": "https://pagespeed.web.dev/analysis/https-earlylayers-xyz-research-003-tokenized-securities-stack/ddzlsh9uwd?form_factor=mobile",
+      "performanceScore": 100,
+      "FCP": {
+        "value": 0.9,
+        "unit": "s"
+      },
+      "LCP": {
+        "value": 0.9,
+        "unit": "s"
+      },
+      "TBT": {
+        "value": 0.0,
+        "unit": "ms"
+      },
+      "CLS": {
+        "value": 0.02,
+        "unit": "unitless"
+      },
+      "SI": {
+        "value": 0.9,
+        "unit": "s"
+      },
+      "fieldData": "No Data",
+      "captured": "Nov 10, 2026, 12:55 AM GMT+5:30",
+      "lighthouseVersion": "13.6.0",
+      "emulation": "Moto G Power with Lighthouse 13.6.0",
+      "throttling": "Slow 4G",
+      "browser": "HeadlessChromium 157.0.8103.38 with lr"
+    },
+    {
+      "page": "record003",
+      "device": "Mobile",
+      "run": 2,
+      "reportUrl": "https://pagespeed.web.dev/analysis/https-earlylayers-xyz-research-003-tokenized-securities-stack/usuts0jwkt?form_factor=mobile",
+      "performanceScore": 100,
+      "FCP": {
+        "value": 0.9,
+        "unit": "s"
+      },
+      "LCP": {
+        "value": 0.9,
+        "unit": "s"
+      },
+      "TBT": {
+        "value": 0.0,
+        "unit": "ms"
+      },
+      "CLS": {
+        "value": 0.02,
+        "unit": "unitless"
+      },
+      "SI": {
+        "value": 0.9,
+        "unit": "s"
+      },
+      "fieldData": "No Data",
+      "captured": "Nov 10, 2026, 1:00 AM GMT+5:30",
+      "lighthouseVersion": "13.6.0",
+      "emulation": "Moto G Power with Lighthouse 13.6.0",
+      "throttling": "Slow 4G",
+      "browser": "HeadlessChromium 157.0.8103.38 with lr"
+    },
+    {
+      "page": "record003",
+      "device": "Mobile",
+      "run": 3,
+      "reportUrl": "https://pagespeed.web.dev/analysis/https-earlylayers-xyz-research-003-tokenized-securities-stack/9gb7rqyh3b?form_factor=mobile",
+      "performanceScore": 100,
+      "FCP": {
+        "value": 0.9,
+        "unit": "s"
+      },
+      "LCP": {
+        "value": 0.9,
+        "unit": "s"
+      },
+      "TBT": {
+        "value": 0.0,
+        "unit": "ms"
+      },
+      "CLS": {
+        "value": 0.02,
+        "unit": "unitless"
+      },
+      "SI": {
+        "value": 0.9,
+        "unit": "s"
+      },
+      "fieldData": "No Data",
+      "captured": "Nov 10, 2026, 1:01 AM GMT+5:30",
+      "lighthouseVersion": "13.6.0",
+      "emulation": "Moto G Power with Lighthouse 13.6.0",
+      "throttling": "Slow 4G",
+      "browser": "HeadlessChromium 157.0.8103.38 with lr"
+    },
+    {
+      "page": "subscribe",
+      "device": "Desktop",
+      "run": 1,
+      "reportUrl": "https://pagespeed.web.dev/analysis/https-earlylayers-xyz-subscribe/fnjgp67erp?form_factor=desktop",
+      "performanceScore": 100,
+      "FCP": {
+        "value": 0.4,
+        "unit": "s"
+      },
+      "LCP": {
+        "value": 0.4,
+        "unit": "s"
+      },
+      "TBT": {
+        "value": 0.0,
+        "unit": "ms"
+      },
+      "CLS": {
+        "value": 0.0,
+        "unit": "unitless"
+      },
+      "SI": {
+        "value": 0.4,
+        "unit": "s"
+      },
+      "fieldData": "No Data",
+      "captured": "Nov 10, 2026, 12:57 AM GMT+5:30",
+      "lighthouseVersion": "13.6.0",
+      "emulation": "Desktop with Lighthouse 13.6.0",
+      "throttling": "Custom throttling (numeric settings not exposed in captured UI)",
+      "browser": "HeadlessChromium 157.0.8103.38 with lr"
+    },
+    {
+      "page": "subscribe",
+      "device": "Mobile",
+      "run": 1,
+      "reportUrl": "https://pagespeed.web.dev/analysis/https-earlylayers-xyz-subscribe/fnjgp67erp?form_factor=mobile",
+      "performanceScore": 100,
+      "FCP": {
+        "value": 0.8,
+        "unit": "s"
+      },
+      "LCP": {
+        "value": 0.8,
+        "unit": "s"
+      },
+      "TBT": {
+        "value": 0.0,
+        "unit": "ms"
+      },
+      "CLS": {
+        "value": 0.009,
+        "unit": "unitless"
+      },
+      "SI": {
+        "value": 0.8,
+        "unit": "s"
+      },
+      "fieldData": "No Data",
+      "captured": "Nov 10, 2026, 12:57 AM GMT+5:30",
+      "lighthouseVersion": "13.6.0",
+      "emulation": "Moto G Power with Lighthouse 13.6.0",
+      "throttling": "Slow 4G",
+      "browser": "HeadlessChromium 157.0.8103.38 with lr"
+    }
+  ],
+  "fieldMetrics": "Unavailable in captured PageSpeed page/device panels; no zero-reader or field-CWV inference",
+  "limitations": [
+    "Representative 3 pages only; unequal repeated sample sizes",
+    "Hosted Google lab, not controlled local hardware or fixed datacenter; full numeric throttle settings unavailable",
+    "No measured INP, screen-reader/device certification or qualified-reader metrics",
+    "Two article desktop runs CLS0.126 and one0; investigate font-loading variability, not a fixed universal outcome"
+  ],
+  "apiAttempt": "One keyless PageSpeed API request returned429quota; no key/account/billing created"
+}

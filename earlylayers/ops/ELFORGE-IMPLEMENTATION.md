@@ -2,7 +2,7 @@
 
 Checkpoint: **10 November 2026**. Owner: **Pratyush Ranjan**. Sequence follows the 60-step blueprint implementation list. This is a living internal queue, not 60 completed controls. [Current baseline](../ELFORGE.md) and [operating foundation](OPERATING-FOUNDATION.md) carry the supporting facts and decisions. Issue [#11](https://github.com/pratyush738/EarlyLayers/issues/11) retains dated release and distribution receipts.
 
-**Status rules:** “verified” means the specified dated evidence exists; “recorded” means a scope/plan is written, not that demand or competence is proved; “partial/open” keeps missing evidence visible; “deferred/conditional” is not a commitment. The foundation and subsequent controls documents were adopted through merged PRs #17–20. New proposals remain distinct from verified controls. Keep factual corrections dated and additive.
+**Status rules:** “verified” means the specified dated evidence exists; “recorded” means a scope/plan is written, not that demand or competence is proved; “partial/open” keeps missing evidence visible; “deferred/conditional” is not a commitment. The foundation and subsequent controls documents were adopted through merged PRs #17–21. New proposals remain distinct from verified controls. Keep factual corrections dated and additive.
 
 **Execution order:** follow the numbered sequence. Independent desk work can overlap, but a later paid launch cannot bypass independent review, legal, rights, conflict, privacy, terms or pricing gates. Blocked evidence does not stop unrelated safe work. No fixed launch dates until capacity, costs and gating evidence support them.
 
@@ -38,7 +38,7 @@ Checkpoint: **10 November 2026**. Owner: **Pratyush Ranjan**. Sequence follows t
 | 19 | Improve long-form navigation | Open | Usable contents navigation, clear publication/revision dates, sources and correction trace on representative research pages, verified in preview. |
 | 20 | Provide portable research and citation versions | Open | Readable print/PDF, stable citations, version/date and disclosure; verify exports preserve links and meaning. |
 | 21 | Complete expanded accessibility QA | Partial historical checks; expanded gate open | Actual screen-reader, OS reduced motion, keyboard, 200% zoom and physical-device tasks with browser/device/version and failures recorded. Do not turn HTTP checks into accessibility claims. |
-| 22 | Measure performance honestly | Open | Repeatable lab results with conditions; real field metrics only where available and sufficiently sampled. No invented traffic, conversions or Core Web Vitals. |
+| 22 | Measure performance honestly | Initial dated lab baseline verified; field metrics unavailable; 22-F1 follow-up open | Repeatable lab results with conditions; real field metrics only where available and sufficiently sampled. No invented traffic, conversions or Core Web Vitals. |
 | 23 | Analyse representative DMARC reports | Monitoring DNS verified; analysis open | 9 Nov p=none TXT through 1.1.1.1. Actual representative report window, legitimate senders/alignment and exceptions needed before enforcement; no reports must remain no evidence. |
 | 24 | Preserve controlled distribution | Partial | 003 sent once to 3 with provider/owned-inbox receipts on 5 Nov. Future exact edition/audience approval and suppression check; fresh private X ledger/source review before queue changes. No new sends here. |
 
@@ -63,7 +63,7 @@ Checkpoint: **10 November 2026**. Owner: **Pratyush Ranjan**. Sequence follows t
 
 | Step | Deliverable | Current state | Acceptance evidence / next gate |
 | ---: | --- | --- | --- |
-| 37 | Define useful metrics | Open | Claim traceability/review/corrections/delivery, qualified repeat use and commercial outcomes, with denominators, windows and privacy limits. |
+| 37 | Define useful metrics | Proposed dictionary and actual availability prepared; reader/commercial baselines open | Claim traceability/review/corrections/delivery, qualified repeat use and commercial outcomes, with denominators, windows and privacy limits. |
 | 38 | Choose one recurring reader job | Candidate recorded; validation open | Test the foundation candidate against actual team decisions, frequency and present alternatives; choose one bounded job. |
 | 39 | Prepare a sample research package | Open | Comparable dossiers, material-change log and bounded questions; rights/source limits visible; reviewed sample, no fabricated operating evidence. |
 | 40 | Build a simple prototype | Open | PDF/CSV/discussion format sufficient to test the job; avoid expensive software before repeated real use. |
@@ -190,3 +190,14 @@ The progress and procedure additions are review artifacts until adopted. No publ
 - [ ] Current Google export status on 10 Nov cannot be reverified: Admin requires identity verification again. Last verified 9 Nov status: both In progress. Availability is documented no earlier than 11 Nov about 03:43 IST; no completed/downloaded/readable backup, account retirement or savings claimed.
 
 Current proposed count: **2 Verified, 2 Documented, 21 Partial, 30 Open, 5 Conditional = 60**. [10 November full status](PROGRAMME-PROGRESS-2026-11-10.md) supersedes the earlier sheet as a dated progress view; earlier evidence is retained. New register/pilot additions remain review artifacts until adopted. No public research, newsletter/X, account/permission, paid plan, DNS or deferred domain-renewal change.
+
+
+## 10 November performance continuation
+
+- [x] PR #21 adopted internal conflict/evidence pilot at main **83b79368a69f4d86b5629aefb2cdcb1d25a43d37**. Production dpl_DKzfbTdJeW9L3KaWeFTRaUB84LKh READY; 16 tests / 22-page audit in returned truncated logs; public home/article/subscribe 200, actual draft 002 and internal pilot route 404. Pilot independent review/full adoption remain separate gates.
+- [x] Step 22 initial [performance baseline](PERFORMANCE-BASELINE-2026-11-10.md): 12 Google PSI page/device reports across 3 representative pages, recorded versions/conditions and repeats; field panels No Data. No reader/field-CWV inference.
+- [ ] Finding 22-F1: Record 003 desktop CLS 0.126 in 2 of 3 lab reports, 0 in the third; investigate font loading and verify a separate fix. Measurement completion is not defect closure.
+- [x] [Metrics definitions/availability](METRICS-AND-AVAILABILITY.md) prepared; step 37 Partial, not a deployed tracker or populated reader/commercial baseline.
+- [ ] Google owner verification and actual archive completion/download/readability; no user/licence retirement. Prior last-verified state remains 9 Nov In progress, not a fresh 10 Nov read.
+
+Strict current count after the dated measurement: **3 Verified (1, 16, 22), 2 Documented, 22 Partial, 28 Open, 5 Conditional = 60**. [Updated progress view](PROGRAMME-PROGRESS-2026-11-10.md) records the prior snapshot and why step22 closes only its stated measurement deliverable. Phase 1 remains unfinished; Phase 2 active. No site style/font/content, telemetry, sending, access, paid plan, DNS or deferred domain-renewal change in this continuation.

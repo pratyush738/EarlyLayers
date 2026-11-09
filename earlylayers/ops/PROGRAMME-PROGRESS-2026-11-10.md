@@ -1,31 +1,32 @@
 # EarlyLayers — full programme progress checklist
 
-**As of 10 November 2026. Owner: Pratyush Ranjan.** Released baseline: main `abea3e10560c9b6df8baf716624cc2e2b20e7e4d` after PR #20. New conflict/register/pilot artifacts are prepared for review; their preparation is not an adopted control or independent review.
+**10 November 2026, performance-baseline checkpoint. Owner: Pratyush Ranjan.** Main baseline after PR #21: `83b79368a69f4d86b5629aefb2cdcb1d25a43d37`. The performance/metrics documents are current measurement and preparation artifacts; independent review, broader recovery and reader/commercial validation remain open.
 
-**Where we are:** Phase 1 remains unfinished; Phase 2 work is active on costs, data/access and recovery (6, 9, 10, 12–13). Independent Phase 3 desk work now applies a source/claim field contract to one bounded subset (25, 26, 29, 30). This is not completion of every step up to 30.
+**Where we are:** Phase 1 unfinished, Phase 2 active. Work on costs/data/access/recovery (6, 9, 10, 12–13) continues; Phase 3 evidence pilot and Phase 4 metric-definition desk work can overlap. We have not completed every step through 37.
 
-**Count:** 2 Verified / 2 Documented / 21 Partial / 30 Open / 5 Conditional = **60**. Verified means the complete dated acceptance deliverable: only 1 and 16 are closed. Steps 2–3 remain written scope/reader hypotheses. The count is not an effort percentage or institutional-readiness score. Three formerly Open items (25, 26, 30) now have partial pilot artifacts; no additional full step is closed.
+**Count: 3 Verified / 2 Documented / 22 Partial / 28 Open / 5 Conditional = 60.** Closed dated deliverables are 1 (status reconciliation), 16 (discovery ordering), 22 (initial honest performance measurement). The new closure is the stated step 22 measurement gate: actual repeat lab results/conditions and honest unavailable field data. It is not a font-fix, field-CWV, whole-site or institutional-readiness pass.
+
+**Trace:** the earlier 10 November snapshot at [PR #21 head](https://github.com/pratyush738/EarlyLayers/blob/4b2fed55ff8bd93a0cfe4d9230524ca4b24a22e1/earlylayers/ops/PROGRAMME-PROGRESS-2026-11-10.md) counted 2 Verified / 2 Documented / 21 Partial / 30 Open / 5 Conditional. Step 22 moves Open → Verified;37 moves Open → Partial. Prior dated receipts and signed research are retained. No effort-weighted percentage claimed.
 
 ## Phase view
 
 | Phase | Steps | Verified | Documented | Partial | Open | Conditional |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | 1. Foundation | 1–8 | 1 | 2 | 5 | 0 | 0 |
-| 2. Dependable operations/platform | 9–24 | 1 | 0 | 9 | 6 | 0 |
-| 3. Repeatable research system | 25–36 | 0 | 0 | 6 | 6 | 0 |
-| 4. Reader-job validation | 37–46 | 0 | 0 | 1 | 9 | 0 |
-| 5. Bounded commercial offer | 47–54 | 0 | 0 | 0 | 8 | 0 |
+| 2. Operations/platform | 9–24 | 2 | 0 | 9 | 5 | 0 |
+| 3. Research system | 25–36 | 0 | 0 | 6 | 6 | 0 |
+| 4. Reader-job validation | 37–46 | 0 | 0 | 2 | 8 | 0 |
+| 5. Commercial offer | 47–54 | 0 | 0 | 0 | 8 | 0 |
 | 6. Scale/governance | 55–60 | 0 | 0 | 0 | 1 | 5 |
 
 ## Immediate checklist
 
-- [x] PR #20 progress/procedure documentation merged; incident exercises still open.
-- [x] Fresh 10 Nov desk-wide none declaration recorded; entity/affiliate screening and recurring review remain open.
-- [x] Evidence-model pilot prepared with six source entries, eleven classified claims and refresh items. Three PDFs and their official index rechecked; two historical entries clearly carried forward.
-- [ ] Export completion/error report, restricted archive download and readable contents verified. Google requests identity verification again; 10 Nov live status unknown. Last verified 9 Nov: In progress. Minimum documented availability about 11 Nov 03:43 IST; no automatic monitor.
-- [ ] Material account/identity dependencies, exact alias cutover/rollback and retirement approval, delivery/licence/invoice verification. ₹240/month before-tax savings remain potential.
-- [ ] Owner-participated incident drills, backup operator, independent reviewer, costs/rights/conflicts and written legal-scope assessment.
-- [ ] Independent sample review and broad source/claim/dossier migration before claiming a repeatable research system.
+- [x] PR #21 internal conflict/evidence references merged; production verified; independent pilot review remains open.
+- [x] Initial performance measurement completed: 12 reports, 3 representative pages, 2 profiles, explicit versions/conditions and missing field data.
+- [x] Proposed useful metrics and honest availability dictionary prepared; no tracker or audience inference.
+- [ ] Reproduced article font/layout-shift finding 22-F1: isolate a fix and compare repeated preview/release measurements; no fix claimed.
+- [ ] Owner identity verification and actual Google export/archive verification; no licence savings or completed backup.
+- [ ] Owner incident exercises, reviewer/backup/counsel, full costs/rights/conflicts and broader recovery.
 
 ## All 60 steps
 
@@ -40,7 +41,7 @@
 - [ ] **7. Maintain independence and conflict register — Partial.** 10 Nov desk-wide none declaration recorded; mapping/screening/recurring review open. Evidence/next gate: Covered entities/affiliates, holdings, advisory/commercial/referral and cross-venture interests; fresh dated declaration and decisions. 5 Nov release declaration is not perpetual.
 - [ ] **8. Obtain written legal-scope assessment — Partial.** Brief outlined; assessment open. Evidence/next gate: Actual services, customers, jurisdictions, compensation and privacy/rights facts assessed by qualified counsel before the affected paid launch. No engagement or legal opinion claimed.
 
-### Phase 2: Dependable operations/platform — 9–24
+### Phase 2: Operations/platform — 9–24
 
 - [ ] **9. Map data and rights — Partial.** Partial inventory; approved Vercel training opt-out verified. Evidence/next gate: Inventory provider/data/purpose/access/location/retention/deletion/rights/redistribution, including subscriber suppression and private operational records.
 - [ ] **10. Review account access and credentials — Partial.** Google roles/MFA and selected provider checks verified; gaps open. Evidence/next gate: Named service owners, MFA/recovery, least privilege, stale grants and secret handling checked in actual accounts; exclude credentials from receipts.
@@ -55,11 +56,11 @@
 - [ ] **19. Improve long-form navigation — Open.** Open. Evidence/next gate: Usable contents navigation, clear publication/revision dates, sources and correction trace on representative research pages, verified in preview.
 - [ ] **20. Provide portable research and citation versions — Open.** Open. Evidence/next gate: Readable print/PDF, stable citations, version/date and disclosure; verify exports preserve links and meaning.
 - [ ] **21. Complete expanded accessibility QA — Partial.** Partial historical checks; expanded gate open. Evidence/next gate: Actual screen-reader, OS reduced motion, keyboard, 200% zoom and physical-device tasks with browser/device/version and failures recorded. Do not turn HTTP checks into accessibility claims.
-- [ ] **22. Measure performance honestly — Open.** Open. Evidence/next gate: Repeatable lab results with conditions; real field metrics only where available and sufficiently sampled. No invented traffic, conversions or Core Web Vitals.
+- [x] **22. Measure performance honestly — Verified.** Initial dated lab baseline verified; field metrics unavailable; 22-F1 follow-up open. Evidence/next gate: Repeatable lab results with conditions; real field metrics only where available and sufficiently sampled. No invented traffic, conversions or Core Web Vitals.
 - [ ] **23. Analyse representative DMARC reports — Partial.** Monitoring DNS verified; analysis open. Evidence/next gate: 9 Nov p=none TXT through 1.1.1.1. Actual representative report window, legitimate senders/alignment and exceptions needed before enforcement; no reports must remain no evidence.
 - [ ] **24. Preserve controlled distribution — Partial.** Partial. Evidence/next gate: 003 sent once to 3 with provider/owned-inbox receipts on 5 Nov. Future exact edition/audience approval and suppression check; fresh private X ledger/source review before queue changes. No new sends here.
 
-### Phase 3: Repeatable research system — 25–36
+### Phase 3: Research system — 25–36
 
 - [ ] **25. Define research schema and stable IDs — Partial.** Field contract and six-kind ID pilot prepared; full adoption open. Evidence/next gate: Consistent source, claim, entity, instrument, process and publication IDs; preserve versions and provenance.
 - [ ] **26. Create the source register — Partial.** Six-entry pilot: four current inspections and two dated carry-forwards; full migration open. Evidence/next gate: Issuer/title/language/page, publication/effective/retrieval dates, exact URL, archive/hash/version and rights. Access failure is an exception, not verification.
@@ -76,7 +77,7 @@
 
 ### Phase 4: Reader-job validation — 37–46
 
-- [ ] **37. Define useful metrics — Open.** Open. Evidence/next gate: Claim traceability/review/corrections/delivery, qualified repeat use and commercial outcomes, with denominators, windows and privacy limits.
+- [ ] **37. Define useful metrics — Partial.** Proposed dictionary and actual availability prepared; reader/commercial baselines open. Evidence/next gate: Claim traceability/review/corrections/delivery, qualified repeat use and commercial outcomes, with denominators, windows and privacy limits.
 - [ ] **38. Choose one recurring reader job — Partial.** Candidate recorded; validation open. Evidence/next gate: Test the foundation candidate against actual team decisions, frequency and present alternatives; choose one bounded job.
 - [ ] **39. Prepare a sample research package — Open.** Open. Evidence/next gate: Comparable dossiers, material-change log and bounded questions; rights/source limits visible; reviewed sample, no fabricated operating evidence.
 - [ ] **40. Build a simple prototype — Open.** Open. Evidence/next gate: PDF/CSV/discussion format sufficient to test the job; avoid expensive software before repeated real use.
@@ -87,7 +88,7 @@
 - [ ] **45. Observe at least two prototype uses — Open.** Open. Evidence/next gate: Repeat tasks, usefulness, feedback and delivery cost recorded with consent; distinguish attendance from actual use.
 - [ ] **46. Decide whether to proceed or pivot — Open.** Open. Evidence/next gate: Use observed demand, alternatives and founder costs to choose a narrower offer, change it or stop. No feature expansion merely to meet the plan.
 
-### Phase 5: Bounded commercial offer — 47–54
+### Phase 5: Commercial offer — 47–54
 
 - [ ] **47. Prepare supplier information pack — Open.** Open. Evidence/next gate: True business identity, scope/process/sample, independence, privacy/security evidence and actual controls; no certification claims without proof.
 - [ ] **48. Prepare reviewed service terms — Open.** Open. Evidence/next gate: Deliverables, named users, internal reuse/redistribution, fee/cancellation, support, confidentiality and liability for the actual service; legal review unresolved.
@@ -109,6 +110,4 @@
 
 ## Receipts and standing limits
 
-[PR #20](https://github.com/pratyush738/EarlyLayers/pull/20), [issue #11](https://github.com/pratyush738/EarlyLayers/issues/11), [export start receipts](https://github.com/pratyush738/EarlyLayers/issues/11#issuecomment-6727884018), [independence register](INDEPENDENCE-REGISTER-2026-11-10.md), [evidence model](research/EVIDENCE-MODEL.md), [pilot](research/record-003-odx-pilot-2026-11-10.json), [ordered acceptance queue](ELFORGE-IMPLEMENTATION.md). Preserve the [9 November snapshot](PROGRAMME-PROGRESS-2026-11-09.md) as history.
-
-Record 003 published text/cut-off and its once-sent newsletter remain unchanged; Record 002 stays draft. Domain renewal is owner-deferred. No covered-entity compensation exception, new sends/outreach, X-queue change, paid commitments, new access or invented metrics/recovery/legal certification.
+[Performance baseline](PERFORMANCE-BASELINE-2026-11-10.md), [factual dataset](performance-baseline-2026-11-10.json), [metrics definitions](METRICS-AND-AVAILABILITY.md), [ordered queue](ELFORGE-IMPLEMENTATION.md), [issue #11](https://github.com/pratyush738/EarlyLayers/issues/11). Record 003 published text/source cut-off and its once-sent newsletter unchanged; Record 002 stays draft. Domain renewal owner-deferred; X queue/allowance unchanged. No new sends/outreach, purchase, credential/access grant, tracker or invented metrics.
