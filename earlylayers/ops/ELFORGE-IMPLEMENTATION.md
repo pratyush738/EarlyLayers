@@ -1,8 +1,8 @@
 # ELFORGE — ordered implementation queue
 
-Checkpoint: **9 November 2026**. Owner: **Pratyush Ranjan**. Sequence follows the 60-step blueprint implementation list. This is a living internal queue, not 60 completed controls. [Current baseline](../ELFORGE.md) and [operating foundation](OPERATING-FOUNDATION.md) carry the supporting facts and decisions. Issue [#11](https://github.com/pratyush738/EarlyLayers/issues/11) retains dated release and distribution receipts.
+Checkpoint: **10 November 2026**. Owner: **Pratyush Ranjan**. Sequence follows the 60-step blueprint implementation list. This is a living internal queue, not 60 completed controls. [Current baseline](../ELFORGE.md) and [operating foundation](OPERATING-FOUNDATION.md) carry the supporting facts and decisions. Issue [#11](https://github.com/pratyush738/EarlyLayers/issues/11) retains dated release and distribution receipts.
 
-**Status rules:** “verified” means the specified dated evidence exists; “recorded” means a scope/plan is written, not that demand or competence is proved; “partial/open” keeps missing evidence visible; “deferred/conditional” is not a commitment. The foundation and subsequent controls documents were adopted through merged PRs #17–19. New proposals remain distinct from verified controls. Keep factual corrections dated and additive.
+**Status rules:** “verified” means the specified dated evidence exists; “recorded” means a scope/plan is written, not that demand or competence is proved; “partial/open” keeps missing evidence visible; “deferred/conditional” is not a commitment. The foundation and subsequent controls documents were adopted through merged PRs #17–20. New proposals remain distinct from verified controls. Keep factual corrections dated and additive.
 
 **Execution order:** follow the numbered sequence. Independent desk work can overlap, but a later paid launch cannot bypass independent review, legal, rights, conflict, privacy, terms or pricing gates. Blocked evidence does not stop unrelated safe work. No fixed launch dates until capacity, costs and gating evidence support them.
 
@@ -18,7 +18,7 @@ Checkpoint: **9 November 2026**. Owner: **Pratyush Ranjan**. Sequence follows th
 | 4 | Assign accountability | Partial | Founder accountability recorded; appoint and verify independent reviewer, backup operator and qualified counsel. A responsibility label is not staffing evidence. |
 | 5 | Set capacity and cadence | Capacity confirmed; trial pending | 9 Nov owner: more than 24 hours/week. Proposed 24-hour allocation in foundation; log two weeks of actual hours before promising output/service cadence. |
 | 6 | Prepare an actual budget | Workspace base and three free plans verified; full reconciliation open | 9 Nov owner: 2k–5k/month, working INR assumption. Collect existing invoices/renewals and quotes; retain new-purchase approvals. PDF example costs are not approved spend. |
-| 7 | Maintain independence and conflict register | Template prepared; current register open | Covered entities/affiliates, holdings, advisory/commercial/referral and cross-venture interests; fresh dated declaration and decisions. 5 Nov release declaration is not perpetual. |
+| 7 | Maintain independence and conflict register | 10 Nov desk-wide none declaration recorded; mapping/screening/recurring review open | Covered entities/affiliates, holdings, advisory/commercial/referral and cross-venture interests; fresh dated declaration and decisions. 5 Nov release declaration is not perpetual. |
 | 8 | Obtain written legal-scope assessment | Brief outlined; assessment open | Actual services, customers, jurisdictions, compensation and privacy/rights facts assessed by qualified counsel before the affected paid launch. No engagement or legal opinion claimed. |
 
 ## 2. Make operations and the public platform dependable
@@ -29,7 +29,7 @@ Checkpoint: **9 November 2026**. Owner: **Pratyush Ranjan**. Sequence follows th
 | 10 | Review account access and credentials | Google roles/MFA and selected provider checks verified; gaps open | Named service owners, MFA/recovery, least privilege, stale grants and secret handling checked in actual accounts; exclude credentials from receipts. |
 | 11 | Establish continuity arrangements | Open | Named backup, authorized decisions, recovery contacts/configuration and absence limits accepted by a real person. |
 | 12 | Back up and restore | Local source restore verified; two approved mailbox exports In progress; broader recovery open | Document encrypted/restricted backups and perform an isolated restore with dated outcome, gaps and recovery time; a backup file alone does not close this. |
-| 13 | Write and exercise incident procedures | Draft procedures prepared for review; exercises open | Research error, compromised account, source withdrawal, mail failure, conflicts and founder absence; owner, containment, notification and recovery exercise. |
+| 13 | Write and exercise incident procedures | Draft procedures adopted as a reference through PR #20; exercises open | Research error, compromised account, source withdrawal, mail failure, conflicts and founder absence; owner, containment, notification and recovery exercise. |
 | 14 | Enforce release controls | Manual review evidenced; enforcement unverified | Existing tests/audits and review practice exist; verify actual branch rules, required checks, reviewer coverage and documented exceptions without claiming an unreadable setting is enabled. |
 | 15 | Maintain dependencies | Initial upgrade resolved; recurring control open | Astro 7.4.5 / Node 24 on main; 9 Nov audit has 0 known vulnerabilities. For later advisories: isolated PR, compatibility research, full tests, exact preview and rollback receipt. |
 | 16 | Fix discovery ordering if needed | Released and verified through PR #18 | Browser confirmed older 005 under Latest verdict. Shared collection now sorts by original publication date, with record-number tie break; local order/draft-exclusion assertions and 16 tests / 22-page audit pass. Exact preview and production receipts closed release verification on 9 November; see maintenance/2026-11-09-publication-order.md and issue #11. |
@@ -46,12 +46,12 @@ Checkpoint: **9 November 2026**. Owner: **Pratyush Ranjan**. Sequence follows th
 
 | Step | Deliverable | Current state | Acceptance evidence / next gate |
 | ---: | --- | --- | --- |
-| 25 | Define research schema and stable IDs | Open | Consistent source, claim, entity, instrument, process and publication IDs; preserve versions and provenance. |
-| 26 | Create the source register | Open; existing research inputs to reconcile | Issuer/title/language/page, publication/effective/retrieval dates, exact URL, archive/hash/version and rights. Access failure is an exception, not verification. |
+| 25 | Define research schema and stable IDs | Field contract and six-kind ID pilot prepared; full adoption open | Consistent source, claim, entity, instrument, process and publication IDs; preserve versions and provenance. |
+| 26 | Create the source register | Six-entry pilot: four current inspections and two dated carry-forwards; full migration open | Issuer/title/language/page, publication/effective/retrieval dates, exact URL, archive/hash/version and rights. Access failure is an exception, not verification. |
 | 27 | Build entity dossiers | Open | Ownership and roles: developer/operator/issuer/custodian, claimed permissions versus verified authorization; date and primary evidence. |
 | 28 | Record instrument and settlement rights | Open | Transfer/register/redemption/cash/failure rules and applicable documents. Announcements do not establish actual operating or legal finality. |
 | 29 | Classify every material claim | Partial practice; unified register open | Documented fact, attributed sponsor claim, analytical inference or unknown; exact support/contradiction and claim scope. Do not infer non-existence from missing evidence. |
-| 30 | Create a source refresh queue | Open | Review dates, material-change triggers, sensitivity/rights and stale or inaccessible evidence, with an accountable owner. |
+| 30 | Create a source refresh queue | Six pilot review items assigned to founder; recurring execution open | Review dates, material-change triggers, sensitivity/rights and stale or inaccessible evidence, with an accountable owner. |
 | 31 | Add independent review | Open; role unfilled | Suitable real reviewer, conflict/scope agreement, recorded challenges/resolutions and sign-off. Founder self-checking is not independent review; engagement needs an approved scope/cost. |
 | 32 | Maintain signed position register | Partial publications; consolidated register open | Dated position, uncertainty, forecast falsifier and review horizon where applicable; preserve historical assessments and charter exceptions. |
 | 33 | Operationalise corrections | Existing published procedure; recurring exercise open | Visible dated trace, original publication date/history, linked corrections and documented subscriber-notification decision; do not silently overwrite. |
@@ -179,3 +179,14 @@ The [full 60-step status sheet](PROGRAMME-PROGRESS-2026-11-09.md) distinguishes 
 - [ ] Owner-participated incident exercises, backup operator, independent review and remaining Phase 1 gates. A procedure draft is not a drill or recovery capability.
 
 The progress and procedure additions are review artifacts until adopted. No public research, subscriber send, X schedule, hosting plan, access grant, credential or deferred domain-renewal change follows from this checkpoint.
+
+
+## 10 November continuation — adopted progress artifacts and research pilot
+
+- [x] PR #20 merged at main abea3e10560c9b6df8baf716624cc2e2b20e7e4d. Production READY at dpl_4Bh1L3L4aqZb4fJGmKauY6Pm48fm; returned logs show 16 passes/0 failures and 22-page audit. Incident procedures remain draft; no owner exercises claimed.
+- [x] Fresh desk-wide owner declaration recorded in [independence register](INDEPENDENCE-REGISTER-2026-11-10.md).
+- [x] Proposed [evidence field contract](research/EVIDENCE-MODEL.md) and [Record 003 ODX pilot](research/record-003-odx-pilot-2026-11-10.json) prepared: three current official PDFs and index inspected; two earlier sources explicitly carried forward. Three PDF hashes equal the 5 Nov versions; seven cited pages visually checked.
+- [ ] Independent review, full register/dossier migration, reuse rights and recurring source refresh. Steps 25, 26 and 30 are partial preparation; no complete research system claimed.
+- [ ] Current Google export status on 10 Nov cannot be reverified: Admin requires identity verification again. Last verified 9 Nov status: both In progress. Availability is documented no earlier than 11 Nov about 03:43 IST; no completed/downloaded/readable backup, account retirement or savings claimed.
+
+Current proposed count: **2 Verified, 2 Documented, 21 Partial, 30 Open, 5 Conditional = 60**. [10 November full status](PROGRAMME-PROGRESS-2026-11-10.md) supersedes the earlier sheet as a dated progress view; earlier evidence is retained. New register/pilot additions remain review artifacts until adopted. No public research, newsletter/X, account/permission, paid plan, DNS or deferred domain-renewal change.
