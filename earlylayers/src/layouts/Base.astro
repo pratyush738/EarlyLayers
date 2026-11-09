@@ -19,9 +19,14 @@ const {
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 const ogImage = new URL(image, Astro.site).href;
 const iso = (d) => (d ? new Date(d).toISOString() : undefined);
-// Google Fonts, display=swap. Loaded without blocking render; metric-matched
-// fallbacks in global.css keep the swap from shifting layout.
-const FONTS = 'https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Manrope:wght@800&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap';
+// Preload the shared Latin faces; definitions are in the initial local CSS.
+// Optional loading keeps a readable fallback instead of swapping fonts late.
+const PRELOAD_FONTS = [
+  "/fonts/ibm-plex-sans-normal-latin.056e4e2459f57a00.woff2",
+  "/fonts/source-serif-4-normal-latin.8e38e3fbd74dea20.woff2",
+  "/fonts/ibm-plex-mono-normal-latin.c36f509c0a8f9f85.woff2",
+  "/fonts/manrope-normal-latin.02552ad1d46d2fc9.woff2"
+];
 ---
 <!DOCTYPE html>
 <html lang="en">
@@ -58,11 +63,9 @@ const FONTS = 'https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;5
   <link rel="sitemap" href="/sitemap-index.xml" />
   <link rel="alternate" type="application/rss+xml" title="EarlyLayers" href="/rss.xml" />
 
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="preload" as="style" href={FONTS} />
-  <link rel="stylesheet" href={FONTS} media="print" onload="this.media='all'" />
-  <noscript><link rel="stylesheet" href={FONTS} /></noscript>
+  {PRELOAD_FONTS.map((href) => (
+    <link rel="preload" as="font" type="font/woff2" href={href} crossorigin="anonymous" />
+  ))}
   <slot name="head" />
 </head>
 <body>
