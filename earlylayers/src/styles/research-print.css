@@ -4,111 +4,111 @@
     margin: 16mm;
   }
 
-  html, body {
+  :root, :root body {
     background: white;
     color: black;
   }
 
-  body {
+  :root body {
     font-size: 11pt;
     line-height: 1.45;
   }
 
-  .top-band, .site-footer, .skip, .back, .print-help {
+  :root .top-band, :root .site-footer, :root .skip, :root .back, :root .print-help {
     display: none !important;
   }
 
-  .wrap {
+  :root .wrap {
     max-width: none;
     padding: 0;
   }
 
-  .record-head {
+  :root .record-head {
     padding-top: 0;
   }
 
-  .record-head h1 {
+  :root .record-head h1 {
     max-width: none;
     font-size: 26pt;
   }
 
-  .record-body {
+  :root .record-body {
     padding-bottom: 0;
   }
 
-  .verdict {
+  :root .verdict {
     break-before: page;
     margin-top: 0;
   }
 
-  .verdict .position p {
+  :root .verdict .position p {
     max-width: none;
     font-size: 11pt;
     line-height: 1.45;
     margin-bottom: 10pt;
   }
 
-  .verdict .position .sig, .verdict .position .position-label {
+  :root .verdict .position .sig, :root .verdict .position .position-label {
     font-size: 8pt;
   }
 
-  .verdict .falsification {
+  :root .verdict .falsification {
     max-width: none;
     margin-top: 12pt;
     padding: 10pt;
   }
 
-  .prose, .subject, .notice, .verdict, .record-contents, .record-citation {
+  :root .prose, :root .subject, :root .notice, :root .verdict, :root .record-contents, :root .record-citation {
     max-width: none;
   }
 
-  .prose, .notice p {
+  :root .prose, :root .notice p {
     font-size: 11pt;
   }
 
-  .prose h2 {
+  :root .prose h2 {
     margin-top: 20pt;
     font-size: 17pt;
   }
 
-  .prose h3 {
+  :root .prose h3 {
     margin-top: 16pt;
     font-size: 13pt;
   }
 
-  h1, h2, h3, .label, .position-label, .n-label {
+  :root h1, :root h2, :root h3, :root .label, :root .position-label, :root .n-label {
     break-after: avoid;
   }
 
-  p, li {
+  :root p, :root li {
     orphans: 3;
     widows: 3;
   }
 
-  .prose table, .prose .table-scroll table {
+  :root .prose table, :root .prose .table-scroll table {
     display: table;
     table-layout: fixed;
     overflow: visible;
     font-size: 9pt;
   }
 
-  .prose .table-scroll, .prose pre {
+  :root .prose .table-scroll, :root .prose pre {
     overflow: visible;
   }
 
-  .prose pre {
+  :root .prose pre {
     white-space: pre-wrap;
   }
 
-  tr {
+  :root tr {
     break-inside: avoid;
   }
 
-  a, .label, .meta-strip > span, .meta-strip .k {
+  :root a, :root .label, :root .meta-strip > span, :root .meta-strip .k {
     color: black;
   }
 
-  a {
+  :root a {
     text-decoration: underline;
   }
 }
