@@ -87,7 +87,7 @@ test('corrections retain reciprocal record relationships', () => {
 
 test('static internal editorial links resolve to a known destination', () => {
   const routes = new Set([
-    '/', '/home/', '/notes/', '/research/', '/disclosure/', '/subscribe/',
+    '/', '/home/', '/notes/', '/research/', '/about/', '/disclosure/', '/subscribe/',
     '/methodology/', '/rss.xml', '/sitemap.xml', '/sitemap-index.xml',
     '/favicon.svg', '/favicon.ico', '/og.png', '/apple-touch-icon.png',
   ]);
@@ -98,7 +98,7 @@ test('static internal editorial links resolve to a known destination', () => {
     ...recordNames.map(n => ['src/content/research/' + n, load('src/content/research/' + n)]),
     ...['src/pages/home.astro', 'src/pages/research/index.astro',
       'src/pages/notes/index.astro', 'src/pages/subscribe.astro',
-      'src/pages/methodology.astro', 'src/pages/disclosure.astro',
+      'src/pages/methodology.astro', 'src/pages/disclosure.astro', 'src/pages/about.astro',
       'src/components/SiteFooter.astro', 'src/components/SiteHeader.astro',
     ].map(p => [p, load(p)]),
   ];
