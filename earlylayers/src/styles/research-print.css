@@ -42,8 +42,20 @@
   }
 
   .verdict .position p {
-    font-size: 12pt;
+    max-width: none;
+    font-size: 11pt;
     line-height: 1.45;
+    margin-bottom: 10pt;
+  }
+
+  .verdict .position .sig, .verdict .position .position-label {
+    font-size: 8pt;
+  }
+
+  .verdict .falsification {
+    max-width: none;
+    margin-top: 12pt;
+    padding: 10pt;
   }
 
   .prose, .subject, .notice, .verdict, .record-contents, .record-citation {

@@ -95,7 +95,6 @@ const canonical = new URL(recordUrl(entry), Astro.site).href;
           </p>
           <p><a href={canonical}>{canonical}</a></p>
           <p class="print-help">Use your browser’s Print command to print this record or save it as a PDF.</p>
-          <p class="print-help"><button class="btn print-record" type="button" hidden>Print or save PDF</button></p>
           <p>{LEGAL_NOTICE}</p>
           <p><a href="https://earlylayers.xyz/disclosure/">Disclosure</a> · <a href="https://earlylayers.xyz/methodology/">Methodology</a></p>
         </aside>
@@ -104,19 +103,7 @@ const canonical = new URL(recordUrl(entry), Astro.site).href;
   </article>
 </Base>
 
-<script>
-  const printButton = document.querySelector<HTMLButtonElement>('.print-record');
-  if (printButton) {
-    printButton.hidden = false;
-    printButton.addEventListener('click', () => window.print());
-  }
-</script>
-
 <style>
-  .print-record[hidden] {
-    display: none;
-  }
-
   .record-contents {
     max-width: var(--measure);
     margin: 0 0 32px;
