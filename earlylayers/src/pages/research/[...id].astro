@@ -6,6 +6,8 @@ import Falsification from '../../components/Falsification.astro';
 import StatusBadge from '../../components/StatusBadge.astro';
 import RevisionHistory from '../../components/RevisionHistory.astro';
 import { lastUpdated } from '../../lib/publication.js';
+import { LEGAL_NOTICE } from '../../lib/site';
+import '../../styles/research-print.css';
 import {
   getRecords, isPublished, recordNo, recordUrl, longDate, isoDate, entityName, STATUS, POSITION_STATUS,
 } from '../../lib/records';
@@ -24,6 +26,7 @@ const d = entry.data;
 const num = recordNo(d.record);
 const st = STATUS[d.status];
 const ps = d.position_status ? POSITION_STATUS[d.position_status] : null;
+const canonical = new URL(recordUrl(entry), Astro.site).href;
 ---
 <Base
   title={`${d.title} — ELRM Record ${num}`}
@@ -84,12 +87,36 @@ const ps = d.position_status ? POSITION_STATUS[d.position_status] : null;
           <PositionBlock position={d.position} date={d.date} />
           <Falsification criteria={d.falsification_criteria} date={d.falsification_date} />
         </div>
+        <aside class="record-citation" aria-label="Citation and print">
+          <p class="label">Citation and print</p>
+          <p>Pratyush Ranjan. <cite>{d.title}</cite>. EarlyLayers, ELRM Record {num}.
+            Published {longDate(d.date)}.
+            {lastUpdated(entry) && <> Updated {longDate(lastUpdated(entry))}.</>}
+          </p>
+          <p><a href={canonical}>{canonical}</a></p>
+          <p class="print-help">Use your browser’s Print command to print this record or save it as a PDF.</p>
+          <p class="print-help"><button class="btn print-record" type="button" hidden>Print or save PDF</button></p>
+          <p>{LEGAL_NOTICE}</p>
+          <p><a href="https://earlylayers.xyz/disclosure/">Disclosure</a> · <a href="https://earlylayers.xyz/methodology/">Methodology</a></p>
+        </aside>
       </div>
     </section>
   </article>
 </Base>
 
+<script>
+  const printButton = document.querySelector<HTMLButtonElement>('.print-record');
+  if (printButton) {
+    printButton.hidden = false;
+    printButton.addEventListener('click', () => window.print());
+  }
+</script>
+
 <style>
+  .print-record[hidden] {
+    display: none;
+  }
+
   .record-contents {
     max-width: var(--measure);
     margin: 0 0 32px;
@@ -111,5 +138,18 @@ const ps = d.position_status ? POSITION_STATUS[d.position_status] : null;
     color: var(--royal);
     text-decoration: underline;
     text-underline-offset: 3px;
+  }
+
+  .record-citation {
+    max-width: var(--measure);
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid var(--rule);
+    font-size: 14px;
+    overflow-wrap: anywhere;
+  }
+
+  .record-citation p {
+    margin: 0 0 12px;
   }
 </style>

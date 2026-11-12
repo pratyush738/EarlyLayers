@@ -1,0 +1,102 @@
+@media print {
+  @page {
+    size: A4;
+    margin: 16mm;
+  }
+
+  html, body {
+    background: white;
+    color: black;
+  }
+
+  body {
+    font-size: 11pt;
+    line-height: 1.45;
+  }
+
+  .top-band, .site-footer, .skip, .back, .print-help {
+    display: none !important;
+  }
+
+  .wrap {
+    max-width: none;
+    padding: 0;
+  }
+
+  .record-head {
+    padding-top: 0;
+  }
+
+  .record-head h1 {
+    max-width: none;
+    font-size: 26pt;
+  }
+
+  .record-body {
+    padding-bottom: 0;
+  }
+
+  .verdict {
+    break-before: page;
+    margin-top: 0;
+  }
+
+  .verdict .position p {
+    font-size: 12pt;
+    line-height: 1.45;
+  }
+
+  .prose, .subject, .notice, .verdict, .record-contents, .record-citation {
+    max-width: none;
+  }
+
+  .prose, .notice p {
+    font-size: 11pt;
+  }
+
+  .prose h2 {
+    margin-top: 20pt;
+    font-size: 17pt;
+  }
+
+  .prose h3 {
+    margin-top: 16pt;
+    font-size: 13pt;
+  }
+
+  h1, h2, h3, .label, .position-label, .n-label {
+    break-after: avoid;
+  }
+
+  p, li {
+    orphans: 3;
+    widows: 3;
+  }
+
+  .prose table, .prose .table-scroll table {
+    display: table;
+    table-layout: fixed;
+    overflow: visible;
+    font-size: 9pt;
+  }
+
+  .prose .table-scroll, .prose pre {
+    overflow: visible;
+  }
+
+  .prose pre {
+    white-space: pre-wrap;
+  }
+
+  tr {
+    break-inside: avoid;
+  }
+
+  a, .label, .meta-strip > span, .meta-strip .k {
+    color: black;
+  }
+
+  a {
+    text-decoration: underline;
+  }
+}
