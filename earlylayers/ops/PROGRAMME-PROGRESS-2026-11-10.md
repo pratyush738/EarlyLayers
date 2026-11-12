@@ -1,10 +1,10 @@
 # EarlyLayers — full programme progress checklist
 
-**10 November 2026, performance-baseline checkpoint. Owner: Pratyush Ranjan.** Main baseline after PR #21: `83b79368a69f4d86b5629aefb2cdcb1d25a43d37`. The performance/metrics documents are current measurement and preparation artifacts; independent review, broader recovery and reader/commercial validation remain open.
+**Updated 13 November 2026 IST. Owner: Pratyush Ranjan.** Current release after PR #27 on 12 November: `72011aeb91ca52340102c5be2878aa6236c4fcec`. Earlier print, font and navigation checkpoints remain in the dated history.
 
 **Where we are:** Phase 1 unfinished, Phase 2 active. Work on costs/data/access/recovery (6, 9, 10, 12–13) continues; Phase 3 evidence pilot and Phase 4 metric-definition desk work can overlap. We have not completed every step through 37.
 
-**Count: 3 Verified / 2 Documented / 22 Partial / 28 Open / 5 Conditional = 60.** Closed dated deliverables are 1 (status reconciliation), 16 (discovery ordering), 22 (initial honest performance measurement). The new closure is the stated step 22 measurement gate: actual repeat lab results/conditions and honest unavailable field data. It is not a font-fix, field-CWV, whole-site or institutional-readiness pass.
+**Count: 5 Verified / 2 Documented / 24 Partial / 24 Open / 5 Conditional = 60.** Closed dated deliverables are 1 (status reconciliation), 16 (discovery ordering), 17 (author/About information), 19 (long-form navigation), and 22 (initial lab performance measurement). Step 20 remains Partial after release and PDF verification. Wider accessibility, field performance and institutional-readiness gates remain open.
 
 **Trace:** the earlier 10 November snapshot at [PR #21 head](https://github.com/pratyush738/EarlyLayers/blob/4b2fed55ff8bd93a0cfe4d9230524ca4b24a22e1/earlylayers/ops/PROGRAMME-PROGRESS-2026-11-10.md) counted 2 Verified / 2 Documented / 21 Partial / 30 Open / 5 Conditional. Step 22 moves Open → Verified;37 moves Open → Partial. Prior dated receipts and signed research are retained. No effort-weighted percentage claimed.
 
@@ -13,7 +13,7 @@
 | Phase | Steps | Verified | Documented | Partial | Open | Conditional |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | 1. Foundation | 1–8 | 1 | 2 | 5 | 0 | 0 |
-| 2. Operations/platform | 9–24 | 2 | 0 | 9 | 5 | 0 |
+| 2. Operations/platform | 9–24 | 4 | 0 | 11 | 1 | 0 |
 | 3. Research system | 25–36 | 0 | 0 | 6 | 6 | 0 |
 | 4. Reader-job validation | 37–46 | 0 | 0 | 2 | 8 | 0 |
 | 5. Commercial offer | 47–54 | 0 | 0 | 0 | 8 | 0 |
@@ -24,8 +24,13 @@
 - [x] PR #21 internal conflict/evidence references merged; production verified; independent pilot review remains open.
 - [x] Initial performance measurement completed: 12 reports, 3 representative pages, 2 profiles, explicit versions/conditions and missing field data.
 - [x] Proposed useful metrics and honest availability dictionary prepared; no tracker or audience inference.
-- [ ] Reproduced article font/layout-shift finding 22-F1: isolate a fix and compare repeated preview/release measurements; no fix claimed.
-- [ ] Owner identity verification and actual Google export/archive verification; no licence savings or completed backup.
+- [x] Finding 22-F1 resolved within repeated lab sample through PR #23: ten after reports CLS0, including three article desktop runs. Source/content preservation, exact preview and production verified.
+- [ ] Follow-up 22-F2: article mobile Speed Index 2.5,2.5,.9s vs .9s before; LCP .9s unchanged. Cause and reader impact unverified; retain all reports. See FONT-LOADING-VERIFICATION-2026-11-10.md.
+- [x] Google Admin now labels both exact single-user exports Complete (10 Nov check; completion labels 9 Nov03:58/03:59). Research mailbox excluded.
+- [x] Both reports downloaded: no export failures. All six listed ZIP parts downloaded, local CRC/SHA256/extraction/readability checks passed; four email messages parsed in total. Local permissions restricted; FileVault On.
+- [x] P&N pendrive connected and inspected: writable ExFAT, 61.49 GB free.
+- [x] Owner-created AES-256 image copied to P&N; matching SHA256; actual USB opened read-only, 15 packaged files / six ZIP parts / 11 restored payload files verified. Verification image detached and pendrive safely ejected.
+- [ ] Fresh cold-password/another-device unlock, Google reimport, full platform recovery, independent completeness and account-retirement approval remain open. The first alias trial is recorded below. No licence savings.
 - [ ] Owner incident exercises, reviewer/backup/counsel, full costs/rights/conflicts and broader recovery.
 
 ## All 60 steps
@@ -46,18 +51,18 @@
 - [ ] **9. Map data and rights — Partial.** Partial inventory; approved Vercel training opt-out verified. Evidence/next gate: Inventory provider/data/purpose/access/location/retention/deletion/rights/redistribution, including subscriber suppression and private operational records.
 - [ ] **10. Review account access and credentials — Partial.** Google roles/MFA and selected provider checks verified; gaps open. Evidence/next gate: Named service owners, MFA/recovery, least privilege, stale grants and secret handling checked in actual accounts; exclude credentials from receipts.
 - [ ] **11. Establish continuity arrangements — Open.** Open. Evidence/next gate: Named backup, authorized decisions, recovery contacts/configuration and absence limits accepted by a real person.
-- [ ] **12. Back up and restore — Partial.** Local source restore verified; two approved mailbox exports In progress; broader recovery open. Evidence/next gate: Document encrypted/restricted backups and perform an isolated restore with dated outcome, gaps and recovery time; a backup file alone does not close this.
+- [ ] **12. Back up and restore — Partial.** Local source restore verified; both approved mailbox exports preserved in a verified encrypted USB image with isolated file recovery; cold/another-device/provider and whole-platform recovery open; broader recovery open. Evidence/next gate: Document encrypted/restricted backups and perform an isolated restore with dated outcome, gaps and recovery time; a backup file alone does not close this.
 - [ ] **13. Write and exercise incident procedures — Partial.** Draft procedures adopted as a reference through PR #20; exercises open. Evidence/next gate: Research error, compromised account, source withdrawal, mail failure, conflicts and founder absence; owner, containment, notification and recovery exercise.
-- [ ] **14. Enforce release controls — Partial.** Manual review evidenced; enforcement unverified. Evidence/next gate: Existing tests/audits and review practice exist; verify actual branch rules, required checks, reviewer coverage and documented exceptions without claiming an unreadable setting is enabled.
+- [ ] **14. Enforce release controls — Partial.** Manual review evidenced; main branch API reports protected:false and required-status enforcement off on 10 Nov. Both branch-rules and classic-protection endpoints return HTTP 403 with a plan/visibility requirement. Current releases rely on manual checks. Reviewer coverage remains open. Evidence/next gate: Existing tests/audits and review practice exist; verify actual branch rules, required checks, reviewer coverage and documented exceptions without claiming an unreadable setting is enabled.
 - [ ] **15. Maintain dependencies — Partial.** Initial upgrade resolved; recurring control open. Evidence/next gate: Astro 7.4.5 / Node 24 on main; 9 Nov audit has 0 known vulnerabilities. For later advisories: isolated PR, compatibility research, full tests, exact preview and rollback receipt.
 - [x] **16. Fix discovery ordering if needed — Verified.** Released and verified through PR #18. Evidence/next gate: Browser confirmed older 005 under Latest verdict. Shared collection now sorts by original publication date, with record-number tie break; local order/draft-exclusion assertions and 16 tests / 22-page audit pass. Exact preview and production receipts closed release verification on 9 November; see maintenance/2026-11-09-publication-order.md and issue #11.
-- [ ] **17. Publish verifiable author/About information — Open.** Open. Evidence/next gate: Actual identity/background, scope and business responsibility; no unsupported credentials or institutional claims.
-- [ ] **18. Review privacy, reuse and contact promises — Open.** Open. Evidence/next gate: Match actual providers, data retention, rights/licences and response capability; obtain appropriate review before claiming legal adequacy.
-- [ ] **19. Improve long-form navigation — Open.** Open. Evidence/next gate: Usable contents navigation, clear publication/revision dates, sources and correction trace on representative research pages, verified in preview.
-- [ ] **20. Provide portable research and citation versions — Open.** Open. Evidence/next gate: Readable print/PDF, stable citations, version/date and disclosure; verify exports preserve links and meaning.
-- [ ] **21. Complete expanded accessibility QA — Partial.** Partial historical checks; expanded gate open. Evidence/next gate: Actual screen-reader, OS reduced motion, keyboard, 200% zoom and physical-device tasks with browser/device/version and failures recorded. Do not turn HTTP checks into accessibility claims.
-- [x] **22. Measure performance honestly — Verified.** Initial dated lab baseline verified; field metrics unavailable; 22-F1 follow-up open. Evidence/next gate: Repeatable lab results with conditions; real field metrics only where available and sufficiently sampled. No invented traffic, conversions or Core Web Vitals.
-- [ ] **23. Analyse representative DMARC reports — Partial.** Monitoring DNS verified; analysis open. Evidence/next gate: 9 Nov p=none TXT through 1.1.1.1. Actual representative report window, legitimate senders/alignment and exceptions needed before enforcement; no reports must remain no evidence.
+- [x] **17. Publish verifiable author/About information — Verified.** PR #27 published the owner-declared founder/editor identity, research and publication responsibilities, established scope and contact address, linked from the footer. The legacy About-to-home redirect was corrected and a canonical-route regression guard added. Exact preview and live About page were checked. This identifies responsibility without adding professional qualifications. [About](https://earlylayers.xyz/about/) · [PR #27](https://github.com/pratyush738/EarlyLayers/pull/27)
+- [ ] **18. Review privacy, reuse and contact promises — Partial.** Provider-policy research and 13 Nov Buttondown/Vercel/Cloudflare setting checks recorded. Main/www DNS-only scope resolved; separate Down API tunnel dependency open. Private notice and request-procedure drafts prepared; no public route or adopted retention schedule. Evidence/next gate: Accepted terms/overrides, API dependency, justified retention and response procedures, item-level rights and appropriate review before release or legal-adequacy claims.
+- [x] **19. Improve long-form navigation — Verified.** PR #24 adds a contents list to records with three or more main sections. The exact preview passed keyboard focus, source and correction jumps, and reflow at 320 CSS pixels. All four live records, RSS and the sitemap matched the tested build after merge. Existing article content, dates and links were preserved. [PR #24](https://github.com/pratyush738/EarlyLayers/pull/24) · [Production](https://vercel.com/early-layers/early-layers-y9qp/32n3GUsXU2TDJfs1adCke3aVh7BS)
+- [ ] **20. Provide portable research and citation versions — Partial.** PRs #25–26 released citation blocks and A4 print styles. Standalone Chrome PDFs of Records 003 and 005 have eight and six pages, visually inspected with all 25 and 17 visible article URL destinations retained, plus internal section jumps. The existing Mac Chrome interactive print preview appended a trailing blank sheet. Resolve or bound that profile-specific behaviour before closing the full step. [Portable research receipt](PORTABLE-RESEARCH-2026-11-12.md)
+- [ ] **21. Complete expanded accessibility QA — Partial.** Additional keyboard checks verified the skip link, reading-order continuation, section jumps, visible outlines and email-to-Subscribe focus. The owner reported setting 200% zoom, but the test tab's dimensions stayed at baseline. A requested 320-pixel viewport also remained 1710 pixels, so no new zoom or narrow-screen pass is claimed. Native window control was unavailable and browser policy blocked Chrome settings access. Reduced motion was off at inspection. Enabled motion, screen-reader and physical-device checks remain open. [Scoped evidence](evidence/accessibility-continuation-2026-11-12.json)
+- [x] **22. Measure performance honestly — Verified.** Initial lab baseline verified. 22-F1 resolved within the repeated lab sample. 22-F2 remains under review after the 10 November evening reports. Evidence/next gate: Repeatable lab results with conditions; real field metrics only where available and sufficiently sampled. No invented traffic, conversions or Core Web Vitals.
+- [ ] **23. Analyse representative DMARC reports — Partial.** Monitoring DNS verified. First Google aggregate report analysed on 10 Nov: one observed message, aligned SPF and DKIM. Representative coverage remains open. Evidence/next gate: 9 Nov p=none TXT through 1.1.1.1. Actual representative report window, legitimate senders/alignment and exceptions needed before enforcement; no reports must remain no evidence.
 - [ ] **24. Preserve controlled distribution — Partial.** Partial. Evidence/next gate: 003 sent once to 3 with provider/owned-inbox receipts on 5 Nov. Future exact edition/audience approval and suppression check; fresh private X ledger/source review before queue changes. No new sends here.
 
 ### Phase 3: Research system — 25–36
@@ -111,3 +116,34 @@
 ## Receipts and standing limits
 
 [Performance baseline](PERFORMANCE-BASELINE-2026-11-10.md), [factual dataset](performance-baseline-2026-11-10.json), [metrics definitions](METRICS-AND-AVAILABILITY.md), [ordered queue](ELFORGE-IMPLEMENTATION.md), [issue #11](https://github.com/pratyush738/EarlyLayers/issues/11). Record 003 published text/source cut-off and its once-sent newsletter unchanged; Record 002 stays draft. Domain renewal owner-deferred; X queue/allowance unchanged. No new sends/outreach, purchase, credential/access grant, tracker or invented metrics.
+
+## 10 November release receipt
+
+[PR #23](https://github.com/pratyush738/EarlyLayers/pull/23), production `2e665efb6931201cc2155135144375442ad9777d`. Current delta: [issue #11 receipt](https://github.com/pratyush738/EarlyLayers/issues/11#issuecomment-6750760445). Full local report: FONT-LOADING-VERIFICATION-2026-11-10.md. Original baseline/research preserved; mobile visual-completion follow-up 22-F2 and cold/another-device/provider recovery remain open. These child outcomes add no full-step closure.
+
+USB follow-up: [10 November recovery receipt](https://github.com/pratyush738/EarlyLayers/issues/11#issuecomment-6751474737). Verified encrypted off-device file backup and same-Mac recovery drill for the two unused users; no full-platform recovery or account retirement claimed.
+
+## Evening continuation, 10 November
+
+- [x] Record 003 mobile retest. Speed Index 929, 929 and 952 ms. LCP 929, 929 and 1,651 ms. All CLS 0. The prior 2.5-second observation did not recur. 22-F2 remains under review.
+- [x] Analysed the first actual Google DMARC aggregate report for 8 November UTC. One message passed SPF and DKIM alignment. Live `p=none` verified. Step 23 remains Partial pending representative coverage.
+- [x] Confirmed GitHub returned a plan/visibility restriction for both branch rules and classic protection on private main. Manual release controls continue. Step 14 remains Partial.
+- [x] Rechecked current tracked site source and reviewed the four archived onboarding headers. Prepared the proposed one-user-at-a-time mailbox cutover and rollback.
+- [x] Research inbox exact-address sender/recipient search returned zero matches for the two unused accounts. Scope is this one inbox.
+- [x] Verified live Workspace billing and both unused-account dependency preflights. Business Base Active, Flexible, three seats at ₹120 each. Four exact-address sender/recipient checks returned zero over the recent 30-calendar-day window. The research recipient control returned 43. [Mailbox retirement review](MAILBOX-RETIREMENT-REVIEW-2026-11-10.md)
+- [x] 11 November. Completed the owner-approved first rename and alias reassignment. Google Admin shows the original address on the research account and the holding account active with its licence. [Saved Admin view](evidence/workspace-first-alias-saved-2026-11-11.jpg)
+- [x] 11 November. One authorized personal Gmail test to the first alias reached the research inbox at 03:19 IST. Sender and alias headers matched. [Inbox receipt](evidence/workspace-first-alias-delivery-2026-11-11.jpg)
+- [x] 11 November. Reconnected USB image matched the original checksum and mounted read-only. Fourteen manifest hashes and all six ZIP CRCs passed. On a later reopen, the owner confirmed automatic opening. Fresh password entry remains untested. [Preservation record](MAILBOX-PRESERVATION-2026-11-10.md)
+- [ ] Observe first alias, verify fresh backup unlock and review retirement. Per-user forwarding and third-party account dependencies remain unverified. Steps 10 and 12 remain Partial.
+
+11 November update. Step 19 moved from Open to Verified after exact preview and production checks. The count is 4 Verified / 2 Documented / 22 Partial / 27 Open / 5 Conditional.
+
+12 November update. Step 20 moved from Open to Partial. PRs #25–26 are merged and production matches the tested build. Two verified PDF samples are available. The Mac locked before the planned 200% browser zoom check. The USB was safely ejected at the owner's request. Count is 4 Verified / 2 Documented / 23 Partial / 26 Open / 5 Conditional.
+
+12 November continuation. Step 17 moved from Open to Verified after PR #27 and production validation. All 23 HTML pages, RSS and sitemap matched the tested build. Additional keyboard evidence was recorded with explicit zoom and native-control limits. Count is 5 Verified / 2 Documented / 23 Partial / 25 Open / 5 Conditional.
+
+12 November provider review. Step 18 moves Open → Partial after official Buttondown, Vercel, Cloudflare and Google policy research, classified separately from actual account configuration. Step 9 remains Partial. Count is 5 Verified / 2 Documented / 24 Partial / 24 Open / 5 Conditional. Account settings, accepted terms, desk retention, rights and appropriate review remain open.
+
+Finalized just after midnight IST on 13 November. [Provider-review receipt](https://github.com/pratyush738/EarlyLayers/issues/11#issuecomment-6832391981); issue #11's current checkpoint updated and read back exactly, retaining dated history.
+
+13 November settings continuation. Buttondown open/click and archive analytics OFF; UTM, welcome, reminders and cleanup ON. Vercel project drains/integration lists empty within their returned scope; Analytics/Speed Insights show setup and missing data. After owner sign-in, Cloudflare main/www records show DNS only to Vercel; separate API tunnel is Down with 0 active replicas/routes. API purpose/history and Workspace terms/retention remain open. Private privacy-notice and request-procedure drafts prepared for review. Count unchanged: 5 Verified / 2 Documented / 24 Partial / 24 Open / 5 Conditional.

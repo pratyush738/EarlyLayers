@@ -1,0 +1,97 @@
+{
+  "observed_date_local": "2026-11-13",
+  "timezone": "Asia/Kolkata",
+  "repository": "pratyush738/EarlyLayers",
+  "source_commit": "72011aeb91ca52340102c5be2878aa6236c4fcec",
+  "classification": "Sanitised scoped read-only account and source observations; published provider documentation is classified separately.",
+  "buttondown": {
+    "newsletter": "EarlyLayers",
+    "username": "earlylayers",
+    "account_email": "research@earlylayers.xyz",
+    "security_methods_listed": [
+      "Google"
+    ],
+    "independent_native_mfa_verified": false,
+    "team_page": "No team members",
+    "email_click_tracking": false,
+    "email_open_tracking": false,
+    "utm_information": true,
+    "public_subscriptions": true,
+    "subscription_reminders_after_24_hours": true,
+    "subscriber_cleanup": true,
+    "welcome_after_confirmation": true,
+    "custom_subscribe_fields_shown": false,
+    "redirects_filled": false,
+    "archive_visibility": "Public; individual email overrides possible",
+    "archive_web_analytics": false,
+    "social_embeds": true,
+    "crawler_allowances": {
+      "search_engines": true,
+      "ai": true,
+      "other": true
+    },
+    "integration_page": "Basic upgrade screen; full grant inventory not established",
+    "confirmation_hidden_override_checked": false,
+    "accepted_contract_versions_checked": false,
+    "fresh_signup_or_delivery_test": false,
+    "personal_canary_or_management_links_opened": false
+  },
+  "vercel": {
+    "project": "early-layers-y9qp",
+    "team": "early-layers",
+    "production_deployment": "dpl_H8v11tFrWB8mRz16qXXNa5JikwBJ",
+    "production_state": "READY",
+    "project_filtered_drains": [],
+    "integration_configurations_project_view": [],
+    "integration_scope_limit": "Project view excludes authorisation-flow configurations; not a complete account grant inventory.",
+    "analytics_ui": "Get Started instructions; no data in selected displayed period",
+    "displayed_period": "Nov 5, 23:30 - Nov 13, 0:29",
+    "speed_insights_ui": "Get Started instructions; no events or field metrics",
+    "audience_baseline": null,
+    "field_performance_baseline": null,
+    "zero_placeholders_are_measured_baselines": false,
+    "environment_variable_values_read": false
+  },
+  "cloudflare": {
+    "state": "Owner completed sign-in; zone and tunnel overview read",
+    "zone_settings_inspected": true,
+    "record_count_displayed": 8,
+    "main_website_proxy": "DNS only to Vercel",
+    "www_proxy": "DNS only to Vercel",
+    "api_record": "Proxied Tunnel earlylayers-api",
+    "domainconnect_record": "Proxied CNAME to Squarespace domain-connect",
+    "tunnel_status": "Down",
+    "active_replicas": 0,
+    "routes_displayed": 0,
+    "api_purpose_historical_processing_or_access_audited": false,
+    "endpoint_probed": false,
+    "token_revealed_copied_or_rotated": false,
+    "connector_installed": false
+  },
+  "workspace": {
+    "fresh_terms_retention_forwarding_review": false
+  },
+  "source": {
+    "form": "email plus embed=1 POST to Buttondown",
+    "fonts": "self-hosted",
+    "session_key": "elWipe",
+    "analytics_or_speed_insights_package_present": false
+  },
+  "changes": {
+    "provider_settings": false,
+    "subscriber_records": false,
+    "messages_sent": false,
+    "deletions": false,
+    "dns": false,
+    "domain_renewal": false,
+    "paid_plan": false,
+    "public_route": false
+  },
+  "open_gates": [
+    "Separate API purpose, history, data/access and dependencies",
+    "Accepted contracts and applicable legal review",
+    "Confirmation/deletion overrides and consent evidence",
+    "Owner-adopted retention and request procedure",
+    "Verified request and provider-copy handling"
+  ]
+}
