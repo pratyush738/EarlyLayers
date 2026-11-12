@@ -32,6 +32,8 @@ If you email EarlyLayers, we receive your address, message and accompanying emai
 
 Provider operational records, subscriber information and correspondence have different retention and deletion processes. Unsubscribing does not necessarily erase all records: Buttondown can retain suppression information to prevent an address being subscribed again accidentally. Backups and applicable retention requirements can also affect deletion.
 
+We currently have no organisation-wide automatic expiry set for stored email correspondence. You can ask us about its deletion using the contact below.
+
 You can ask about access, correction, export or deletion by emailing research@earlylayers.xyz. We may need to verify control of the relevant address before sharing or changing private information. We will assess the request and explain the action taken and any information that must be retained.
 
 ### Other websites and changes
@@ -49,5 +51,7 @@ Source links and social links lead to services with their own privacy practices.
 | Suppression/deletion | [Deletion documentation](https://docs.buttondown.com/deleting-and-recovering-data) and [cleanup documentation](https://docs.buttondown.com/subscriber-cleanup) | Default soft deletion described by provider, not tested erasure; reconcile local exports and actual account overrides. |
 | Retention/request handling | Separate proposed procedure | Owner must adopt a justified schedule and accountable workflow; applicable rights/deadlines and exceptions need appropriate review. No arbitrary universal period or legal compliance claim. |
 | Cloudflare | After owner sign-in, main/www records show DNS only to Vercel. Separate `api` tunnel is proxied but Down, with 0 active replicas/routes | Main-site DNS/HTTP distinction resolved within observed records. The separate API's purpose, historical data and dependency remain open; do not claim no Cloudflare HTTP services across the whole domain. No connector/token/DNS or renewal change. |
+| Workspace correspondence / terms | Root Gmail policy has no automatic deletion; explicit CDPA opt-in badge is Not accepted, while the linked main terms incorporate CDPA | Distinguish opt-in status from actual contractual applicability; verify exact acceptance history/version and adopt the bounded retention/request process. See the [review decisions](PRIVACY-REVIEW-GATES-2026-11-13.md). |
+| Vercel contract / plan | Public DPA names Pro/Enterprise; actual team is Hobby | Resolve actual role/contract scope and plan eligibility. No provider DPA or legal adequacy is certified here. |
 
 Before release: settle the gates above, check provider contracts and any applicable India/cross-border obligations with appropriate expertise, assign a public effective date, add a discoverable footer link and a concise link beside signup, and run normal full tests plus exact preview/production review. Source reuse permissions are handled separately and are not granted by this notice.

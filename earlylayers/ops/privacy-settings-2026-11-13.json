@@ -50,7 +50,8 @@
     "audience_baseline": null,
     "field_performance_baseline": null,
     "zero_placeholders_are_measured_baselines": false,
-    "environment_variable_values_read": false
+    "environment_variable_values_read": false,
+    "hobby_processor_dpa_scope_verified": false
   },
   "cloudflare": {
     "state": "Owner completed sign-in; zone and tunnel overview read",
@@ -66,10 +67,25 @@
     "api_purpose_historical_processing_or_access_audited": false,
     "endpoint_probed": false,
     "token_revealed_copied_or_rotated": false,
-    "connector_installed": false
+    "connector_installed": false,
+    "owner_purpose_answer": "I do not remember"
   },
   "workspace": {
-    "fresh_terms_retention_forwarding_review": false
+    "fresh_terms_retention_forwarding_review": false,
+    "identity_verification": "Owner completed",
+    "root_gmail_email_chat_auto_deletion": "Do not delete email and chat messages automatically",
+    "comprehensive_mail_storage": false,
+    "explicit_cdpa_opt_in_badge": "Not accepted",
+    "eu_law_indication": "Not accepted",
+    "admin_linked_cdpa": "https://admin.google.com/terms/apps/8/2/en/dpa_terms.html",
+    "admin_linked_cdpa_footer_modified": "2022-09-20",
+    "main_agreement_reference": "https://admin.google.com/terms/workspace/1/7/en-GB/premier_terms.html",
+    "main_reference_modified": "2025-10-13",
+    "main_reference_incorporates_cdpa": true,
+    "exact_customer_contract_acceptance_history_verified": false,
+    "explicit_cdpa_acceptance_executed": false,
+    "retention_settings_changed": false,
+    "other_products_vault_filters_forwarding_all_copies_audited": false
   },
   "source": {
     "form": "email plus embed=1 POST to Buttondown",
@@ -93,5 +109,10 @@
     "Confirmation/deletion overrides and consent evidence",
     "Owner-adopted retention and request procedure",
     "Verified request and provider-copy handling"
+  ],
+  "contract_gate_notes": [
+    "Google explicit opt-in is distinct from incorporation by reference",
+    "Admin explicit opt-in links 2022 document; current public CDPA URL differs",
+    "Vercel DPA names Pro/Enterprise; general ToS incorporates DPA/privacy as applicable; Hobby scope unresolved"
   ]
 }

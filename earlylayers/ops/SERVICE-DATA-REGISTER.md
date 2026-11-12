@@ -2,7 +2,17 @@
 
 **Prepared 9 November 2026 · Owner: Pratyush Ranjan · Partial verification.** This internal register records observed configuration and dated evidence. It is not a completed privacy, access, legal or disaster-recovery audit. Raw invoices, subscriber lists, private email bodies/headers, reply tokens, authentication state and credentials do not belong here.
 
-## 13 November account-setting checks — steps 9, 10, 18 and 37
+## 13 November continuation — Workspace and contract gates
+
+Owner completed Google identity verification. Admin root Gmail Compliance shows **Do not delete email and chat messages automatically**; Comprehensive mail storage OFF. No retention setting changed. Other product retention, Vault/holds, individual filters/forwarding and all copies remain outside this check.
+
+Legal and compliance shows CDPA explicit opt-in **Not accepted** and a separate European-law indication not accepted. Google's [guidance](https://knowledge.workspace.google.com/admin/compliance/privacy-compliance-and-records-for-google-workspace-and-cloud-identity) explains that the main agreement can already incorporate the CDPA, so the badge alone does not prove no DPA applies. The Admin-linked main terms incorporate CDPA; exact customer acceptance/renewal history remains unverified. The exact explicit-opt-in document linked by Admin is dated 20 September 2022, distinct from the current public CDPA URL. The final acceptance dialog was inspected and cancelled without accepting. No European-law certification or DPO/representative details entered.
+
+Vercel's DPA names Pro/Enterprise processor customers, while EarlyLayers is on Hobby. General terms incorporate DPA/privacy as applicable. Hobby contract/role and intended commercial-use eligibility need clarification; no automatic DPA coverage, upgrade or provider answer is claimed. The owner's API-purpose answer is **I don't remember**; preserve the separate tunnel/DNS until dependencies are established.
+
+See [concrete decisions and primary-source review](PRIVACY-REVIEW-GATES-2026-11-13.md) for the exact Google action, bounded workflow proposals, Vercel questions and India commencement/corrigendum trace. No legal opinion, adopted retention period, send, deletion, provider-setting change or public notice resulted from this checkpoint. Steps 8/9/10/18 remain Partial.
+
+## 13 November initial account-setting checks — steps 9, 10, 18 and 37
 
 Source/main remains `72011aeb91ca52340102c5be2878aa6236c4fcec`; issue #11 read fresh. All checks here were read-only. Sanitised evidence is in `privacy-settings-2026-11-13.json`; no subscriber rows, personal tokens, message bodies or credentials are retained.
 

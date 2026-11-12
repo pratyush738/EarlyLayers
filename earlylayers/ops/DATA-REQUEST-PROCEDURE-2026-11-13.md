@@ -23,6 +23,8 @@ Use opaque references; the subscriber's email belongs only in the access-control
 
 ## Retention decisions to adopt before public release
 
+The 13 November root Gmail setting has no automatic email/chat deletion. The [review decisions](PRIVACY-REVIEW-GATES-2026-11-13.md) propose a two-business-day acknowledgement target and a 90-day review cadence for resolved correspondence/minimal closed-case metadata. A review cadence is not a deletion deadline. These decisions remain proposed pending owner adoption and applicable retention review; no automatic purge was configured.
+
 | Record class | Current evidence | Required decision |
 | --- | --- | --- |
 | Active subscriber/consent | Provider stores subscription data; no consent-log completeness audit in this check | Minimum proof, access owner, active-use purpose, exit handling and review trigger. |
