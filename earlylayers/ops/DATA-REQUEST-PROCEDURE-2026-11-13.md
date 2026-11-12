@@ -1,11 +1,11 @@
 # EarlyLayers data-request procedure — proposed
 
-**13 November 2026 · Responsible owner: Pratyush Ranjan · Internal draft; not an exercised control.** research@earlylayers.xyz is the intake address. No alternate human operator or counsel is appointed. Phone/chat availability is not a tested unattended alert or backup operator.
+**13 November 2026 · Responsible owner: Pratyush Ranjan · Internal procedure; not an exercised control.** Owner adopted the acknowledgement/review targets below. research@earlylayers.xyz is the intake address. No alternate human operator or counsel is appointed. Phone/chat availability is not a tested unattended alert or backup operator.
 
 ## Intake and handling order
 
 1. **Record receipt.** Assign `EL-DATA-YYYYMMDD-NN`; record received time and timezone, request category, relevant service and status in a restricted owner-controlled log. Keep the original correspondence in its existing restricted mailbox. The repository contains only this template and anonymised process receipts, never live cases, subscriber addresses, message bodies or token-bearing links.
-2. **Acknowledge and identify scope.** Establish whether the person wants unsubscribe, correction, access/export, deletion, or something else. Record which applicable deadline needs assessment. Do not delay a straightforward unsubscribe while requesting disproportionate proof. A proposed internal acknowledgement target is two business days; this is not an adopted public SLA or a substitute for legal deadlines.
+2. **Acknowledge and identify scope.** Establish whether the person wants unsubscribe, correction, access/export, deletion, or something else. Record which applicable deadline needs assessment. Do not delay a straightforward unsubscribe while requesting disproportionate proof. The owner-adopted internal acknowledgement target is two business days; this is not a public SLA or a substitute for legal deadlines.
 3. **Verify proportionately.** Prefer a request from the relevant subscribed address and the provider's established subscription-management controls. Suspicious or different-address requests require further verification before private data is disclosed. Do not request passwords, OTPs or identity-document copies as a default. A successful email check does not automatically authorise access to another person's data.
 4. **Find the relevant records.** Scope only the needed Buttondown subscriber/status/events, Workspace correspondence and approved exports/backups. Add another service only when a real dependency is identified. Do not fetch unrelated subscribers or dump a whole mailbox. Distinguish provider-held data, desk-held copies and public research sources.
 5. **Decide and record the basis.** Confirm the requested action, relevant applicable rights, any necessary retention, suppression and effect on dependent copies. Refer unclear rights, disputes or retention conflicts for qualified review; no counsel has been engaged. An unsubscribe is distinct from a permanent erase. A publicly available research source is not automatically a subscriber record or licensed for republication.
@@ -23,7 +23,7 @@ Use opaque references; the subscriber's email belongs only in the access-control
 
 ## Retention decisions to adopt before public release
 
-The 13 November root Gmail setting has no automatic email/chat deletion. The [review decisions](PRIVACY-REVIEW-GATES-2026-11-13.md) propose a two-business-day acknowledgement target and a 90-day review cadence for resolved correspondence/minimal closed-case metadata. A review cadence is not a deletion deadline. These decisions remain proposed pending owner adoption and applicable retention review; no automatic purge was configured.
+The 13 November root Gmail setting has no automatic email/chat deletion. The owner adopted a two-business-day acknowledgement target and a 90-day review cadence for resolved correspondence/minimal closed-case metadata. A review cadence is not a deletion deadline; periods, scope and exceptions still need applicable retention review. The [decision receipt](PRIVACY-REVIEW-GATES-2026-11-13.md) records an empty restricted local log outside Git, zero live cases and first manual cadence review 11 February 2027. No automatic purge or reminder was configured.
 
 | Record class | Current evidence | Required decision |
 | --- | --- | --- |
@@ -39,7 +39,8 @@ Sources read 13 November: [Buttondown cleanup](https://docs.buttondown.com/subsc
 ## Closure gates
 
 - [x] Named responsible owner, intake address, proposed workflow and restricted schema prepared.
-- [ ] Owner adopts response target, restricted storage/access and per-class retention decisions.
+- [x] Owner adopted internal acknowledgement/review targets; empty restricted local log created outside Git, with zero live cases.
+- [ ] Per-class retention periods/exceptions, wider access/recovery and actual case execution verified.
 - [ ] Applicable rights, lawful processing/transfer basis, deadlines and exceptions reviewed appropriately.
 - [ ] Exact provider settings, accepted terms and any hidden deletion/confirmation overrides verified.
 - [ ] Owner-authorised non-destructive tabletop exercise completed; a simulated result must be labelled simulated.

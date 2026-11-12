@@ -12,6 +12,8 @@ Vercel's DPA names Pro/Enterprise processor customers, while EarlyLayers is on H
 
 See [concrete decisions and primary-source review](PRIVACY-REVIEW-GATES-2026-11-13.md) for the exact Google action, bounded workflow proposals, Vercel questions and India commencement/corrigendum trace. No legal opinion, adopted retention period, send, deletion, provider-setting change or public notice resulted from this checkpoint. Steps 8/9/10/18 remain Partial.
 
+**Later approved completion:** the owner expressly approved Google's displayed CDPA and the internal operating targets. Explicit acceptance saved successfully; Admin displays Accepted by research@earlylayers.xyz on Nov12,2026, observed at **13 Nov00:37:47 IST** (12 Nov19:07:47 UTC). The separate European-law indication remains Not accepted. Two-business-day acknowledgement and 90-day review targets are adopted; a restricted empty local case log exists outside Git (0700 directory / 0600 files, zero live cases). No automatic deletion, cloud sync, reminders, public SLA or off-device log restore was configured. A review cadence is not a retention/deletion period. These completions supersede only the pending opt-in/target statements above; wider contract, rights, recovery and privacy gates remain open.
+
 ## 13 November initial account-setting checks — steps 9, 10, 18 and 37
 
 Source/main remains `72011aeb91ca52340102c5be2878aa6236c4fcec`; issue #11 read fresh. All checks here were read-only. Sanitised evidence is in `privacy-settings-2026-11-13.json`; no subscriber rows, personal tokens, message bodies or credentials are retained.
