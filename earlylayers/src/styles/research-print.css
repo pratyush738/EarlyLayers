@@ -1,0 +1,114 @@
+@media print {
+  @page {
+    size: A4;
+    margin: 16mm;
+  }
+
+  :root, :root body {
+    background: white;
+    color: black;
+  }
+
+  :root body {
+    font-size: 11pt;
+    line-height: 1.45;
+  }
+
+  :root .top-band, :root .site-footer, :root .skip, :root .back, :root .print-help {
+    display: none !important;
+  }
+
+  :root .wrap {
+    max-width: none;
+    padding: 0;
+  }
+
+  :root .record-head {
+    padding-top: 0;
+  }
+
+  :root .record-head h1 {
+    max-width: none;
+    font-size: 26pt;
+  }
+
+  :root .record-body {
+    padding-bottom: 0;
+  }
+
+  :root .verdict {
+    break-before: page;
+    margin-top: 0;
+  }
+
+  :root .verdict .position p {
+    max-width: none;
+    font-size: 11pt;
+    line-height: 1.45;
+    margin-bottom: 10pt;
+  }
+
+  :root .verdict .position .sig, :root .verdict .position .position-label {
+    font-size: 8pt;
+  }
+
+  :root .verdict .falsification {
+    max-width: none;
+    margin-top: 12pt;
+    padding: 10pt;
+  }
+
+  :root .prose, :root .subject, :root .notice, :root .verdict, :root .record-contents, :root .record-citation {
+    max-width: none;
+  }
+
+  :root .prose, :root .notice p {
+    font-size: 11pt;
+  }
+
+  :root .prose h2 {
+    margin-top: 20pt;
+    font-size: 17pt;
+  }
+
+  :root .prose h3 {
+    margin-top: 16pt;
+    font-size: 13pt;
+  }
+
+  :root h1, :root h2, :root h3, :root .label, :root .position-label, :root .n-label {
+    break-after: avoid;
+  }
+
+  :root p, :root li {
+    orphans: 3;
+    widows: 3;
+  }
+
+  :root .prose table, :root .prose .table-scroll table {
+    display: table;
+    table-layout: fixed;
+    overflow: visible;
+    font-size: 9pt;
+  }
+
+  :root .prose .table-scroll, :root .prose pre {
+    overflow: visible;
+  }
+
+  :root .prose pre {
+    white-space: pre-wrap;
+  }
+
+  :root tr {
+    break-inside: avoid;
+  }
+
+  :root a, :root .label, :root .meta-strip > span, :root .meta-strip .k {
+    color: black;
+  }
+
+  :root a {
+    text-decoration: underline;
+  }
+}

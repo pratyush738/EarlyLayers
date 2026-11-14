@@ -45,13 +45,16 @@ export const listDate = (r: ResearchEntry) =>
   isPublished(r) ? shortDate(r.data.date) : r.data.status === 'drafting' ? 'In progress' : 'Queued';
 
 /**
- * All records, newest first, with correction links resolved.
+ * All records, newest publication date first, with correction links resolved.
+ * Record numbers break date ties; they do not determine publication chronology.
  * Fails the build if a correction points at a record that does not exist,
  * or if a correction is wired on one side only — a reader landing on the
  * corrected record must always see the correction.
  */
 export async function getRecords() {
-  const all = (await getCollection('research')).sort((a, b) => b.data.record - a.data.record);
+  const all = (await getCollection('research')).sort((a, b) =>
+    b.data.date.valueOf() - a.data.date.valueOf() || b.data.record - a.data.record
+  );
   const byId = new Map(all.map((r) => [r.id, r]));
 
   for (const r of all) {

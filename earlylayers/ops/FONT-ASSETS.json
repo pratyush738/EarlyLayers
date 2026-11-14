@@ -1,0 +1,852 @@
+{
+  "asOfLocalDate": "2026-11-10",
+  "sourceCSS": "https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Manrope:wght@800&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=optional",
+  "sourceCSSSHA256": "537226f9985185a334f8aea69eaa24ad859d9fbdcdc82e766cd227ebf82d5d81",
+  "binaryModification": "None: downloaded WOFF2 bytes retained exactly, only local filenames differ",
+  "licences": [
+    {
+      "family": "ibmplexmono",
+      "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/ibmplexmono/OFL.txt",
+      "licenceStart": "Copyright © 2017 IBM Corp. with Reserved Font Name \"Plex\"\r\n\r\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\r\n\r\nThis license is copied below, and is also available with a FAQ at: http://scripts.sil.org/OFL\r\n\r\n\r\n",
+      "hasOFL": true
+    },
+    {
+      "family": "ibmplexsans",
+      "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/ibmplexsans/OFL.txt",
+      "licenceStart": "Copyright © 2017 IBM Corp. with Reserved Font Name \"Plex\"\r\n\r\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\r\n\r\nThis license is copied below, and is also available with a FAQ at: http://scripts.sil.org/OFL\r\n\r\n\r\n",
+      "hasOFL": true
+    },
+    {
+      "family": "manrope",
+      "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/manrope/OFL.txt",
+      "licenceStart": "Copyright 2018 The Manrope Project Authors (https://github.com/googlefonts/manrope)\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license is copied below, and is also available with a FAQ at:\nhttp://scri",
+      "hasOFL": true
+    },
+    {
+      "family": "sourceserif4",
+      "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/sourceserif4/OFL.txt",
+      "licenceStart": "Copyright 2014 The Source Serif 4 Project Authors (https://github.com/adobe-fonts/source-serif)\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license is copied below, and is also available with a FAQ at:",
+      "hasOFL": true
+    }
+  ],
+  "preloads": [
+    "/fonts/ibm-plex-sans-normal-latin.056e4e2459f57a00.woff2",
+    "/fonts/source-serif-4-normal-latin.8e38e3fbd74dea20.woff2",
+    "/fonts/ibm-plex-mono-normal-latin.c36f509c0a8f9f85.woff2",
+    "/fonts/manrope-normal-latin.02552ad1d46d2fc9.woff2"
+  ],
+  "preloadBytes": 115156,
+  "assets": [
+    {
+      "sourceUrl": "https://fonts.gstatic.com/s/ibmplexmono/v20/-F63fjptAgt5VM-kVkqdyU8n1i8q131nj-o.woff2",
+      "asset": "/fonts/ibm-plex-mono-normal-latin.c36f509c0a8f9f85.woff2",
+      "sha256": "c36f509c0a8f9f85f29cb44bc8701d8a9e0b14c499e77a884f789ead7093a7ac",
+      "bytes": 10052,
+      "family": "IBM Plex Mono",
+      "style": "normal",
+      "subset": "latin",
+      "binaryModified": false
+    },
+    {
+      "sourceUrl": "https://fonts.gstatic.com/s/ibmplexmono/v20/-F63fjptAgt5VM-kVkqdyU8n1iAq131nj-otFQ.woff2",
+      "asset": "/fonts/ibm-plex-mono-normal-vietnamese.0a8b854cc18641bd.woff2",
+      "sha256": "0a8b854cc18641bd1b8222afa7ec82a75e59bc6501f777744ec87db1b6cd7a2c",
+      "bytes": 4000,
+      "family": "IBM Plex Mono",
+      "style": "normal",
+      "subset": "vietnamese",
+      "binaryModified": false
+    },
+    {
+      "sourceUrl": "https://fonts.gstatic.com/s/ibmplexmono/v20/-F63fjptAgt5VM-kVkqdyU8n1iEq131nj-otFQ.woff2",
+      "asset": "/fonts/ibm-plex-mono-normal-latin-ext.f1050dc5317b4343.woff2",
+      "sha256": "f1050dc5317b43434c0aeda599d4624c774ffc162e87a8cf204b949b6a85816d",
+      "bytes": 8860,
+      "family": "IBM Plex Mono",
+      "style": "normal",
+      "subset": "latin-ext",
+      "binaryModified": false
+    },
+    {
+      "sourceUrl": "https://fonts.gstatic.com/s/ibmplexmono/v20/-F63fjptAgt5VM-kVkqdyU8n1iIq131nj-otFQ.woff2",
+      "asset": "/fonts/ibm-plex-mono-normal-cyrillic-ext.c6f09ee0e0a24b7c.woff2",
+      "sha256": "c6f09ee0e0a24b7c85ecb2a601eb99332f65b1f6b37c31e0bbe73fb307625eca",
+      "bytes": 4348,
+      "family": "IBM Plex Mono",
+      "style": "normal",
+      "subset": "cyrillic-ext",
+      "binaryModified": false
+    },
+    {
+      "sourceUrl": "https://fonts.gstatic.com/s/ibmplexmono/v20/-F63fjptAgt5VM-kVkqdyU8n1isq131nj-otFQ.woff2",
+      "asset": "/fonts/ibm-plex-mono-normal-cyrillic.7b59d6bf7f8b8408.woff2",
+      "sha256": "7b59d6bf7f8b8408ac28f27d01dca9a890abeae77045d343b1d8ccb089a92e54",
+      "bytes": 5476,
+      "family": "IBM Plex Mono",
+      "style": "normal",
+      "subset": "cyrillic",
+      "binaryModified": false
+    },
+    {
+      "sourceUrl": "https://fonts.gstatic.com/s/ibmplexmono/v20/-F6qfjptAgt5VM-kVkqdyU8n3twJwl1FgsAXHNlYzg.woff2",
+      "asset": "/fonts/ibm-plex-mono-normal-cyrillic-ext.311098be73eac339.woff2",
+      "sha256": "311098be73eac339128f0b5a6e33d72645b6f87488541fdf467c402152d297fd",
+      "bytes": 4336,
+      "family": "IBM Plex Mono",
+      "style": "normal",
+      "subset": "cyrillic-ext",
+      "binaryModified": false
+    },
+    {
+      "sourceUrl": "https://fonts.gstatic.com/s/ibmplexmono/v20/-F6qfjptAgt5VM-kVkqdyU8n3twJwl5FgsAXHNlYzg.woff2",
+      "asset": "/fonts/ibm-plex-mono-normal-latin-ext.77f03e26f981c582.woff2",
+      "sha256": "77f03e26f981c582bdba3a7abed4baa2d3149211c01366bb3ab3ba7622ec4ae5",
+      "bytes": 8848,
+      "family": "IBM Plex Mono",
+      "style": "normal",
+      "subset": "latin-ext",
+      "binaryModified": false
+    },
+    {
+      "sourceUrl": "https://fonts.gstatic.com/s/ibmplexmono/v20/-F6qfjptAgt5VM-kVkqdyU8n3twJwl9FgsAXHNlYzg.woff2",
+      "asset": "/fonts/ibm-plex-mono-normal-vietnamese.b2529fba93fd07a5.woff2",
+      "sha256": "b2529fba93fd07a50ffb8fc3d103eb04b0c298d4f6564d2833c44fde286de7e4",
+      "bytes": 4036,
+      "family": "IBM Plex Mono",
+      "style": "normal",
+      "subset": "vietnamese",
+      "binaryModified": false
+    },
+    {
+      "sourceUrl": "https://fonts.gstatic.com/s/ibmplexmono/v20/-F6qfjptAgt5VM-kVkqdyU8n3twJwlBFgsAXHNk.woff2",
+      "asset": "/fonts/ibm-plex-mono-normal-latin.a76f53ca6612e7b3.woff2",
+      "sha256": "a76f53ca6612e7b3828eec2311098675b7f9849ae4169a8bcef6302aec02a6c0",
+      "bytes": 10060,
+      "family": "IBM Plex Mono",
+      "style": "normal",
+      "subset": "latin",
+      "binaryModified": false
+    },
+    {
+      "sourceUrl": "https://fonts.gstatic.com/s/ibmplexmono/v20/-F6qfjptAgt5VM-kVkqdyU8n3twJwlRFgsAXHNlYzg.woff2",
+      "asset": "/fonts/ibm-plex-mono-normal-cyrillic.d524dc8ff6dbf7ed.woff2",
+      "sha256": "d524dc8ff6dbf7ed69772f3b2ff4affaf5a89b5762b270e36c3f21da0d4e39f5",
+      "bytes": 5500,
+      "family": "IBM Plex Mono",
+      "style": "normal",
+      "subset": "cyrillic",
+      "binaryModified": false
+    },
+    {
+      "sourceUrl": "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXzKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1syxQKYbSB4ZhRNU.woff2",
+      "asset": "/fonts/ibm-plex-sans-normal-latin-ext.ae1d854fefa1167a.woff2",
+      "sha256": "ae1d854fefa1167a79071f1afe01d4d51b60c5840c1be36dd74bd5fe7375b405",
+      "bytes": 25868,
+      "family": "IBM Plex Sans",
+      "style": "normal",
+      "subset": "latin-ext",
+      "binaryModified": false
+    },
+    {
+      "sourceUrl": "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXzKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1syxRKYbSB4ZhRNU.woff2",
+      "asset": "/fonts/ibm-plex-sans-normal-vietnamese.526a4dd36c3af41f.woff2",
+      "sha256": "526a4dd36c3af41f73a623e852302d8947d7fd4c00ee3026d82ef1f24a412fcd",
+      "bytes": 9612,
+      "family": "IBM Plex Sans",
+      "style": "normal",
+      "subset": "vietnamese",
+      "binaryModified": false
+    },
+    {
+      "sourceUrl": "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXzKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1syxTKYbSB4ZhRNU.woff2",
+      "asset": "/fonts/ibm-plex-sans-normal-cyrillic-ext.c01b3de8c8058462.woff2",
+      "sha256": "c01b3de8c8058462caadd044a6b874a9f4d7098d7d71d6c70e6a278096b8640e",
+      "bytes": 19684,
+      "family": "IBM Plex Sans",
+      "style": "normal",
+      "subset": "cyrillic-ext",
+      "binaryModified": false
+    },
+    {
+      "sourceUrl": "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXzKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1syxaKYbSB4ZhRNU.woff2",
+      "asset": "/fonts/ibm-plex-sans-normal-cyrillic.5bac72520e0a9a56.woff2",
+      "sha256": "5bac72520e0a9a5669e08b15fa1e15be6f4da74aa0b2d4315a97c11e1465120a",
+      "bytes": 25408,
+      "family": "IBM Plex Sans",
+      "style": "normal",
+      "subset": "cyrillic",
+      "binaryModified": false
+    },
+    {
+      "sourceUrl": "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXzKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1syxdKYbSB4ZhRNU.woff2",
+      "asset": "/fonts/ibm-plex-sans-normal-greek.a29d4e6345cdb7e2.woff2",
+      "sha256": "a29d4e6345cdb7e2b6daabf4961a6dcafcbc7ed1eac26186ca4a004cd32d64d8",
+      "bytes": 16296,
+      "family": "IBM Plex Sans",
+      "style": "normal",
+      "subset": "greek",
+      "binaryModified": false
+    },
+    {
+      "sourceUrl": "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXzKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1syxeKYbSB4Zh.woff2",
+      "asset": "/fonts/ibm-plex-sans-normal-latin.056e4e2459f57a00.woff2",
+      "sha256": "056e4e2459f57a0033c8c9c844ff19d6e42ac8602027803d4345823bcc939818",
+      "bytes": 40240,
+      "family": "IBM Plex Sans",
+      "style": "normal",
+      "subset": "latin",
+      "binaryModified": false
+    },
+    {
+      "sourceUrl": "https://fonts.gstatic.com/s/manrope/v23/xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk59E9_B-bnTfc7AGraJwA.woff2",
+      "asset": "/fonts/manrope-normal-greek.99e7466e0bcc1146.woff2",
+      "sha256": "99e7466e0bcc11460817d75de1e82aecac6b5c16086dc3a9892bad999131c02f",
+      "bytes": 5152,
+      "family": "Manrope",
+      "style": "normal",
+      "subset": "greek",
+      "binaryModified": false
+    },
+    {
+      "sourceUrl": "https://fonts.gstatic.com/s/manrope/v23/xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk59E9_C-bnTfc7AGrY.woff2",
+      "asset": "/fonts/manrope-normal-latin.02552ad1d46d2fc9.woff2",
+      "sha256": "02552ad1d46d2fc9f2e05c21c8af401f90c818172363429debf0a34440bf007d",
+      "bytes": 13912,
+      "family": "Manrope",
+      "style": "normal",
+      "subset": "latin",
+      "binaryModified": false
+    },
+    {
+      "sourceUrl": "https://fonts.gstatic.com/s/manrope/v23/xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk59E9_G-bnTfc7AGraJwA.woff2",
+      "asset": "/fonts/manrope-normal-cyrillic.2e88dcc9f569f705.woff2",
+      "sha256": "2e88dcc9f569f705c338c33c7e683583b1d8d0fc4c4d93a2ce3a57230e3652fc",
+      "bytes": 7568,
+      "family": "Manrope",
+      "style": "normal",
+      "subset": "cyrillic",
+      "binaryModified": false
+    },
+    {
+      "sourceUrl": "https://fonts.gstatic.com/s/manrope/v23/xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk59E9_M-bnTfc7AGraJwA.woff2",
+      "asset": "/fonts/manrope-normal-latin-ext.691a5a65662d916c.woff2",
+      "sha256": "691a5a65662d916c90b7aa72041c754123e2cb6abb603159eb672b822ec5a552",
+      "bytes": 8152,
+      "family": "Manrope",
+      "style": "normal",
+      "subset": "latin-ext",
+      "binaryModified": false
+    },
+    {
+      "sourceUrl": "https://fonts.gstatic.com/s/manrope/v23/xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk59E9_N-bnTfc7AGraJwA.woff2",
+      "asset": "/fonts/manrope-normal-vietnamese.1d5f7da77485a65b.woff2",
+      "sha256": "1d5f7da77485a65ba689d61af7b6f0817185dce200b05f53088d84e3c08ff154",
+      "bytes": 4180,
+      "family": "Manrope",
+      "style": "normal",
+      "subset": "vietnamese",
+      "binaryModified": false
+    },
+    {
+      "sourceUrl": "https://fonts.gstatic.com/s/manrope/v23/xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk59E9_P-bnTfc7AGraJwA.woff2",
+      "asset": "/fonts/manrope-normal-cyrillic-ext.f251abe45fce9f85.woff2",
+      "sha256": "f251abe45fce9f8505034594922ac2e5898e846b73254115722424d9add98eaa",
+      "bytes": 1580,
+      "family": "Manrope",
+      "style": "normal",
+      "subset": "cyrillic-ext",
+      "binaryModified": false
+    },
+    {
+      "sourceUrl": "https://fonts.gstatic.com/s/sourceserif4/v15/vEF02_tTDB4M7-auWDN0ahZJW1ge6NmXpVAHV83Bfb_US2D2QYxoUKIkn98pRl9tA8QCjDDUXmAzy80.woff2",
+      "asset": "/fonts/source-serif-4-italic-vietnamese.8c7df694d78e4327.woff2",
+      "sha256": "8c7df694d78e4327e0f9d9bc5609cefb1a1ea8fbcc8111fd9f2d7b7675ce1d0f",
+      "bytes": 6384,
+      "family": "Source Serif 4",
+      "style": "italic",
+      "subset": "vietnamese",
+      "binaryModified": false
+    },
+    {
+      "sourceUrl": "https://fonts.gstatic.com/s/sourceserif4/v15/vEF02_tTDB4M7-auWDN0ahZJW1ge6NmXpVAHV83Bfb_US2D2QYxoUKIkn98pRl9tAcQCjDDUXmAzy80.woff2",
+      "asset": "/fonts/source-serif-4-italic-cyrillic-ext.5c8e9874d36a070e.woff2",
+      "sha256": "5c8e9874d36a070e204baa7f86e1b3a97cd842dc1112ce3a42a7b475bd61d6ad",
+      "bytes": 7260,
+      "family": "Source Serif 4",
+      "style": "italic",
+      "subset": "cyrillic-ext",
+      "binaryModified": false
+    },
+    {
+      "sourceUrl": "https://fonts.gstatic.com/s/sourceserif4/v15/vEF02_tTDB4M7-auWDN0ahZJW1ge6NmXpVAHV83Bfb_US2D2QYxoUKIkn98pRl9tAsQCjDDUXmAzy80.woff2",
+      "asset": "/fonts/source-serif-4-italic-latin-ext.9a36f388eb7c54f6.woff2",
+      "sha256": "9a36f388eb7c54f6807567ffc3d6646d32ece6b9f995ac9b366e8f17a8f6cb5f",
+      "bytes": 18464,
+      "family": "Source Serif 4",
+      "style": "italic",
+      "subset": "latin-ext",
+      "binaryModified": false
+    },
+    {
+      "sourceUrl": "https://fonts.gstatic.com/s/sourceserif4/v15/vEF02_tTDB4M7-auWDN0ahZJW1ge6NmXpVAHV83Bfb_US2D2QYxoUKIkn98pRl9tCMQCjDDUXmAzy80.woff2",
+      "asset": "/fonts/source-serif-4-italic-cyrillic.f29509fb59f85c38.woff2",
+      "sha256": "f29509fb59f85c388ae404f9a1901d0e68274c395fc78fff90842f658a1cd68b",
+      "bytes": 13700,
+      "family": "Source Serif 4",
+      "style": "italic",
+      "subset": "cyrillic",
+      "binaryModified": false
+    },
+    {
+      "sourceUrl": "https://fonts.gstatic.com/s/sourceserif4/v15/vEF02_tTDB4M7-auWDN0ahZJW1ge6NmXpVAHV83Bfb_US2D2QYxoUKIkn98pRl9tD8QCjDDUXmAzy80.woff2",
+      "asset": "/fonts/source-serif-4-italic-greek.94eb22c1045a13ac.woff2",
+      "sha256": "94eb22c1045a13acb48256345be3a4423b778ba30c940d03dc07c129a3c58423",
+      "bytes": 8244,
+      "family": "Source Serif 4",
+      "style": "italic",
+      "subset": "greek",
+      "binaryModified": false
+    },
+    {
+      "sourceUrl": "https://fonts.gstatic.com/s/sourceserif4/v15/vEF02_tTDB4M7-auWDN0ahZJW1ge6NmXpVAHV83Bfb_US2D2QYxoUKIkn98pRl9tDMQCjDDUXmAz.woff2",
+      "asset": "/fonts/source-serif-4-italic-latin.bdd0e2a056f9d959.woff2",
+      "sha256": "bdd0e2a056f9d959782ca58fe25611076c77680cba409708f2d700876eedb81d",
+      "bytes": 20132,
+      "family": "Source Serif 4",
+      "style": "italic",
+      "subset": "latin",
+      "binaryModified": false
+    },
+    {
+      "sourceUrl": "https://fonts.gstatic.com/s/sourceserif4/v15/vEFF2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6kA3r4Y3qwzSEi.woff2",
+      "asset": "/fonts/source-serif-4-normal-latin-ext.231f594ad829d45f.woff2",
+      "sha256": "231f594ad829d45f905a8a6cdce704f659615e00f1a9db2699320e6e315c1d1f",
+      "bytes": 42040,
+      "family": "Source Serif 4",
+      "style": "normal",
+      "subset": "latin-ext",
+      "binaryModified": false
+    },
+    {
+      "sourceUrl": "https://fonts.gstatic.com/s/sourceserif4/v15/vEFF2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6kAHr4Y3qwzSEi.woff2",
+      "asset": "/fonts/source-serif-4-normal-cyrillic-ext.4d72739b0e43d64e.woff2",
+      "sha256": "4d72739b0e43d64e6b2a086a66f62df1ef90f34d6f109b279c557a64eae5d23d",
+      "bytes": 18036,
+      "family": "Source Serif 4",
+      "style": "normal",
+      "subset": "cyrillic-ext",
+      "binaryModified": false
+    },
+    {
+      "sourceUrl": "https://fonts.gstatic.com/s/sourceserif4/v15/vEFF2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6kAnr4Y3qwzSEi.woff2",
+      "asset": "/fonts/source-serif-4-normal-vietnamese.752875b4c33f07a3.woff2",
+      "sha256": "752875b4c33f07a3dda7c8f0be846fef059cb0f4e85211b855aa93dd85d45a22",
+      "bytes": 13400,
+      "family": "Source Serif 4",
+      "style": "normal",
+      "subset": "vietnamese",
+      "binaryModified": false
+    },
+    {
+      "sourceUrl": "https://fonts.gstatic.com/s/sourceserif4/v15/vEFF2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6kCXr4Y3qwzSEi.woff2",
+      "asset": "/fonts/source-serif-4-normal-cyrillic.7683b72ed39c9fc6.woff2",
+      "sha256": "7683b72ed39c9fc64c626ae0ed611e7dc0121af71cde73fd060bd7a4a83c0d7c",
+      "bytes": 36628,
+      "family": "Source Serif 4",
+      "style": "normal",
+      "subset": "cyrillic",
+      "binaryModified": false
+    },
+    {
+      "sourceUrl": "https://fonts.gstatic.com/s/sourceserif4/v15/vEFF2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6kDXr4Y3qwzQ.woff2",
+      "asset": "/fonts/source-serif-4-normal-latin.8e38e3fbd74dea20.woff2",
+      "sha256": "8e38e3fbd74dea20aabe0831ffef04c9f30bf6fc5b99b7a2649be0dd8c6d859c",
+      "bytes": 50952,
+      "family": "Source Serif 4",
+      "style": "normal",
+      "subset": "latin",
+      "binaryModified": false
+    },
+    {
+      "sourceUrl": "https://fonts.gstatic.com/s/sourceserif4/v15/vEFF2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6kDnr4Y3qwzSEi.woff2",
+      "asset": "/fonts/source-serif-4-normal-greek.303d60869ffd404c.woff2",
+      "sha256": "303d60869ffd404c141fa90d87ba574cd26ade348dd4659ea4b9caeadf72c183",
+      "bytes": 20164,
+      "family": "Source Serif 4",
+      "style": "normal",
+      "subset": "greek",
+      "binaryModified": false
+    }
+  ],
+  "faces": [
+    {
+      "subset": "cyrillic-ext",
+      "family": "'IBM Plex Mono'",
+      "weight": "400",
+      "style": "normal",
+      "display": "optional",
+      "src": "/fonts/ibm-plex-mono-normal-cyrillic-ext.c6f09ee0e0a24b7c.woff2",
+      "range": "U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F"
+    },
+    {
+      "subset": "cyrillic",
+      "family": "'IBM Plex Mono'",
+      "weight": "400",
+      "style": "normal",
+      "display": "optional",
+      "src": "/fonts/ibm-plex-mono-normal-cyrillic.7b59d6bf7f8b8408.woff2",
+      "range": "U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116"
+    },
+    {
+      "subset": "vietnamese",
+      "family": "'IBM Plex Mono'",
+      "weight": "400",
+      "style": "normal",
+      "display": "optional",
+      "src": "/fonts/ibm-plex-mono-normal-vietnamese.0a8b854cc18641bd.woff2",
+      "range": "U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB"
+    },
+    {
+      "subset": "latin-ext",
+      "family": "'IBM Plex Mono'",
+      "weight": "400",
+      "style": "normal",
+      "display": "optional",
+      "src": "/fonts/ibm-plex-mono-normal-latin-ext.f1050dc5317b4343.woff2",
+      "range": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+    },
+    {
+      "subset": "latin",
+      "family": "'IBM Plex Mono'",
+      "weight": "400",
+      "style": "normal",
+      "display": "optional",
+      "src": "/fonts/ibm-plex-mono-normal-latin.c36f509c0a8f9f85.woff2",
+      "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+    },
+    {
+      "subset": "cyrillic-ext",
+      "family": "'IBM Plex Mono'",
+      "weight": "500",
+      "style": "normal",
+      "display": "optional",
+      "src": "/fonts/ibm-plex-mono-normal-cyrillic-ext.311098be73eac339.woff2",
+      "range": "U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F"
+    },
+    {
+      "subset": "cyrillic",
+      "family": "'IBM Plex Mono'",
+      "weight": "500",
+      "style": "normal",
+      "display": "optional",
+      "src": "/fonts/ibm-plex-mono-normal-cyrillic.d524dc8ff6dbf7ed.woff2",
+      "range": "U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116"
+    },
+    {
+      "subset": "vietnamese",
+      "family": "'IBM Plex Mono'",
+      "weight": "500",
+      "style": "normal",
+      "display": "optional",
+      "src": "/fonts/ibm-plex-mono-normal-vietnamese.b2529fba93fd07a5.woff2",
+      "range": "U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB"
+    },
+    {
+      "subset": "latin-ext",
+      "family": "'IBM Plex Mono'",
+      "weight": "500",
+      "style": "normal",
+      "display": "optional",
+      "src": "/fonts/ibm-plex-mono-normal-latin-ext.77f03e26f981c582.woff2",
+      "range": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+    },
+    {
+      "subset": "latin",
+      "family": "'IBM Plex Mono'",
+      "weight": "500",
+      "style": "normal",
+      "display": "optional",
+      "src": "/fonts/ibm-plex-mono-normal-latin.a76f53ca6612e7b3.woff2",
+      "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+    },
+    {
+      "subset": "cyrillic-ext",
+      "family": "'IBM Plex Sans'",
+      "weight": "400",
+      "style": "normal",
+      "display": "optional",
+      "src": "/fonts/ibm-plex-sans-normal-cyrillic-ext.c01b3de8c8058462.woff2",
+      "range": "U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F"
+    },
+    {
+      "subset": "cyrillic",
+      "family": "'IBM Plex Sans'",
+      "weight": "400",
+      "style": "normal",
+      "display": "optional",
+      "src": "/fonts/ibm-plex-sans-normal-cyrillic.5bac72520e0a9a56.woff2",
+      "range": "U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116"
+    },
+    {
+      "subset": "greek",
+      "family": "'IBM Plex Sans'",
+      "weight": "400",
+      "style": "normal",
+      "display": "optional",
+      "src": "/fonts/ibm-plex-sans-normal-greek.a29d4e6345cdb7e2.woff2",
+      "range": "U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF"
+    },
+    {
+      "subset": "vietnamese",
+      "family": "'IBM Plex Sans'",
+      "weight": "400",
+      "style": "normal",
+      "display": "optional",
+      "src": "/fonts/ibm-plex-sans-normal-vietnamese.526a4dd36c3af41f.woff2",
+      "range": "U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB"
+    },
+    {
+      "subset": "latin-ext",
+      "family": "'IBM Plex Sans'",
+      "weight": "400",
+      "style": "normal",
+      "display": "optional",
+      "src": "/fonts/ibm-plex-sans-normal-latin-ext.ae1d854fefa1167a.woff2",
+      "range": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+    },
+    {
+      "subset": "latin",
+      "family": "'IBM Plex Sans'",
+      "weight": "400",
+      "style": "normal",
+      "display": "optional",
+      "src": "/fonts/ibm-plex-sans-normal-latin.056e4e2459f57a00.woff2",
+      "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+    },
+    {
+      "subset": "cyrillic-ext",
+      "family": "'IBM Plex Sans'",
+      "weight": "500",
+      "style": "normal",
+      "display": "optional",
+      "src": "/fonts/ibm-plex-sans-normal-cyrillic-ext.c01b3de8c8058462.woff2",
+      "range": "U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F"
+    },
+    {
+      "subset": "cyrillic",
+      "family": "'IBM Plex Sans'",
+      "weight": "500",
+      "style": "normal",
+      "display": "optional",
+      "src": "/fonts/ibm-plex-sans-normal-cyrillic.5bac72520e0a9a56.woff2",
+      "range": "U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116"
+    },
+    {
+      "subset": "greek",
+      "family": "'IBM Plex Sans'",
+      "weight": "500",
+      "style": "normal",
+      "display": "optional",
+      "src": "/fonts/ibm-plex-sans-normal-greek.a29d4e6345cdb7e2.woff2",
+      "range": "U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF"
+    },
+    {
+      "subset": "vietnamese",
+      "family": "'IBM Plex Sans'",
+      "weight": "500",
+      "style": "normal",
+      "display": "optional",
+      "src": "/fonts/ibm-plex-sans-normal-vietnamese.526a4dd36c3af41f.woff2",
+      "range": "U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB"
+    },
+    {
+      "subset": "latin-ext",
+      "family": "'IBM Plex Sans'",
+      "weight": "500",
+      "style": "normal",
+      "display": "optional",
+      "src": "/fonts/ibm-plex-sans-normal-latin-ext.ae1d854fefa1167a.woff2",
+      "range": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+    },
+    {
+      "subset": "latin",
+      "family": "'IBM Plex Sans'",
+      "weight": "500",
+      "style": "normal",
+      "display": "optional",
+      "src": "/fonts/ibm-plex-sans-normal-latin.056e4e2459f57a00.woff2",
+      "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+    },
+    {
+      "subset": "cyrillic-ext",
+      "family": "'IBM Plex Sans'",
+      "weight": "600",
+      "style": "normal",
+      "display": "optional",
+      "src": "/fonts/ibm-plex-sans-normal-cyrillic-ext.c01b3de8c8058462.woff2",
+      "range": "U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F"
+    },
+    {
+      "subset": "cyrillic",
+      "family": "'IBM Plex Sans'",
+      "weight": "600",
+      "style": "normal",
+      "display": "optional",
+      "src": "/fonts/ibm-plex-sans-normal-cyrillic.5bac72520e0a9a56.woff2",
+      "range": "U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116"
+    },
+    {
+      "subset": "greek",
+      "family": "'IBM Plex Sans'",
+      "weight": "600",
+      "style": "normal",
+      "display": "optional",
+      "src": "/fonts/ibm-plex-sans-normal-greek.a29d4e6345cdb7e2.woff2",
+      "range": "U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF"
+    },
+    {
+      "subset": "vietnamese",
+      "family": "'IBM Plex Sans'",
+      "weight": "600",
+      "style": "normal",
+      "display": "optional",
+      "src": "/fonts/ibm-plex-sans-normal-vietnamese.526a4dd36c3af41f.woff2",
+      "range": "U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB"
+    },
+    {
+      "subset": "latin-ext",
+      "family": "'IBM Plex Sans'",
+      "weight": "600",
+      "style": "normal",
+      "display": "optional",
+      "src": "/fonts/ibm-plex-sans-normal-latin-ext.ae1d854fefa1167a.woff2",
+      "range": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+    },
+    {
+      "subset": "latin",
+      "family": "'IBM Plex Sans'",
+      "weight": "600",
+      "style": "normal",
+      "display": "optional",
+      "src": "/fonts/ibm-plex-sans-normal-latin.056e4e2459f57a00.woff2",
+      "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+    },
+    {
+      "subset": "cyrillic-ext",
+      "family": "'Manrope'",
+      "weight": "800",
+      "style": "normal",
+      "display": "optional",
+      "src": "/fonts/manrope-normal-cyrillic-ext.f251abe45fce9f85.woff2",
+      "range": "U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F"
+    },
+    {
+      "subset": "cyrillic",
+      "family": "'Manrope'",
+      "weight": "800",
+      "style": "normal",
+      "display": "optional",
+      "src": "/fonts/manrope-normal-cyrillic.2e88dcc9f569f705.woff2",
+      "range": "U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116"
+    },
+    {
+      "subset": "greek",
+      "family": "'Manrope'",
+      "weight": "800",
+      "style": "normal",
+      "display": "optional",
+      "src": "/fonts/manrope-normal-greek.99e7466e0bcc1146.woff2",
+      "range": "U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF"
+    },
+    {
+      "subset": "vietnamese",
+      "family": "'Manrope'",
+      "weight": "800",
+      "style": "normal",
+      "display": "optional",
+      "src": "/fonts/manrope-normal-vietnamese.1d5f7da77485a65b.woff2",
+      "range": "U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB"
+    },
+    {
+      "subset": "latin-ext",
+      "family": "'Manrope'",
+      "weight": "800",
+      "style": "normal",
+      "display": "optional",
+      "src": "/fonts/manrope-normal-latin-ext.691a5a65662d916c.woff2",
+      "range": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+    },
+    {
+      "subset": "latin",
+      "family": "'Manrope'",
+      "weight": "800",
+      "style": "normal",
+      "display": "optional",
+      "src": "/fonts/manrope-normal-latin.02552ad1d46d2fc9.woff2",
+      "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+    },
+    {
+      "subset": "cyrillic-ext",
+      "family": "'Source Serif 4'",
+      "weight": "400",
+      "style": "italic",
+      "display": "optional",
+      "src": "/fonts/source-serif-4-italic-cyrillic-ext.5c8e9874d36a070e.woff2",
+      "range": "U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F"
+    },
+    {
+      "subset": "cyrillic",
+      "family": "'Source Serif 4'",
+      "weight": "400",
+      "style": "italic",
+      "display": "optional",
+      "src": "/fonts/source-serif-4-italic-cyrillic.f29509fb59f85c38.woff2",
+      "range": "U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116"
+    },
+    {
+      "subset": "greek",
+      "family": "'Source Serif 4'",
+      "weight": "400",
+      "style": "italic",
+      "display": "optional",
+      "src": "/fonts/source-serif-4-italic-greek.94eb22c1045a13ac.woff2",
+      "range": "U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF"
+    },
+    {
+      "subset": "vietnamese",
+      "family": "'Source Serif 4'",
+      "weight": "400",
+      "style": "italic",
+      "display": "optional",
+      "src": "/fonts/source-serif-4-italic-vietnamese.8c7df694d78e4327.woff2",
+      "range": "U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB"
+    },
+    {
+      "subset": "latin-ext",
+      "family": "'Source Serif 4'",
+      "weight": "400",
+      "style": "italic",
+      "display": "optional",
+      "src": "/fonts/source-serif-4-italic-latin-ext.9a36f388eb7c54f6.woff2",
+      "range": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+    },
+    {
+      "subset": "latin",
+      "family": "'Source Serif 4'",
+      "weight": "400",
+      "style": "italic",
+      "display": "optional",
+      "src": "/fonts/source-serif-4-italic-latin.bdd0e2a056f9d959.woff2",
+      "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+    },
+    {
+      "subset": "cyrillic-ext",
+      "family": "'Source Serif 4'",
+      "weight": "400",
+      "style": "normal",
+      "display": "optional",
+      "src": "/fonts/source-serif-4-normal-cyrillic-ext.4d72739b0e43d64e.woff2",
+      "range": "U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F"
+    },
+    {
+      "subset": "cyrillic",
+      "family": "'Source Serif 4'",
+      "weight": "400",
+      "style": "normal",
+      "display": "optional",
+      "src": "/fonts/source-serif-4-normal-cyrillic.7683b72ed39c9fc6.woff2",
+      "range": "U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116"
+    },
+    {
+      "subset": "greek",
+      "family": "'Source Serif 4'",
+      "weight": "400",
+      "style": "normal",
+      "display": "optional",
+      "src": "/fonts/source-serif-4-normal-greek.303d60869ffd404c.woff2",
+      "range": "U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF"
+    },
+    {
+      "subset": "vietnamese",
+      "family": "'Source Serif 4'",
+      "weight": "400",
+      "style": "normal",
+      "display": "optional",
+      "src": "/fonts/source-serif-4-normal-vietnamese.752875b4c33f07a3.woff2",
+      "range": "U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB"
+    },
+    {
+      "subset": "latin-ext",
+      "family": "'Source Serif 4'",
+      "weight": "400",
+      "style": "normal",
+      "display": "optional",
+      "src": "/fonts/source-serif-4-normal-latin-ext.231f594ad829d45f.woff2",
+      "range": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+    },
+    {
+      "subset": "latin",
+      "family": "'Source Serif 4'",
+      "weight": "400",
+      "style": "normal",
+      "display": "optional",
+      "src": "/fonts/source-serif-4-normal-latin.8e38e3fbd74dea20.woff2",
+      "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+    },
+    {
+      "subset": "cyrillic-ext",
+      "family": "'Source Serif 4'",
+      "weight": "600",
+      "style": "normal",
+      "display": "optional",
+      "src": "/fonts/source-serif-4-normal-cyrillic-ext.4d72739b0e43d64e.woff2",
+      "range": "U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F"
+    },
+    {
+      "subset": "cyrillic",
+      "family": "'Source Serif 4'",
+      "weight": "600",
+      "style": "normal",
+      "display": "optional",
+      "src": "/fonts/source-serif-4-normal-cyrillic.7683b72ed39c9fc6.woff2",
+      "range": "U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116"
+    },
+    {
+      "subset": "greek",
+      "family": "'Source Serif 4'",
+      "weight": "600",
+      "style": "normal",
+      "display": "optional",
+      "src": "/fonts/source-serif-4-normal-greek.303d60869ffd404c.woff2",
+      "range": "U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF"
+    },
+    {
+      "subset": "vietnamese",
+      "family": "'Source Serif 4'",
+      "weight": "600",
+      "style": "normal",
+      "display": "optional",
+      "src": "/fonts/source-serif-4-normal-vietnamese.752875b4c33f07a3.woff2",
+      "range": "U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB"
+    },
+    {
+      "subset": "latin-ext",
+      "family": "'Source Serif 4'",
+      "weight": "600",
+      "style": "normal",
+      "display": "optional",
+      "src": "/fonts/source-serif-4-normal-latin-ext.231f594ad829d45f.woff2",
+      "range": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+    },
+    {
+      "subset": "latin",
+      "family": "'Source Serif 4'",
+      "weight": "600",
+      "style": "normal",
+      "display": "optional",
+      "src": "/fonts/source-serif-4-normal-latin.8e38e3fbd74dea20.woff2",
+      "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+    }
+  ],
+  "maintenance": "Source hashes, face descriptors, all original language subsets and licence notices retained. Any future update requires new content hashes, review and preview/release tests."
+}

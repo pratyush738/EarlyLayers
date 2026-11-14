@@ -1,0 +1,158 @@
+# EarlyLayers — full programme progress checklist
+
+**Updated 15 November 2026 IST. Owner: Pratyush Ranjan.** Verified release baseline after PR #29: `14b1747a60a0276c4fea7e141a0128db26e5fba6`. [Current operating receipt](OPERATING-READINESS-2026-11-15.md). Earlier checkpoints remain in the dated history.
+
+**Where we are:** Phase 1 unfinished, Phase 2 active. Work on costs/data/access/recovery (6, 9, 10, 12–13) continues; Phase 3 evidence pilot and Phase 4 metric-definition desk work can overlap. We have not completed every step through 37.
+
+**Count: 5 Verified / 2 Documented / 24 Partial / 24 Open / 5 Conditional = 60.** Closed dated deliverables are 1 (status reconciliation), 16 (discovery ordering), 17 (author/About information), 19 (long-form navigation), and 22 (initial lab performance measurement). Step 20 remains Partial after release and PDF verification. Wider accessibility, field performance and institutional-readiness gates remain open.
+
+**Trace:** the earlier 10 November snapshot at [PR #21 head](https://github.com/pratyush738/EarlyLayers/blob/4b2fed55ff8bd93a0cfe4d9230524ca4b24a22e1/earlylayers/ops/PROGRAMME-PROGRESS-2026-11-10.md) counted 2 Verified / 2 Documented / 21 Partial / 30 Open / 5 Conditional. Step 22 moves Open → Verified;37 moves Open → Partial. Prior dated receipts and signed research are retained. No effort-weighted percentage claimed.
+
+## Phase view
+
+| Phase | Steps | Verified | Documented | Partial | Open | Conditional |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| 1. Foundation | 1–8 | 1 | 2 | 5 | 0 | 0 |
+| 2. Operations/platform | 9–24 | 4 | 0 | 11 | 1 | 0 |
+| 3. Research system | 25–36 | 0 | 0 | 6 | 6 | 0 |
+| 4. Reader-job validation | 37–46 | 0 | 0 | 2 | 8 | 0 |
+| 5. Commercial offer | 47–54 | 0 | 0 | 0 | 8 | 0 |
+| 6. Scale/governance | 55–60 | 0 | 0 | 0 | 1 | 5 |
+
+## Immediate checklist
+
+- [x] 15 Nov dependency follow-up: PR #29 released Astro 7.4.12 / RSS parser 5.12.1; audit 0 findings, 16 tests, exact preview and production checks passed. Step 15 remains Partial.
+- [x] 15 Nov exact owner-approved Vercel contract/plan question sent once from research@ at 00:24 IST. Answer and plan/contract resolution remain open.
+- [x] Agent-led synthetic unsubscribe/data-disclosure walkthrough recorded, with no real subscriber or log changes. Owner-led exercise remains open; counts unchanged.
+- [x] PR #21 internal conflict/evidence references merged; production verified; independent pilot review remains open.
+- [x] Initial performance measurement completed: 12 reports, 3 representative pages, 2 profiles, explicit versions/conditions and missing field data.
+- [x] Proposed useful metrics and honest availability dictionary prepared; no tracker or audience inference.
+- [x] Finding 22-F1 resolved within repeated lab sample through PR #23: ten after reports CLS0, including three article desktop runs. Source/content preservation, exact preview and production verified.
+- [ ] Follow-up 22-F2: article mobile Speed Index 2.5,2.5,.9s vs .9s before; LCP .9s unchanged. Cause and reader impact unverified; retain all reports. See FONT-LOADING-VERIFICATION-2026-11-10.md.
+- [x] Google Admin now labels both exact single-user exports Complete (10 Nov check; completion labels 9 Nov03:58/03:59). Research mailbox excluded.
+- [x] Both reports downloaded: no export failures. All six listed ZIP parts downloaded, local CRC/SHA256/extraction/readability checks passed; four email messages parsed in total. Local permissions restricted; FileVault On.
+- [x] P&N pendrive connected and inspected: writable ExFAT, 61.49 GB free.
+- [x] Owner-created AES-256 image copied to P&N; matching SHA256; actual USB opened read-only, 15 packaged files / six ZIP parts / 11 restored payload files verified. Verification image detached and pendrive safely ejected.
+- [ ] Fresh cold-password/another-device unlock, Google reimport, full platform recovery, independent completeness and account-retirement approval remain open. The first alias trial is recorded below. No licence savings.
+- [ ] Owner incident exercises, reviewer/backup/counsel, full costs/rights/conflicts and broader recovery.
+
+## All 60 steps
+
+### Phase 1: Foundation — 1–8
+
+- [x] **1. Reconcile current status — Verified.** Baseline verified; register adopted in PR #17. Evidence/next gate: Main/preview/production SHAs, current tracker and distribution receipts, expected draft exclusion; retain dated history. See ../ELFORGE.md. PR #17 is merged; later checkpoints must retain dated history and current receipts.
+- [ ] **2. Confirm research scope — Documented.** Recorded scope. Evidence/next gate: Bounded Asian onchain capital-market infrastructure mandate in OPERATING-FOUNDATION.md; proposed additions require an explicit scope decision.
+- [ ] **3. Define coverage universe and initial readers — Documented.** Recorded hypothesis. Evidence/next gate: Japan/Hong Kong depth anchors, selective Singapore/Korea, research/strategy/risk readers. Validate demand later; do not claim existing buyers.
+- [ ] **4. Assign accountability — Partial.** Partial. Evidence/next gate: Founder accountability recorded; appoint and verify independent reviewer, backup operator and qualified counsel. A responsibility label is not staffing evidence.
+- [ ] **5. Set capacity and cadence — Partial.** Capacity confirmed; trial pending. Evidence/next gate: 9 Nov owner: more than 24 hours/week. Proposed 24-hour allocation in foundation; log two weeks of actual hours before promising output/service cadence.
+- [ ] **6. Prepare an actual budget — Partial.** Workspace base and three free plans verified; full reconciliation open. Evidence/next gate: 9 Nov owner: 2k–5k/month, working INR assumption. Collect existing invoices/renewals and quotes; retain new-purchase approvals. PDF example costs are not approved spend.
+- [ ] **7. Maintain independence and conflict register — Partial.** 10 Nov desk-wide none declaration recorded; mapping/screening/recurring review open. Evidence/next gate: Covered entities/affiliates, holdings, advisory/commercial/referral and cross-venture interests; fresh dated declaration and decisions. 5 Nov release declaration is not perpetual.
+- [ ] **8. Obtain written legal-scope assessment — Partial.** Brief outlined; assessment open. Evidence/next gate: Actual services, customers, jurisdictions, compensation and privacy/rights facts assessed by qualified counsel before the affected paid launch. No engagement or legal opinion claimed.
+
+### Phase 2: Operations/platform — 9–24
+
+- [ ] **9. Map data and rights — Partial.** Partial inventory; approved Vercel training opt-out verified. Evidence/next gate: Inventory provider/data/purpose/access/location/retention/deletion/rights/redistribution, including subscriber suppression and private operational records.
+- [ ] **10. Review account access and credentials — Partial.** Google roles/MFA and selected provider checks verified; gaps open. Evidence/next gate: Named service owners, MFA/recovery, least privilege, stale grants and secret handling checked in actual accounts; exclude credentials from receipts.
+- [ ] **11. Establish continuity arrangements — Open.** Open. Evidence/next gate: Named backup, authorized decisions, recovery contacts/configuration and absence limits accepted by a real person.
+- [ ] **12. Back up and restore — Partial.** Local source restore verified; both approved mailbox exports preserved in a verified encrypted USB image with isolated file recovery; cold/another-device/provider and whole-platform recovery open; broader recovery open. Evidence/next gate: Document encrypted/restricted backups and perform an isolated restore with dated outcome, gaps and recovery time; a backup file alone does not close this.
+- [ ] **13. Write and exercise incident procedures — Partial.** Procedures adopted as a reference; 15 Nov agent-led synthetic privacy walkthrough recorded. Owner-led exercises remain open. Evidence/next gate: Research error, compromised account, source withdrawal, mail failure, conflicts and founder absence; owner decisions, containment, notification and recovery evidence.
+- [ ] **14. Enforce release controls — Partial.** Manual review evidenced; main branch API reports protected:false and required-status enforcement off on 10 Nov. Both branch-rules and classic-protection endpoints return HTTP 403 with a plan/visibility requirement. Current releases rely on manual checks. Reviewer coverage remains open. Evidence/next gate: Existing tests/audits and review practice exist; verify actual branch rules, required checks, reviewer coverage and documented exceptions without claiming an unreadable setting is enabled.
+- [ ] **15. Maintain dependencies — Partial.** Initial upgrade and 15 Nov follow-up released; recurring control open. Evidence/next gate: PR #29 has Astro 7.4.12 / RSS parser 5.12.1 / Node 24; fresh audit has 0 known vulnerabilities after two new findings were addressed. Tests, exact preview and production verified. Keep dated audits and repeat the isolated review process for later advisories.
+- [x] **16. Fix discovery ordering if needed — Verified.** Released and verified through PR #18. Evidence/next gate: Browser confirmed older 005 under Latest verdict. Shared collection now sorts by original publication date, with record-number tie break; local order/draft-exclusion assertions and 16 tests / 22-page audit pass. Exact preview and production receipts closed release verification on 9 November; see maintenance/2026-11-09-publication-order.md and issue #11.
+- [x] **17. Publish verifiable author/About information — Verified.** PR #27 published the owner-declared founder/editor identity, research and publication responsibilities, established scope and contact address, linked from the footer. The legacy About-to-home redirect was corrected and a canonical-route regression guard added. Exact preview and live About page were checked. This identifies responsibility without adding professional qualifications. [About](https://earlylayers.xyz/about/) · [PR #27](https://github.com/pratyush738/EarlyLayers/pull/27)
+- [ ] **18. Review privacy, reuse and contact promises — Partial.** Provider research/settings, approved Google CDPA opt-in and internal acknowledgement/review targets recorded. Vercel clarification sent with approval on 15 Nov; answer pending. Separate Down API tunnel dependency remains open. Private notice stays unpublished; review targets do not establish final retention periods. Evidence/next gate: Actual contract/plan scope, overrides, API dependency, justified retention, exercised response procedures, item-level rights and appropriate review before release or legal-adequacy claims.
+- [x] **19. Improve long-form navigation — Verified.** PR #24 adds a contents list to records with three or more main sections. The exact preview passed keyboard focus, source and correction jumps, and reflow at 320 CSS pixels. All four live records, RSS and the sitemap matched the tested build after merge. Existing article content, dates and links were preserved. [PR #24](https://github.com/pratyush738/EarlyLayers/pull/24) · [Production](https://vercel.com/early-layers/early-layers-y9qp/32n3GUsXU2TDJfs1adCke3aVh7BS)
+- [ ] **20. Provide portable research and citation versions — Partial.** PRs #25–26 released citation blocks and A4 print styles. Standalone Chrome PDFs of Records 003 and 005 have eight and six pages, visually inspected with all 25 and 17 visible article URL destinations retained, plus internal section jumps. The existing Mac Chrome interactive print preview appended a trailing blank sheet. Resolve or bound that profile-specific behaviour before closing the full step. [Portable research receipt](PORTABLE-RESEARCH-2026-11-12.md)
+- [ ] **21. Complete expanded accessibility QA — Partial.** 12 Nov keyboard checks covered skip link, reading continuation, section jumps, outlines and email-to-Subscribe focus; the reported 200% zoom and requested 320px viewport were not independently verified then. On 15 Nov PR #29's preview, a measured 390×844 article viewport had no horizontal overflow; keyboard source-register and subscription focus checks passed. This is responsive regression evidence, not 200% zoom. Reduced motion was off. Enabled motion, screen-reader and physical-device checks remain open. [Earlier scoped evidence](evidence/accessibility-continuation-2026-11-12.json), [15 Nov receipt](OPERATING-READINESS-2026-11-15.md).
+- [x] **22. Measure performance honestly — Verified.** Initial lab baseline verified. 22-F1 resolved within the repeated lab sample. 22-F2 remains under review after the 10 November evening reports. Evidence/next gate: Repeatable lab results with conditions; real field metrics only where available and sufficiently sampled. No invented traffic, conversions or Core Web Vitals.
+- [ ] **23. Analyse representative DMARC reports — Partial.** Monitoring DNS verified. First Google aggregate report analysed on 10 Nov: one observed message, aligned SPF and DKIM. Representative coverage remains open. Evidence/next gate: 9 Nov p=none TXT through 1.1.1.1. Actual representative report window, legitimate senders/alignment and exceptions needed before enforcement; no reports must remain no evidence.
+- [ ] **24. Preserve controlled distribution — Partial.** Partial. Evidence/next gate: 003 sent once to 3 with provider/owned-inbox receipts on 5 Nov. Future exact edition/audience approval and suppression check; fresh private X ledger/source review before queue changes. No new sends here.
+
+### Phase 3: Research system — 25–36
+
+- [ ] **25. Define research schema and stable IDs — Partial.** Field contract and six-kind ID pilot prepared; full adoption open. Evidence/next gate: Consistent source, claim, entity, instrument, process and publication IDs; preserve versions and provenance.
+- [ ] **26. Create the source register — Partial.** Six-entry pilot: four current inspections and two dated carry-forwards; full migration open. Evidence/next gate: Issuer/title/language/page, publication/effective/retrieval dates, exact URL, archive/hash/version and rights. Access failure is an exception, not verification.
+- [ ] **27. Build entity dossiers — Open.** Open. Evidence/next gate: Ownership and roles: developer/operator/issuer/custodian, claimed permissions versus verified authorization; date and primary evidence.
+- [ ] **28. Record instrument and settlement rights — Open.** Open. Evidence/next gate: Transfer/register/redemption/cash/failure rules and applicable documents. Announcements do not establish actual operating or legal finality.
+- [ ] **29. Classify every material claim — Partial.** Partial practice; unified register open. Evidence/next gate: Documented fact, attributed sponsor claim, analytical inference or unknown; exact support/contradiction and claim scope. Do not infer non-existence from missing evidence.
+- [ ] **30. Create a source refresh queue — Partial.** Six pilot review items assigned to founder; recurring execution open. Evidence/next gate: Review dates, material-change triggers, sensitivity/rights and stale or inaccessible evidence, with an accountable owner.
+- [ ] **31. Add independent review — Open.** Open; role unfilled. Evidence/next gate: Suitable real reviewer, conflict/scope agreement, recorded challenges/resolutions and sign-off. Founder self-checking is not independent review; engagement needs an approved scope/cost.
+- [ ] **32. Maintain signed position register — Partial.** Partial publications; consolidated register open. Evidence/next gate: Dated position, uncertainty, forecast falsifier and review horizon where applicable; preserve historical assessments and charter exceptions.
+- [ ] **33. Operationalise corrections — Partial.** Existing published procedure; recurring exercise open. Evidence/next gate: Visible dated trace, original publication date/history, linked corrections and documented subscriber-notification decision; do not silently overwrite.
+- [ ] **34. Audit historic accuracy and consistency — Open.** Open beyond dated release audits. Evidence/next gate: Exact primary documents/links, chronology, classification and cross-page consistency with dated exceptions; reachability is not factual verification.
+- [ ] **35. Build initial dossier set — Open.** Open. Evidence/next gate: Target six or an explicitly narrower verified scope, including non-SBI systems and Record 003 follow-ups; no volume claim without completed dossiers.
+- [ ] **36. Resolve Record 002 publication gate — Open.** Open; stays draft. Evidence/next gate: Adequate source support, bounded defensible argument, reviewed signed position and exact publication approval after preview/source checks. Narrow scope or keep unpublished if evidence is insufficient.
+
+### Phase 4: Reader-job validation — 37–46
+
+- [ ] **37. Define useful metrics — Partial.** Proposed dictionary and actual availability prepared; reader/commercial baselines open. Evidence/next gate: Claim traceability/review/corrections/delivery, qualified repeat use and commercial outcomes, with denominators, windows and privacy limits.
+- [ ] **38. Choose one recurring reader job — Partial.** Candidate recorded; validation open. Evidence/next gate: Test the foundation candidate against actual team decisions, frequency and present alternatives; choose one bounded job.
+- [ ] **39. Prepare a sample research package — Open.** Open. Evidence/next gate: Comparable dossiers, material-change log and bounded questions; rights/source limits visible; reviewed sample, no fabricated operating evidence.
+- [ ] **40. Build a simple prototype — Open.** Open. Evidence/next gate: PDF/CSV/discussion format sufficient to test the job; avoid expensive software before repeated real use.
+- [ ] **41. Prepare interviews and shortlist — Open.** Open. Evidence/next gate: Clear questions, eligible prospects, consent and reviewed sample. Preparation does not authorize messages.
+- [ ] **42. Conduct ten professional interviews — Open.** Open; outreach requires explicit authorization. Evidence/next gate: Real authorized conversations, anonymised evidence of needs/current workflow and consent; target ten is not a completed metric.
+- [ ] **43. Identify recurring demand from five teams — Open.** Open hypothesis. Evidence/next gate: Five real qualified teams describe recurring problems; record denominator and dissent. Do not substitute compliments or audience count.
+- [ ] **44. Recruit three eligible design partners — Open.** Open. Evidence/next gate: Actual agreements, conflict checks and permitted use; covered-entity compensation rule remains unchanged.
+- [ ] **45. Observe at least two prototype uses — Open.** Open. Evidence/next gate: Repeat tasks, usefulness, feedback and delivery cost recorded with consent; distinguish attendance from actual use.
+- [ ] **46. Decide whether to proceed or pivot — Open.** Open. Evidence/next gate: Use observed demand, alternatives and founder costs to choose a narrower offer, change it or stop. No feature expansion merely to meet the plan.
+
+### Phase 5: Commercial offer — 47–54
+
+- [ ] **47. Prepare supplier information pack — Open.** Open. Evidence/next gate: True business identity, scope/process/sample, independence, privacy/security evidence and actual controls; no certification claims without proof.
+- [ ] **48. Prepare reviewed service terms — Open.** Open. Evidence/next gate: Deliverables, named users, internal reuse/redistribution, fee/cancellation, support, confidentiality and liability for the actual service; legal review unresolved.
+- [ ] **49. Check legal eligibility and conflicts — Open.** Open. Evidence/next gate: Customer/affiliates versus covered universe, product/jurisdiction perimeter, current interests and written decisions before accepting fees.
+- [ ] **50. Approve actual pricing and expenditure — Open.** Open. Evidence/next gate: Cost/quote evidence, founder hours and approved service scope; choose viable prices and obtain explicit purchase/engagement approvals. Planning range is not authorization.
+- [ ] **51. Run two bounded paid pilots — Open.** Open; gated. Evidence/next gate: Two eligible six-week pilots after legal/conflict/terms/pricing gates, with real questions, deliverables and feedback. No payments from covered entities.
+- [ ] **52. Deliver agreed research service — Open.** Open. Evidence/next gate: Updates and bounded analyst support with correction handling; no customer editorial veto, guarantee or unsupported regulated service.
+- [ ] **53. Measure pilot economics and outcomes — Open.** Open. Evidence/next gate: Actual cash collected, direct costs, hours, repeat use, concentration and renewal evidence, with dates/denominators.
+- [ ] **54. Offer recurring team licences if earned — Open.** Open; conditional. Evidence/next gate: Paid use, affordable delivery, customer eligibility and renewal evidence support expansion; do not prebuild subscriptions before this gate.
+
+### Phase 6: Scale/governance — 55–60
+
+- [ ] **55. Build a modest research room — Conditional.** Deferred; conditional. Evidence/next gate: Reviewed dossiers, comparisons and changes supporting tested jobs, after repeat-use evidence.
+- [ ] **56. Add published-only search and exports — Conditional.** Deferred; conditional. Evidence/next gate: Consistent metadata/versioning, permissioned exports and rights checks; draft research must remain excluded.
+- [ ] **57. Add APIs or integrations only if needed — Conditional.** Deferred; conditional. Evidence/next gate: Multiple real clients need stable data (planning trigger: at least three), adequate rights, support and economics; no speculative API platform.
+- [ ] **58. Add private workspace capabilities — Conditional.** Deferred; conditional. Evidence/next gate: Real requirement for access roles, saved comparisons or SSO, with security/privacy ownership and tested permissions.
+- [ ] **59. Add specialists, data and external feedback — Conditional.** Deferred; conditional. Evidence/next gate: Economics and need support appropriate hires/data/roundtables/academic or outside review; consent for testimonials, conflict checks and explicit engagement approvals.
+- [ ] **60. Run recurring governance reviews — Open.** Open; proposed cadence. Evidence/next gate: Weekly operations, monthly editorial/source/financial, quarterly strategy; repeat access, restore and incident reviews. Track customer concentration and independence; recurring habit needs actual dated receipts.
+
+## Receipts and standing limits
+
+[Performance baseline](PERFORMANCE-BASELINE-2026-11-10.md), [factual dataset](performance-baseline-2026-11-10.json), [metrics definitions](METRICS-AND-AVAILABILITY.md), [ordered queue](ELFORGE-IMPLEMENTATION.md), [issue #11](https://github.com/pratyush738/EarlyLayers/issues/11). Record 003 published text/source cut-off and its once-sent newsletter unchanged; Record 002 stays draft. Domain renewal owner-deferred; X queue/allowance unchanged. The 15 Nov operating receipt records the exact approved Vercel clarification send and temporary preview access/revocation. No additional sends/outreach, purchase, persistent access grant, tracker or invented metrics are authorised by this checklist.
+
+## 10 November release receipt
+
+[PR #23](https://github.com/pratyush738/EarlyLayers/pull/23), production `2e665efb6931201cc2155135144375442ad9777d`. Current delta: [issue #11 receipt](https://github.com/pratyush738/EarlyLayers/issues/11#issuecomment-6750760445). Full local report: FONT-LOADING-VERIFICATION-2026-11-10.md. Original baseline/research preserved; mobile visual-completion follow-up 22-F2 and cold/another-device/provider recovery remain open. These child outcomes add no full-step closure.
+
+USB follow-up: [10 November recovery receipt](https://github.com/pratyush738/EarlyLayers/issues/11#issuecomment-6751474737). Verified encrypted off-device file backup and same-Mac recovery drill for the two unused users; no full-platform recovery or account retirement claimed.
+
+## Evening continuation, 10 November
+
+- [x] Record 003 mobile retest. Speed Index 929, 929 and 952 ms. LCP 929, 929 and 1,651 ms. All CLS 0. The prior 2.5-second observation did not recur. 22-F2 remains under review.
+- [x] Analysed the first actual Google DMARC aggregate report for 8 November UTC. One message passed SPF and DKIM alignment. Live `p=none` verified. Step 23 remains Partial pending representative coverage.
+- [x] Confirmed GitHub returned a plan/visibility restriction for both branch rules and classic protection on private main. Manual release controls continue. Step 14 remains Partial.
+- [x] Rechecked current tracked site source and reviewed the four archived onboarding headers. Prepared the proposed one-user-at-a-time mailbox cutover and rollback.
+- [x] Research inbox exact-address sender/recipient search returned zero matches for the two unused accounts. Scope is this one inbox.
+- [x] Verified live Workspace billing and both unused-account dependency preflights. Business Base Active, Flexible, three seats at ₹120 each. Four exact-address sender/recipient checks returned zero over the recent 30-calendar-day window. The research recipient control returned 43. [Mailbox retirement review](MAILBOX-RETIREMENT-REVIEW-2026-11-10.md)
+- [x] 11 November. Completed the owner-approved first rename and alias reassignment. Google Admin shows the original address on the research account and the holding account active with its licence. [Saved Admin view](evidence/workspace-first-alias-saved-2026-11-11.jpg)
+- [x] 11 November. One authorized personal Gmail test to the first alias reached the research inbox at 03:19 IST. Sender and alias headers matched. [Inbox receipt](evidence/workspace-first-alias-delivery-2026-11-11.jpg)
+- [x] 11 November. Reconnected USB image matched the original checksum and mounted read-only. Fourteen manifest hashes and all six ZIP CRCs passed. On a later reopen, the owner confirmed automatic opening. Fresh password entry remains untested. [Preservation record](MAILBOX-PRESERVATION-2026-11-10.md)
+- [ ] Observe first alias, verify fresh backup unlock and review retirement. Per-user forwarding and third-party account dependencies remain unverified. Steps 10 and 12 remain Partial.
+
+11 November update. Step 19 moved from Open to Verified after exact preview and production checks. The count is 4 Verified / 2 Documented / 22 Partial / 27 Open / 5 Conditional.
+
+12 November update. Step 20 moved from Open to Partial. PRs #25–26 are merged and production matches the tested build. Two verified PDF samples are available. The Mac locked before the planned 200% browser zoom check. The USB was safely ejected at the owner's request. Count is 4 Verified / 2 Documented / 23 Partial / 26 Open / 5 Conditional.
+
+12 November continuation. Step 17 moved from Open to Verified after PR #27 and production validation. All 23 HTML pages, RSS and sitemap matched the tested build. Additional keyboard evidence was recorded with explicit zoom and native-control limits. Count is 5 Verified / 2 Documented / 23 Partial / 25 Open / 5 Conditional.
+
+12 November provider review. Step 18 moves Open → Partial after official Buttondown, Vercel, Cloudflare and Google policy research, classified separately from actual account configuration. Step 9 remains Partial. Count is 5 Verified / 2 Documented / 24 Partial / 24 Open / 5 Conditional. Account settings, accepted terms, desk retention, rights and appropriate review remain open.
+
+Finalized just after midnight IST on 13 November. [Provider-review receipt](https://github.com/pratyush738/EarlyLayers/issues/11#issuecomment-6832391981); issue #11's current checkpoint updated and read back exactly, retaining dated history.
+
+13 November settings continuation. Buttondown open/click and archive analytics OFF; UTM, welcome, reminders and cleanup ON. Vercel project drains/integration lists empty within their returned scope; Analytics/Speed Insights show setup and missing data. After owner sign-in, Cloudflare main/www records show DNS only to Vercel; separate API tunnel is Down with 0 active replicas/routes. API purpose/history and Workspace terms/retention remain open. Private privacy-notice and request-procedure drafts prepared for review. Count unchanged: 5 Verified / 2 Documented / 24 Partial / 24 Open / 5 Conditional.
+
+Review handoff: [draft PR #28](https://github.com/pratyush738/EarlyLayers/pull/28), head `7f473061fd104215a0a065dcabcb1f67beada5e7`; exact preview READY, 16 tests / 23-page audit passed, private notice path displays 404. [Dated setting/preview receipt](https://github.com/pratyush738/EarlyLayers/issues/11#issuecomment-6832852936). No merge or production change.
+
+13 November contract continuation. Owner cannot recall the API tunnel purpose, so it remains unchanged. Google root Gmail has no automatic email/chat deletion. Explicit CDPA opt-in shows Not accepted; Google's guidance and linked main agreement require distinguishing that badge from incorporation by reference. Vercel Hobby DPA/role scope needs clarification. Exact opt-in action and bounded operating decisions prepared; India primary commencement instruments and corrigendum read. No acceptance, deletion, upgrade or public policy release in this checkpoint. Steps 8/9/10/18 remain Partial; count unchanged.
+
+13 November approved completion. Google CDPA explicitly accepted with owner's action-time approval; saved Admin view confirms acceptance (provider date Nov12; action observed 13 Nov00:37:47 IST). Separate European-law indication unchanged. Owner adopted two-business-day acknowledgement and 90-day manual review targets; empty restricted local case log created outside Git. No automatic deletion or reminder, public policy, send, upgrade, account retirement or domain action. Steps 8/9/10/18 remain Partial; 5 Verified / 2 Documented / 24 Partial / 24 Open / 5 Conditional = 60.

@@ -1,0 +1,583 @@
+{
+  "modelVersion": "0.1-draft",
+  "datasetId": "SET-R003-ODX-20261110",
+  "datasetVersion": 1,
+  "asOfLocalDate": "2026-11-10",
+  "timezone": "Asia/Kolkata",
+  "status": "internal pilot for review; not a published record revision",
+  "baseMain": "abea3e10560c9b6df8baf716624cc2e2b20e7e4d",
+  "scope": "ODX prescribed settlement/recovery document subset; two explicitly carried-forward classification examples",
+  "entities": [
+    {
+      "id": "ENT-ODX",
+      "version": 1,
+      "name": "大阪デジタルエクスチェンジ株式会社",
+      "role": "Publisher of the linked rules / START operator as stated on its own site",
+      "sourceIds": [
+        "SRC-ODX-RULES-INDEX"
+      ],
+      "limits": "No ownership tree, complete permissions audit or independent operating review in this entity stub.",
+      "predecessor": null,
+      "changeNote": "Initial pilot mapping; original publication citation and history preserved."
+    }
+  ],
+  "instruments": [
+    {
+      "id": "INS-JP8000080005",
+      "version": 1,
+      "isin": "JP8000080005",
+      "venueCode": "1A0H",
+      "sourceIds": [
+        "SRC-ODX-SECURITIES-LIST"
+      ],
+      "evidenceCutoffLocalDate": "2026-11-05",
+      "limits": "Identifier carried forward from Record 003; no refreshed current listing or consolidated contract. No process-to-instrument execution link is asserted.",
+      "predecessor": null,
+      "changeNote": "Initial pilot mapping; original publication citation and history preserved."
+    }
+  ],
+  "processes": [
+    {
+      "id": "PROC-ODX-START-SETTLEMENT",
+      "version": 1,
+      "type": "prescribed_process",
+      "entityIds": [
+        "ENT-ODX"
+      ],
+      "instrumentIds": [],
+      "sourceIds": [
+        "SRC-ODX-SETTLEMENT",
+        "SRC-ODX-SETTLEMENT-BYLAWS",
+        "SRC-ODX-MISADDRESS"
+      ],
+      "claimIds": [
+        "CLM-R003-ODX-001",
+        "CLM-R003-ODX-002",
+        "CLM-R003-ODX-003",
+        "CLM-R003-ODX-004",
+        "CLM-R003-ODX-005",
+        "CLM-R003-ODX-006",
+        "CLM-R003-ODX-007",
+        "CLM-R003-ODX-008",
+        "CLM-R003-ODX-009"
+      ],
+      "limits": "Venue-rule scope only; exact application to a particular current instrument and execution remain unverified.",
+      "predecessor": null,
+      "changeNote": "Initial pilot mapping; original publication citation and history preserved."
+    }
+  ],
+  "publications": [
+    {
+      "id": "PUB-ELRM-003",
+      "version": 1,
+      "number": 3,
+      "url": "https://earlylayers.xyz/research/003-tokenized-securities-stack/",
+      "originalPublicationDate": "2026-11-05",
+      "sourceCutoffLocalDate": "2026-11-05",
+      "repositoryPath": "earlylayers/src/content/research/003-tokenized-securities-stack.md",
+      "gitBlobSHA": "f2179d6082c71a09e62ff8bbab78c686532561ab",
+      "limits": "Published text unchanged. This pilot is a separate internal refresh, not a silent update to the publication cut-off.",
+      "citationCrosswalk": {
+        "J06": "SRC-ODX-SETTLEMENT",
+        "J07": "SRC-ODX-SETTLEMENT-BYLAWS",
+        "J12": "SRC-ODX-MISADDRESS",
+        "J10": "SRC-ODX-SECURITIES-LIST",
+        "J05": "SRC-SBI-TRINITY"
+      },
+      "predecessor": null,
+      "changeNote": "Initial pilot mapping; original publication citation and history preserved."
+    }
+  ],
+  "sources": [
+    {
+      "id": "SRC-ODX-SETTLEMENT",
+      "version": 1,
+      "legacyCitation": "J06",
+      "publisherEntity": "ENT-ODX",
+      "category": "operator_rule_or_guideline",
+      "title": "セキュリティトークン清算・決済規程",
+      "language": "ja",
+      "url": "https://files.odx.co.jp/assets/55a717e738c8466cb661df5b1f0ce976/7b0aa5ea8b61495d8ebe350ed32cc438/%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E3%83%88%E3%83%BC%E3%82%AF%E3%83%B3%E6%B8%85%E7%AE%97%E3%83%BB%E6%B1%BA%E6%B8%88%E8%A6%8F%E7%A8%8B.pdf",
+      "officialIndex": "https://www.odx.co.jp/st/ja/library/regulations/",
+      "indexDisplayedRevisionDate": "2023-10-25",
+      "retrievedAtUTC": "2026-11-09T19:09:47.900854+00:00",
+      "lastInspectedLocalDate": "2026-11-10",
+      "freshness": "rechecked",
+      "inspection": {
+        "method": "Current official browser index links; fresh HTTP PDF download, extracted text and visually inspected cited pages",
+        "pdfPages": [
+          1,
+          2,
+          3
+        ],
+        "httpStatus": 200,
+        "webIndexExtractor": "403; normal authenticated Chrome rendered the public official index",
+        "hashMatches5Nov": true
+      },
+      "artifact": {
+        "sha256": "954c856730cea4be705f2709ea448ff97de868c10a5f519e356f9c02debc5a1b",
+        "hashScope": "complete downloaded PDF bytes",
+        "byteLength": 459083,
+        "archived": "Local research working files only; not a verified off-device backup"
+      },
+      "rights": "Publicly accessible; reuse/redistribution permission not cleared. No full PDF committed.",
+      "publicationDate": null,
+      "effectiveDate": null,
+      "dateLimits": "Displayed index revision/update date and inspection date are separate. This pilot does not independently certify a complete current legal effective-date history.",
+      "predecessor": null,
+      "changeNote": "Initial pilot mapping; original publication citation and history preserved."
+    },
+    {
+      "id": "SRC-ODX-SETTLEMENT-BYLAWS",
+      "version": 1,
+      "legacyCitation": "J07",
+      "publisherEntity": "ENT-ODX",
+      "category": "operator_rule_or_guideline",
+      "title": "セキュリティトークン清算・決済規程施行規則",
+      "language": "ja",
+      "url": "https://files.odx.co.jp/assets/55a717e738c8466cb661df5b1f0ce976/78bc0484811d4b0594044c676f476018/%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E3%83%88%E3%83%BC%E3%82%AF%E3%83%B3%E6%B8%85%E7%AE%97%E3%83%BB%E6%B1%BA%E6%B8%88%E8%A6%8F%E7%A8%8B%E6%96%BD%E8%A1%8C%E8%A6%8F%E5%89%87.pdf",
+      "officialIndex": "https://www.odx.co.jp/st/ja/library/regulations/",
+      "indexDisplayedRevisionDate": "2025-03-31",
+      "retrievedAtUTC": "2026-11-09T19:09:45.782489+00:00",
+      "lastInspectedLocalDate": "2026-11-10",
+      "freshness": "rechecked",
+      "inspection": {
+        "method": "Current official browser index links; fresh HTTP PDF download, extracted text and visually inspected cited pages",
+        "pdfPages": [
+          2,
+          3
+        ],
+        "httpStatus": 200,
+        "webIndexExtractor": "403; normal authenticated Chrome rendered the public official index",
+        "hashMatches5Nov": true
+      },
+      "artifact": {
+        "sha256": "c202e9541defeecbf04eca5a0cf16717102ef6663787e8937fc42d3b13eadf03",
+        "hashScope": "complete downloaded PDF bytes",
+        "byteLength": 475184,
+        "archived": "Local research working files only; not a verified off-device backup"
+      },
+      "rights": "Publicly accessible; reuse/redistribution permission not cleared. No full PDF committed.",
+      "publicationDate": null,
+      "effectiveDate": null,
+      "dateLimits": "Displayed index revision/update date and inspection date are separate. This pilot does not independently certify a complete current legal effective-date history.",
+      "predecessor": null,
+      "changeNote": "Initial pilot mapping; original publication citation and history preserved."
+    },
+    {
+      "id": "SRC-ODX-MISADDRESS",
+      "version": 1,
+      "legacyCitation": "J12",
+      "publisherEntity": "ENT-ODX",
+      "category": "operator_rule_or_guideline",
+      "title": "ブロックチェーン・アドレスの誤りによる誤移転に関する処理ガイドライン",
+      "language": "ja",
+      "url": "https://files.odx.co.jp/assets/55a717e738c8466cb661df5b1f0ce976/0d7b27b6b03a48cebba354b943885dca/%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF%E3%83%81%E3%82%A7%E3%83%BC%E3%83%B3%E3%83%BB%E3%82%A2%E3%83%89%E3%83%AC%E3%82%B9%E3%81%AE%E8%AA%A4%E3%82%8A%E3%81%AB%E3%82%88%E3%82%8B%E8%AA%A4%E7%A7%BB%E8%BB%A2%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E5%87%A6%E7%90%86%E3%82%AC%E3%82%A4%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B3.pdf",
+      "officialIndex": "https://www.odx.co.jp/st/ja/library/regulations/",
+      "indexDisplayedRevisionDate": "2025-06-16",
+      "retrievedAtUTC": "2026-11-09T19:09:46.670913+00:00",
+      "lastInspectedLocalDate": "2026-11-10",
+      "freshness": "rechecked",
+      "inspection": {
+        "method": "Current official browser index links; fresh HTTP PDF download, extracted text and visually inspected cited pages",
+        "pdfPages": [
+          1,
+          2
+        ],
+        "httpStatus": 200,
+        "webIndexExtractor": "403; normal authenticated Chrome rendered the public official index",
+        "hashMatches5Nov": true
+      },
+      "artifact": {
+        "sha256": "00f8f8ea36fba6c02ae674ffabb7c38856f607b4855ab74d3a188560bb8b63ff",
+        "hashScope": "complete downloaded PDF bytes",
+        "byteLength": 205678,
+        "archived": "Local research working files only; not a verified off-device backup"
+      },
+      "rights": "Publicly accessible; reuse/redistribution permission not cleared. No full PDF committed.",
+      "publicationDate": null,
+      "effectiveDate": null,
+      "dateLimits": "Displayed index revision/update date and inspection date are separate. This pilot does not independently certify a complete current legal effective-date history.",
+      "predecessor": null,
+      "changeNote": "Initial pilot mapping; original publication citation and history preserved."
+    },
+    {
+      "id": "SRC-ODX-RULES-INDEX",
+      "version": 1,
+      "legacyCitation": null,
+      "publisherEntity": "ENT-ODX",
+      "category": "operator_index",
+      "title": "ODX START rules and regulations index",
+      "language": "ja",
+      "url": "https://www.odx.co.jp/st/ja/library/regulations/",
+      "indexDisplayedRevisionDate": null,
+      "retrievedAtUTC": null,
+      "lastInspectedLocalDate": "2026-11-10",
+      "freshness": "rechecked",
+      "inspection": {
+        "method": "Browser visible rows and three linked PDF destinations recorded",
+        "scope": "Three selected rules rows; not a full historical index archive",
+        "webExtractor": "403 retained separately from successful browser reading"
+      },
+      "artifact": {
+        "sha256": null,
+        "hashScope": "No full-page hash asserted"
+      },
+      "rights": "All-rights-reserved notice observed; reuse review open; only links and original summaries retained",
+      "publicationDate": null,
+      "effectiveDate": null,
+      "dateLimits": "Displayed index revision/update date and inspection date are separate. This pilot does not independently certify a complete current legal effective-date history.",
+      "predecessor": null,
+      "changeNote": "Initial pilot mapping; original publication citation and history preserved."
+    },
+    {
+      "id": "SRC-ODX-SECURITIES-LIST",
+      "version": 1,
+      "legacyCitation": "J10",
+      "publisherEntity": "ENT-ODX",
+      "category": "operator_listing",
+      "title": "ODX current securities list — historical 5 November inspection",
+      "language": "ja",
+      "url": "https://www.odx.co.jp/st/ja/securities_info/securities_list/",
+      "indexDisplayedRevisionDate": "2026-11-04",
+      "retrievedAtUTC": null,
+      "lastInspectedLocalDate": "2026-11-05",
+      "freshness": "carried_forward",
+      "inspection": {
+        "method": "Imported from published Record 003 and its dated 5 Nov source receipts; not revisited in this pilot"
+      },
+      "artifact": {
+        "sha256": null,
+        "hashScope": "No new artifact hash asserted"
+      },
+      "rights": "Re-use permission not cleared; links/metadata only",
+      "publicationDate": null,
+      "effectiveDate": null,
+      "dateLimits": "Displayed index revision/update date and inspection date are separate. This pilot does not independently certify a complete current legal effective-date history.",
+      "predecessor": null,
+      "changeNote": "Initial pilot mapping; original publication citation and history preserved."
+    },
+    {
+      "id": "SRC-SBI-TRINITY",
+      "version": 1,
+      "legacyCitation": "J05",
+      "publisherEntity": null,
+      "category": "sponsor_report",
+      "title": "Project Trinity phase-2 completion release",
+      "language": "ja",
+      "url": "https://www.sbigroup.co.jp/news/2026/1006_16649.html",
+      "indexDisplayedRevisionDate": "2026-10-06",
+      "retrievedAtUTC": null,
+      "lastInspectedLocalDate": "2026-11-05",
+      "freshness": "carried_forward",
+      "inspection": {
+        "method": "Imported from published Record 003; 5 Nov browser inspection, not revisited on 10 Nov"
+      },
+      "artifact": {
+        "sha256": null,
+        "hashScope": "No new artifact hash asserted"
+      },
+      "rights": "Re-use permission not cleared; links/metadata only",
+      "publicationDate": "2026-10-06",
+      "effectiveDate": null,
+      "dateLimits": "Displayed index revision/update date and inspection date are separate. This pilot does not independently certify a complete current legal effective-date history.",
+      "publisherLabel": "SBI Group / participating-company report; full legal publisher mapping remains open",
+      "predecessor": null,
+      "changeNote": "Initial pilot mapping; original publication citation and history preserved."
+    }
+  ],
+  "claims": [
+    {
+      "id": "CLM-R003-ODX-001",
+      "version": 1,
+      "classification": "documented",
+      "statement": "The linked START settlement rules prescribe T+2 settlement.",
+      "evidenceCutoffLocalDate": "2026-11-10",
+      "evidence": [
+        {
+          "sourceId": "SRC-ODX-SETTLEMENT",
+          "sourceVersion": 1,
+          "locator": "Article 5(1), PDF/printed p.1",
+          "relationship": "supports"
+        }
+      ],
+      "scopeLimits": "Prescribed schedule; not evidence of an executed trade or legal finality opinion.",
+      "reviewStatus": "agent source check; independent review pending",
+      "publicationId": "PUB-ELRM-003",
+      "predecessor": null,
+      "changeNote": "Initial pilot mapping; original publication citation and history preserved."
+    },
+    {
+      "id": "CLM-R003-ODX-002",
+      "version": 1,
+      "classification": "documented",
+      "statement": "The rules normally specify bank-transfer payment between designated counterparties.",
+      "evidenceCutoffLocalDate": "2026-11-10",
+      "evidence": [
+        {
+          "sourceId": "SRC-ODX-SETTLEMENT",
+          "sourceVersion": 1,
+          "locator": "Article 6(2)(4), PDF/printed p.2",
+          "relationship": "supports"
+        }
+      ],
+      "scopeLimits": "Normal rule wording; not proof of the actual bank or payment completion.",
+      "reviewStatus": "agent source check; independent review pending",
+      "publicationId": "PUB-ELRM-003",
+      "predecessor": null,
+      "changeNote": "Initial pilot mapping; original publication citation and history preserved."
+    },
+    {
+      "id": "CLM-R003-ODX-003",
+      "version": 1,
+      "classification": "documented",
+      "statement": "Article 6(6) states that execution of either cash or ST performance is not designed to trigger the other.",
+      "evidenceCutoffLocalDate": "2026-11-10",
+      "evidence": [
+        {
+          "sourceId": "SRC-ODX-SETTLEMENT",
+          "sourceVersion": 1,
+          "locator": "Article 6(6), PDF/printed p.3",
+          "relationship": "supports"
+        }
+      ],
+      "scopeLimits": "Statement about the documented operating design; do not substitute it for observations of every workflow.",
+      "reviewStatus": "agent source check; independent review pending",
+      "publicationId": "PUB-ELRM-003",
+      "predecessor": null,
+      "changeNote": "Initial pilot mapping; original publication citation and history preserved."
+    },
+    {
+      "id": "CLM-R003-ODX-004",
+      "version": 1,
+      "classification": "documented",
+      "statement": "The bylaws normally set interparticipant ST delivery completion at T+2 11:00/15:00, with transfer instructions generally following cash-receipt confirmation.",
+      "evidenceCutoffLocalDate": "2026-11-10",
+      "evidence": [
+        {
+          "sourceId": "SRC-ODX-SETTLEMENT-BYLAWS",
+          "sourceVersion": 1,
+          "locator": "Article 3(5)(1)(ro,ha), PDF/printed pp.2–3",
+          "relationship": "supports"
+        }
+      ],
+      "scopeLimits": "Japan venue times and the specified interparticipant stage; instruction deadlines are 10:00/14:00, not the completion deadlines.",
+      "reviewStatus": "agent source check; independent review pending",
+      "publicationId": "PUB-ELRM-003",
+      "predecessor": null,
+      "changeNote": "Initial pilot mapping; original publication citation and history preserved."
+    },
+    {
+      "id": "CLM-R003-ODX-005",
+      "version": 1,
+      "classification": "documented",
+      "statement": "The wrong-address guideline calls for an immediate correction request to the person authorised under the relevant platform rules.",
+      "evidenceCutoffLocalDate": "2026-11-10",
+      "evidence": [
+        {
+          "sourceId": "SRC-ODX-MISADDRESS",
+          "sourceVersion": 1,
+          "locator": "Section 3 and remarks, PDF/printed p.1",
+          "relationship": "supports"
+        }
+      ],
+      "scopeLimits": "Authority follows platform rules; this does not identify one universal correction keyholder.",
+      "reviewStatus": "agent source check; independent review pending",
+      "publicationId": "PUB-ELRM-003",
+      "predecessor": null,
+      "changeNote": "Initial pilot mapping; original publication citation and history preserved."
+    },
+    {
+      "id": "CLM-R003-ODX-006",
+      "version": 1,
+      "classification": "documented",
+      "statement": "The guideline treats discovery after the settlement deadline as a fail; if the transfer record cannot be corrected, its interparticipant procedure calls for error correction and reversal of funds.",
+      "evidenceCutoffLocalDate": "2026-11-10",
+      "evidence": [
+        {
+          "sourceId": "SRC-ODX-MISADDRESS",
+          "sourceVersion": 1,
+          "locator": "Section 4(3)–(4), PDF/printed p.2",
+          "relationship": "supports"
+        }
+      ],
+      "scopeLimits": "Prescribed handling, not an observed incident or assurance that recovery succeeded.",
+      "reviewStatus": "agent source check; independent review pending",
+      "publicationId": "PUB-ELRM-003",
+      "predecessor": null,
+      "changeNote": "Initial pilot mapping; original publication citation and history preserved."
+    },
+    {
+      "id": "CLM-R003-ODX-007",
+      "version": 1,
+      "classification": "documented",
+      "statement": "The guideline calls for periodic reconciliation of customer ST balances with blockchain records.",
+      "evidenceCutoffLocalDate": "2026-11-10",
+      "evidence": [
+        {
+          "sourceId": "SRC-ODX-MISADDRESS",
+          "sourceVersion": 1,
+          "locator": "Section 5(1), PDF/printed p.2",
+          "relationship": "supports"
+        }
+      ],
+      "scopeLimits": "No reconciliation frequency, actual logs or measured recovery time established by this summary.",
+      "reviewStatus": "agent source check; independent review pending",
+      "publicationId": "PUB-ELRM-003",
+      "predecessor": null,
+      "changeNote": "Initial pilot mapping; original publication citation and history preserved."
+    },
+    {
+      "id": "CLM-R003-ODX-008",
+      "version": 1,
+      "classification": "inference",
+      "statement": "The inspected rule sequence is insufficient evidence for a claim of ordinary atomic on-chain delivery-versus-payment.",
+      "evidenceCutoffLocalDate": "2026-11-10",
+      "evidence": [
+        {
+          "sourceId": "SRC-ODX-SETTLEMENT",
+          "sourceVersion": 1,
+          "locator": "Article 6(6), p.3",
+          "relationship": "context"
+        },
+        {
+          "sourceId": "SRC-ODX-SETTLEMENT-BYLAWS",
+          "sourceVersion": 1,
+          "locator": "Article 3(5), pp.2–3",
+          "relationship": "context"
+        }
+      ],
+      "scopeLimits": "Analytical boundary, not a categorical claim about all possible services or future designs.",
+      "reviewStatus": "agent source check; independent review pending",
+      "publicationId": "PUB-ELRM-003",
+      "premiseClaimIds": [
+        "CLM-R003-ODX-003",
+        "CLM-R003-ODX-004"
+      ],
+      "predecessor": null,
+      "changeNote": "Initial pilot mapping; original publication citation and history preserved."
+    },
+    {
+      "id": "CLM-R003-ODX-009",
+      "version": 1,
+      "classification": "unknown",
+      "statement": "Actual transaction execution, bank completion, reconciliation success and elapsed recovery performance remain unverified in this pilot.",
+      "evidenceCutoffLocalDate": "2026-11-10",
+      "evidence": [
+        {
+          "sourceId": "SRC-ODX-MISADDRESS",
+          "sourceVersion": 1,
+          "locator": "Sections 3–5, pp.1–2",
+          "relationship": "context"
+        }
+      ],
+      "scopeLimits": "Unknown does not mean absent or failed.",
+      "reviewStatus": "agent source check; independent review pending",
+      "publicationId": "PUB-ELRM-003",
+      "unknownReason": "No independent transaction, bank, reconciliation or incident-performance records obtained in this bounded review.",
+      "predecessor": null,
+      "changeNote": "Initial pilot mapping; original publication citation and history preserved."
+    },
+    {
+      "id": "CLM-R003-ODX-010",
+      "version": 1,
+      "classification": "documented",
+      "statement": "The 5 November inspection recorded the listing row for 1A0H / JP8000080005.",
+      "evidenceCutoffLocalDate": "2026-11-05",
+      "evidence": [
+        {
+          "sourceId": "SRC-ODX-SECURITIES-LIST",
+          "sourceVersion": 1,
+          "locator": "1A0H / JP8000080005 row as inspected 5 Nov 2026",
+          "relationship": "supports"
+        }
+      ],
+      "scopeLimits": "Historical carried-forward admission observation; not a 10 November listing, liquidity or current-contract verification.",
+      "reviewStatus": "agent source check; independent review pending",
+      "publicationId": "PUB-ELRM-003",
+      "predecessor": null,
+      "changeNote": "Initial pilot mapping; original publication citation and history preserved."
+    },
+    {
+      "id": "CLM-R003-ODX-011",
+      "version": 1,
+      "classification": "sponsor_claim",
+      "statement": "The sponsor report describes two proprietary ST transfers in a controlled experiment assuming START trading.",
+      "evidenceCutoffLocalDate": "2026-11-05",
+      "evidence": [
+        {
+          "sourceId": "SRC-SBI-TRINITY",
+          "sourceVersion": 1,
+          "locator": "Sections 1–3, as inspected 5 Nov 2026",
+          "relationship": "supports"
+        }
+      ],
+      "scopeLimits": "Attributed experiment report, not independent routine-customer production or a shared Strium/JPYSC/Ondo stack.",
+      "reviewStatus": "agent source check; independent review pending",
+      "publicationId": "PUB-ELRM-003",
+      "independentlyCorroborated": false,
+      "predecessor": null,
+      "changeNote": "Initial pilot mapping; original publication citation and history preserved."
+    }
+  ],
+  "refreshQueue": [
+    {
+      "sourceId": "SRC-ODX-SETTLEMENT",
+      "owner": "Pratyush Ranjan",
+      "lastChecked": "2026-11-10",
+      "nextGate": "Before reusing as a current claim or any affected publication; immediately on document/link/hash/rights-change signal",
+      "priority": "watch for material changes",
+      "automaticMonitoring": false
+    },
+    {
+      "sourceId": "SRC-ODX-SETTLEMENT-BYLAWS",
+      "owner": "Pratyush Ranjan",
+      "lastChecked": "2026-11-10",
+      "nextGate": "Before reusing as a current claim or any affected publication; immediately on document/link/hash/rights-change signal",
+      "priority": "watch for material changes",
+      "automaticMonitoring": false
+    },
+    {
+      "sourceId": "SRC-ODX-MISADDRESS",
+      "owner": "Pratyush Ranjan",
+      "lastChecked": "2026-11-10",
+      "nextGate": "Before reusing as a current claim or any affected publication; immediately on document/link/hash/rights-change signal",
+      "priority": "watch for material changes",
+      "automaticMonitoring": false
+    },
+    {
+      "sourceId": "SRC-ODX-RULES-INDEX",
+      "owner": "Pratyush Ranjan",
+      "lastChecked": "2026-11-10",
+      "nextGate": "Before reusing as a current claim or any affected publication; immediately on document/link/hash/rights-change signal",
+      "priority": "watch for material changes",
+      "automaticMonitoring": false
+    },
+    {
+      "sourceId": "SRC-ODX-SECURITIES-LIST",
+      "owner": "Pratyush Ranjan",
+      "lastChecked": "2026-11-05",
+      "nextGate": "Before reusing as a current claim or any affected publication; immediately on document/link/hash/rights-change signal",
+      "priority": "recheck before current use",
+      "automaticMonitoring": false
+    },
+    {
+      "sourceId": "SRC-SBI-TRINITY",
+      "owner": "Pratyush Ranjan",
+      "lastChecked": "2026-11-05",
+      "nextGate": "Before reusing as a current claim or any affected publication; immediately on document/link/hash/rights-change signal",
+      "priority": "recheck before current use",
+      "automaticMonitoring": false
+    }
+  ],
+  "openGates": [
+    "Independent review of working translations/classification",
+    "Complete source/claim migration beyond this subset",
+    "Rights/retention and permitted redistribution review",
+    "Full entity/instrument dossiers and contractual/legal analysis",
+    "Actual production, cash, reconciliation and recovery evidence",
+    "Adopt a consistent dataset-wide versioning/change-review process"
+  ],
+  "accountableEditor": "Pratyush Ranjan",
+  "ownerReviewStatus": "pending; no owner or independent review of this pilot claimed"
+}
