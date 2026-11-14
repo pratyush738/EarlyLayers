@@ -47,3 +47,7 @@ Sources read 13 November: [Buttondown cleanup](https://docs.buttondown.com/subsc
 - [ ] Public notice reviewed and released through the normal exact-preview gates.
 
 Steps 9, 10, 12 and 18 remain Partial. This procedure does not establish legal compliance, an operational request desk, a second operator or a tested erase/restore.
+
+## Dated follow-up — 15 November 2026
+
+The restricted empty local log created on 13 November was rechecked: directory 0700, CSV 0600, expected 15 columns, zero live cases. This supersedes the historical table's “No live log deployed” wording for local-log availability only; operational case handling and off-device recovery remain unverified. An owner-authorised **agent-led synthetic walkthrough** preserved suppression and held a different-address data request pending verification/authority. [Scope and decisions](OPERATING-READINESS-2026-11-15.md). No real subscriber, live log, provider record, export or message was changed by that exercise. The owner's general approval did not supply scenario decisions, so the owner-led exercise gate remains open.
