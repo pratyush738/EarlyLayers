@@ -37,6 +37,6 @@ The public Pro page lists a **US$20 monthly platform fee**, one deploying seat a
 - [ ] Obtain substantive owner decisions in the remaining incident exercises; appoint an agreed human backup/reviewer and obtain qualified legal/retention review where required. These people are not supplied by an agent walkthrough.
 - [ ] Resolve the unknown API tunnel purpose and per-flow retention/rights/transfer questions without changing the tunnel or inventing its history.
 - [ ] Revise and review the private privacy notice against established facts; publish only through an exact reviewed preview when its gates are met.
-- [ ] Finish the unverified 200% zoom, enabled reduced-motion and wider assistive-technology checks. The patch preview's desktop/390px keyboard regression checks do not close step 20.
+- [ ] Finish the unverified 200% zoom, enabled reduced-motion and wider assistive-technology checks. The patch preview's desktop/390px keyboard regression checks do not close step 21.
 
 **Programme position:** Phase 1 unfinished; Phase 2 active. **5 Verified / 2 Documented / 24 Partial / 24 Open / 5 Conditional = 60.** No full step is newly closed by this checkpoint. Domain renewal stays owner-deferred; approved X scheduling, newsletter audience and published research/source cut-offs are unchanged. Record 002 remains unpublished. Preserved mailbox archives and paid holding accounts remain intact; no new licence saving is claimed.
