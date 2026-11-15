@@ -1,0 +1,83 @@
+{
+  "date": "2026-11-15",
+  "main": "7c2ab664ad6136bf9217efe21d0abb161b75bddb",
+  "browser": "Chrome, EarlyLayers business profile, macOS",
+  "nativeZoomEvidence": [
+    "~\t\t\t\t\t\t447 button Zoom: 200%",
+    "+\t\t\t\t\t\t458 container Zoom: 200%"
+  ],
+  "zoomResults": [
+    {
+      "dpr": 4,
+      "overflowElements": [],
+      "route": "/research/003-tokenized-securities-stack/",
+      "scrollWidth": 855,
+      "width": 855
+    },
+    {
+      "active": "Subscribe",
+      "dpr": 4,
+      "emailRequired": true,
+      "formAction": "https://buttondown.com/api/emails/embed-subscribe/earlylayers",
+      "outlineStyle": "solid",
+      "outlineWidth": "2px",
+      "route": "/subscribe/",
+      "scrollWidth": 855,
+      "width": 855
+    },
+    {
+      "dpr": 4,
+      "overflowElements": [],
+      "route": "/home/",
+      "scrollWidth": 855,
+      "width": 855
+    }
+  ],
+  "motionResults": [
+    {
+      "animatedElements": [],
+      "buttonTransitions": [
+        "0s",
+        "0s"
+      ],
+      "reducedMotion": true,
+      "route": "/home/",
+      "scrollBehavior": "auto"
+    },
+    {
+      "animatedElements": [],
+      "headingOpacity": "1",
+      "reducedMotion": true,
+      "route": "/",
+      "scrollBehavior": "auto"
+    },
+    {
+      "animatedElements": [],
+      "headingOpacity": "1",
+      "reducedMotion": true,
+      "route": "/home/",
+      "scrollBehavior": "auto",
+      "wipes": []
+    },
+    {
+      "hash": "#source-register",
+      "reducedMotion": true,
+      "route": "/research/003-tokenized-securities-stack/",
+      "scrollBehavior": "auto",
+      "targetTop": -0.1875
+    }
+  ],
+  "limits": [
+    "200% at the existing physical window; not every zoom/window combination",
+    "Reduced motion enabled using DevTools media emulation; not an OS preference change",
+    "No screen-reader or physical mobile-device testing",
+    "Smooth-scroll anchor at 200% changed the fragment; target alignment not asserted for that normal-motion attempt",
+    "No signup, campaign or message sent"
+  ],
+  "restored": {
+    "dpr": 2,
+    "reducedMotion": false,
+    "scrollBehavior": "smooth",
+    "width": 1710
+  }
+}
