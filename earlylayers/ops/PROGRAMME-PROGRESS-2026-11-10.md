@@ -1,10 +1,10 @@
 # EarlyLayers — full programme progress checklist
 
-**Updated 15 November 2026 IST. Owner: Pratyush Ranjan.** Verified release baseline after PR #30: `7c2ab664ad6136bf9217efe21d0abb161b75bddb`. [Operating receipt](OPERATING-READINESS-2026-11-15.md), [later accessibility QA](ACCESSIBILITY-QA-2026-11-15.md) and [guided owner decisions](GUIDED-TABLETOP-2026-11-15.md). Earlier checkpoints remain in the dated history.
+**Updated 15 November 2026 client date. Owner: Pratyush Ranjan.** Verified release baseline after PR #31: `a3861a9e552e34239491a98d7927b246c4ebbe4c`. [Operating receipt](OPERATING-READINESS-2026-11-15.md), [accessibility QA](ACCESSIBILITY-QA-2026-11-15.md), [guided owner decisions](GUIDED-TABLETOP-2026-11-15.md) and [portable research verification](PORTABLE-RESEARCH-2026-11-15.md). Earlier checkpoints remain in the dated history.
 
 **Where we are:** Phase 1 unfinished, Phase 2 active. Work on costs/data/access/recovery (6, 9, 10, 12–13) continues; Phase 3 evidence pilot and Phase 4 metric-definition desk work can overlap. We have not completed every step through 37.
 
-**Count: 5 Verified / 2 Documented / 24 Partial / 24 Open / 5 Conditional = 60.** Closed dated deliverables are 1 (status reconciliation), 16 (discovery ordering), 17 (author/About information), 19 (long-form navigation), and 22 (initial lab performance measurement). Step 20 remains Partial after release and PDF verification. Wider accessibility, field performance and institutional-readiness gates remain open.
+**Count: 6 Verified / 2 Documented / 23 Partial / 24 Open / 5 Conditional = 60.** Closed dated deliverables are 1 (status reconciliation), 16 (discovery ordering), 17 (author/About information), 19 (long-form navigation), 20 (portable research/citation versions under the verified workflow), and 22 (initial lab performance measurement). Step 20's attached-tab print artifact is bounded, not claimed universally fixed. Wider accessibility, field performance and institutional-readiness gates remain open.
 
 **Trace:** the earlier 10 November snapshot at [PR #21 head](https://github.com/pratyush738/EarlyLayers/blob/4b2fed55ff8bd93a0cfe4d9230524ca4b24a22e1/earlylayers/ops/PROGRAMME-PROGRESS-2026-11-10.md) counted 2 Verified / 2 Documented / 21 Partial / 30 Open / 5 Conditional. Step 22 moves Open → Verified;37 moves Open → Partial. Prior dated receipts and signed research are retained. No effort-weighted percentage claimed.
 
@@ -13,7 +13,7 @@
 | Phase | Steps | Verified | Documented | Partial | Open | Conditional |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | 1. Foundation | 1–8 | 1 | 2 | 5 | 0 | 0 |
-| 2. Operations/platform | 9–24 | 4 | 0 | 11 | 1 | 0 |
+| 2. Operations/platform | 9–24 | 5 | 0 | 10 | 1 | 0 |
 | 3. Research system | 25–36 | 0 | 0 | 6 | 6 | 0 |
 | 4. Reader-job validation | 37–46 | 0 | 0 | 2 | 8 | 0 |
 | 5. Commercial offer | 47–54 | 0 | 0 | 0 | 8 | 0 |
@@ -21,6 +21,7 @@
 
 ## Immediate checklist
 
+- [x] Step 20 Partial → Verified: fresh native Chrome export workflow produces clean 8-page / 6-page A4 files, all pages visually inspected and all 25/17 URL destinations plus 8/7 section jumps retained. The attached-tab artifact remains documented. [Comparison, files and limits](PORTABLE-RESEARCH-2026-11-15.md).
 - [x] 15 Nov continuation: native Chrome 200% zoom verified on home/article/subscribe, enabled reduced-motion media emulation checked on landing/home/article, and original browser state restored. [Scoped QA](ACCESSIBILITY-QA-2026-11-15.md). Step 21 remains Partial.
 - [x] Owner adopted eight guided scenario decisions. [Tabletop outcomes and open applied-exercise gates](GUIDED-TABLETOP-2026-11-15.md). Step 13 remains Partial.
 - [x] 15 Nov dependency follow-up: PR #29 released Astro 7.4.12 / RSS parser 5.12.1; audit 0 findings, 16 tests, exact preview and production checks passed. Step 15 remains Partial.
@@ -64,7 +65,7 @@
 - [x] **17. Publish verifiable author/About information — Verified.** PR #27 published the owner-declared founder/editor identity, research and publication responsibilities, established scope and contact address, linked from the footer. The legacy About-to-home redirect was corrected and a canonical-route regression guard added. Exact preview and live About page were checked. This identifies responsibility without adding professional qualifications. [About](https://earlylayers.xyz/about/) · [PR #27](https://github.com/pratyush738/EarlyLayers/pull/27)
 - [ ] **18. Review privacy, reuse and contact promises — Partial.** Provider research/settings, approved Google CDPA opt-in and internal acknowledgement/review targets recorded. Vercel clarification sent with approval on 15 Nov; answer pending. Separate Down API tunnel dependency remains open. Private notice stays unpublished; review targets do not establish final retention periods. Evidence/next gate: Actual contract/plan scope, overrides, API dependency, justified retention, exercised response procedures, item-level rights and appropriate review before release or legal-adequacy claims.
 - [x] **19. Improve long-form navigation — Verified.** PR #24 adds a contents list to records with three or more main sections. The exact preview passed keyboard focus, source and correction jumps, and reflow at 320 CSS pixels. All four live records, RSS and the sitemap matched the tested build after merge. Existing article content, dates and links were preserved. [PR #24](https://github.com/pratyush738/EarlyLayers/pull/24) · [Production](https://vercel.com/early-layers/early-layers-y9qp/32n3GUsXU2TDJfs1adCke3aVh7BS)
-- [ ] **20. Provide portable research and citation versions — Partial.** PRs #25–26 released citation blocks and A4 print styles. Standalone Chrome PDFs of Records 003 and 005 have eight and six pages, visually inspected with all 25 and 17 visible article URL destinations retained, plus internal section jumps. The existing Mac Chrome interactive print preview appended a trailing blank sheet. Resolve or bound that profile-specific behaviour before closing the full step. [Portable research receipt](https://github.com/pratyush738/EarlyLayers/issues/11#issuecomment-6814908668)
+- [x] **20. Provide portable research and citation versions — Verified.** PRs #25–26 released citation blocks and A4 styles. The 15 Nov native comparison bounds the extra-sheet behavior to the tested attached-tab context; fresh ordinary tabs export clean Record 003/005 PDFs with eight/six pages. All 14 pages visually inspected; all 25/17 article URL destinations and 8/7 internal jumps retained. No CSS fix or universal print guarantee claimed. [Current verification](PORTABLE-RESEARCH-2026-11-15.md), [earlier open-limit receipt](https://github.com/pratyush738/EarlyLayers/issues/11#issuecomment-6814908668).
 - [ ] **21. Complete expanded accessibility QA — Partial.** Earlier keyboard/390px checks retained. On 15 Nov native Chrome reported actual 200% zoom; home/article/subscribe had no page-level horizontal overflow at 855 CSS pixels, with subscription focus verified. Enabled reduced-motion media emulation produced immediate scrolling and disabled inspected CSS animations/transitions on the named pages; original state restored. [Scoped QA and limits](ACCESSIBILITY-QA-2026-11-15.md). Screen-reader, physical-device and wider reflow/browser coverage remain open; no conformance claim.
 - [x] **22. Measure performance honestly — Verified.** Initial lab baseline verified. 22-F1 resolved within the repeated lab sample. 22-F2 remains under review after the 10 November evening reports. Evidence/next gate: Repeatable lab results with conditions; real field metrics only where available and sufficiently sampled. No invented traffic, conversions or Core Web Vitals.
 - [ ] **23. Analyse representative DMARC reports — Partial.** Monitoring DNS verified. First Google aggregate report analysed on 10 Nov: one observed message, aligned SPF and DKIM. Representative coverage remains open. Evidence/next gate: 9 Nov p=none TXT through 1.1.1.1. Actual representative report window, legitimate senders/alignment and exceptions needed before enforcement; no reports must remain no evidence.
@@ -161,3 +162,5 @@ Review handoff: [draft PR #28](https://github.com/pratyush738/EarlyLayers/pull/2
 
 
 15 November documentation trace: references to local-only portable/mailbox reports and screenshots were replaced with the verified dated issue receipts. Original operational dates and unresolved gates are retained; no private mailbox screenshots were added to the repository.
+
+Later 15 November client-date print continuation: owner access allowed native print inspection and controlled tab comparison. Step 20 moves Partial → Verified under the bounded ordinary export workflow; attached-tab artifact retained as a limitation. Counts change from 5 Verified / 24 Partial to 6 Verified / 23 Partial; other categories unchanged. Historical snapshots above retain their original counts.

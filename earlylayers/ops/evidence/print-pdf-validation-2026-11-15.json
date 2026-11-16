@@ -1,0 +1,72 @@
+{
+  "results": [
+    {
+      "record": "003",
+      "pages": 8,
+      "pageChars": [
+        1671,
+        3420,
+        3196,
+        2604,
+        2074,
+        1611,
+        1557,
+        1689
+      ],
+      "allPagesHaveText": true,
+      "pageSizesPt": [
+        [
+          594.96,
+          841.92
+        ]
+      ],
+      "expectedArticleUrls": 25,
+      "preservedExpectedUrls": 25,
+      "missingUrls": [],
+      "internalAnnotations": 8,
+      "expectedSectionJumps": 8,
+      "sha256": "2f7183f712821bc8fa4b24622d2a8b6eaa112c249294affc1599add19fbac936",
+      "internalDestinationsChecked": 8,
+      "invalidInternalPageReferences": [],
+      "visualReview": "All rendered pages inspected using four contact sheets; no blank page/clipping/overlap",
+      "pdfCreator": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
+      "pdfProducer": "Skia/PDF m157",
+      "pdfCreationDateHost": "D:20261116092031+00'00'",
+      "metadataDateLimit": "Host/PDF date retained as observed; receipt date follows supplied client date 2026-11-15"
+    },
+    {
+      "record": "005",
+      "pages": 6,
+      "pageChars": [
+        1027,
+        2599,
+        3341,
+        2526,
+        2037,
+        2342
+      ],
+      "allPagesHaveText": true,
+      "pageSizesPt": [
+        [
+          594.96,
+          841.92
+        ]
+      ],
+      "expectedArticleUrls": 17,
+      "preservedExpectedUrls": 17,
+      "missingUrls": [],
+      "internalAnnotations": 7,
+      "expectedSectionJumps": 7,
+      "sha256": "ce40dbb66592e2a1c9226fe5b72f7bc68bbf3e9bd6d3a17a93b3db219f368d03",
+      "internalDestinationsChecked": 7,
+      "invalidInternalPageReferences": [],
+      "visualReview": "All rendered pages inspected using four contact sheets; no blank page/clipping/overlap",
+      "pdfCreator": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
+      "pdfProducer": "Skia/PDF m157",
+      "pdfCreationDateHost": "D:20261116091437+00'00'",
+      "metadataDateLimit": "Host/PDF date retained as observed; receipt date follows supplied client date 2026-11-15"
+    }
+  ],
+  "diagnosticLastPageChars": 0,
+  "limits": "File/print verification; research source cut-offs unchanged"
+}
