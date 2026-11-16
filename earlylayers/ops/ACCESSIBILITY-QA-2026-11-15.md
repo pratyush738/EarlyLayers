@@ -39,4 +39,6 @@ Zoom restored to 100%; Rendering restored to **No emulation** and DevTools close
 
 Print follow-up was attempted after restoration, but native control reported the Mac locked before the print dialog could be inspected. No new print-page count, PDF export or diagnosis is claimed. The owner was asked to unlock directly; this does not invalidate the completed zoom/motion observations made before the lock.
 
+**Subsequent print continuation:** owner access later allowed the controlled comparison and exports documented in [portable research verification](PORTABLE-RESEARCH-2026-11-15.md). That receipt supersedes the pending-print state above and closes step 20 under a bounded ordinary export workflow. The attached-tab artifact remains documented; step 21 and the scope limits of this accessibility receipt are unchanged. Current programme totals are 6 Verified / 2 Documented / 23 Partial / 24 Open / 5 Conditional.
+
 **Step 21 remains Partial.** Programme totals stay **5 Verified / 2 Documented / 24 Partial / 24 Open / 5 Conditional = 60**.

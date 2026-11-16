@@ -1,0 +1,69 @@
+{
+  "clientLocalDate": "2026-11-15",
+  "baselineMain": "a3861a9e552e34239491a98d7927b246c4ebbe4c",
+  "observedPrintedClock": "16/11/2026 14:37 and 14:40 (browser/host display; not the client-date basis)",
+  "settings": {
+    "destination": "Save as PDF",
+    "pages": "All",
+    "pagesPerSheet": 1,
+    "margins": "Default",
+    "backgroundGraphics": false
+  },
+  "results": [
+    {
+      "record": "003",
+      "context": "automation-attached tab",
+      "headersAndFooters": true,
+      "pages": 8,
+      "finishedLoading": true
+    },
+    {
+      "record": "005",
+      "context": "automation-attached tab",
+      "headersAndFooters": true,
+      "pages": 7,
+      "lastPage": "browser header/footer only"
+    },
+    {
+      "record": "005",
+      "context": "same automation-attached tab",
+      "headersAndFooters": false,
+      "pages": 7,
+      "lastPage": "empty in PDF accessibility tree"
+    },
+    {
+      "record": "005",
+      "context": "fresh tab opened using native Chrome UI; not claimed through browser automation",
+      "headersAndFooters": false,
+      "pages": 6,
+      "finishedLoading": true
+    },
+    {
+      "record": "005",
+      "context": "same fresh native-only tab",
+      "headersAndFooters": true,
+      "pages": 6,
+      "finishedLoading": true
+    }
+  ],
+  "restored": {
+    "headersAndFooters": true,
+    "printDialogClosed": true,
+    "temporaryNativeTabClosed": true
+  },
+  "limit": "Comparison associates the blank page with the tested tab context; individual injected-element/browser mechanism not isolated. No site CSS changed.",
+  "finalExports": {
+    "record003": {
+      "context": "fresh native-only tab",
+      "pages": 8,
+      "headersAndFooters": false,
+      "profile": "pratyush Chrome profile; not another controlled business-profile comparison"
+    },
+    "record005": {
+      "context": "fresh native-only tab",
+      "pages": 6,
+      "headersAndFooters": false,
+      "profile": "EarlyLayers business Chrome profile"
+    }
+  }
+}
