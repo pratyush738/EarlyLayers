@@ -1,0 +1,834 @@
+{
+  "baseline": "347d0bd9e159d755ccf4b563fecb29f4b5f7b7ae",
+  "browser": "Chrome",
+  "results": [
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/404.html",
+      "scrollWidth": 320,
+      "width": 320
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/",
+      "scrollWidth": 320,
+      "width": 320
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/about/",
+      "scrollWidth": 320,
+      "width": 320
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/disclosure/",
+      "scrollWidth": 320,
+      "width": 320
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/home/",
+      "scrollWidth": 320,
+      "width": 320
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/methodology/",
+      "scrollWidth": 320,
+      "width": 320
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/notes/",
+      "scrollWidth": 320,
+      "width": 320
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/research/",
+      "scrollWidth": 320,
+      "width": 320
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/subscribe/",
+      "scrollWidth": 320,
+      "width": 320
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/notes/2026-07-28/",
+      "scrollWidth": 320,
+      "width": 320
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/notes/2026-07-29/",
+      "scrollWidth": 320,
+      "width": 320
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/notes/2026-07-30/",
+      "scrollWidth": 320,
+      "width": 320
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/notes/2026-08-02/",
+      "scrollWidth": 320,
+      "width": 320
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/notes/2026-08-04/",
+      "scrollWidth": 320,
+      "width": 320
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/notes/2026-08-06/",
+      "scrollWidth": 320,
+      "width": 320
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/notes/2026-08-11/",
+      "scrollWidth": 320,
+      "width": 320
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/notes/2026-09-26/",
+      "scrollWidth": 320,
+      "width": 320
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/notes/2026-10-29/",
+      "scrollWidth": 320,
+      "width": 320
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/notes/2026-10-31/",
+      "scrollWidth": 320,
+      "width": 320
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/research/001-why-this-desk-exists/",
+      "scrollWidth": 320,
+      "width": 320
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/research/003-tokenized-securities-stack/",
+      "scrollWidth": 320,
+      "width": 320
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/research/004-sbi-distribution-thesis/",
+      "scrollWidth": 320,
+      "width": 320
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/research/005-announced-isnt-built/",
+      "scrollWidth": 320,
+      "width": 320
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/404.html",
+      "scrollWidth": 390,
+      "width": 390
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/",
+      "scrollWidth": 390,
+      "width": 390
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/about/",
+      "scrollWidth": 390,
+      "width": 390
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/disclosure/",
+      "scrollWidth": 390,
+      "width": 390
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/home/",
+      "scrollWidth": 390,
+      "width": 390
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/methodology/",
+      "scrollWidth": 390,
+      "width": 390
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/notes/",
+      "scrollWidth": 390,
+      "width": 390
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/research/",
+      "scrollWidth": 390,
+      "width": 390
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/subscribe/",
+      "scrollWidth": 390,
+      "width": 390
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/notes/2026-07-28/",
+      "scrollWidth": 390,
+      "width": 390
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/notes/2026-07-29/",
+      "scrollWidth": 390,
+      "width": 390
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/notes/2026-07-30/",
+      "scrollWidth": 390,
+      "width": 390
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/notes/2026-08-02/",
+      "scrollWidth": 390,
+      "width": 390
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/notes/2026-08-04/",
+      "scrollWidth": 390,
+      "width": 390
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/notes/2026-08-06/",
+      "scrollWidth": 390,
+      "width": 390
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/notes/2026-08-11/",
+      "scrollWidth": 390,
+      "width": 390
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/notes/2026-09-26/",
+      "scrollWidth": 390,
+      "width": 390
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/notes/2026-10-29/",
+      "scrollWidth": 390,
+      "width": 390
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/notes/2026-10-31/",
+      "scrollWidth": 390,
+      "width": 390
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/research/001-why-this-desk-exists/",
+      "scrollWidth": 390,
+      "width": 390
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/research/003-tokenized-securities-stack/",
+      "scrollWidth": 390,
+      "width": 390
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/research/004-sbi-distribution-thesis/",
+      "scrollWidth": 390,
+      "width": 390
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/research/005-announced-isnt-built/",
+      "scrollWidth": 390,
+      "width": 390
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/404.html",
+      "scrollWidth": 768,
+      "width": 768
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/",
+      "scrollWidth": 768,
+      "width": 768
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/about/",
+      "scrollWidth": 768,
+      "width": 768
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/disclosure/",
+      "scrollWidth": 768,
+      "width": 768
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/home/",
+      "scrollWidth": 768,
+      "width": 768
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/methodology/",
+      "scrollWidth": 768,
+      "width": 768
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/notes/",
+      "scrollWidth": 768,
+      "width": 768
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/research/",
+      "scrollWidth": 768,
+      "width": 768
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/subscribe/",
+      "scrollWidth": 768,
+      "width": 768
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/notes/2026-07-28/",
+      "scrollWidth": 768,
+      "width": 768
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/notes/2026-07-29/",
+      "scrollWidth": 768,
+      "width": 768
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/notes/2026-07-30/",
+      "scrollWidth": 768,
+      "width": 768
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/notes/2026-08-02/",
+      "scrollWidth": 768,
+      "width": 768
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/notes/2026-08-04/",
+      "scrollWidth": 768,
+      "width": 768
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/notes/2026-08-06/",
+      "scrollWidth": 768,
+      "width": 768
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/notes/2026-08-11/",
+      "scrollWidth": 768,
+      "width": 768
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/notes/2026-09-26/",
+      "scrollWidth": 768,
+      "width": 768
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/notes/2026-10-29/",
+      "scrollWidth": 768,
+      "width": 768
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/notes/2026-10-31/",
+      "scrollWidth": 768,
+      "width": 768
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/research/001-why-this-desk-exists/",
+      "scrollWidth": 768,
+      "width": 768
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/research/003-tokenized-securities-stack/",
+      "scrollWidth": 768,
+      "width": 768
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/research/004-sbi-distribution-thesis/",
+      "scrollWidth": 768,
+      "width": 768
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/research/005-announced-isnt-built/",
+      "scrollWidth": 768,
+      "width": 768
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/404.html",
+      "scrollWidth": 1280,
+      "width": 1280
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/",
+      "scrollWidth": 1280,
+      "width": 1280
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/about/",
+      "scrollWidth": 1280,
+      "width": 1280
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/disclosure/",
+      "scrollWidth": 1280,
+      "width": 1280
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/home/",
+      "scrollWidth": 1280,
+      "width": 1280
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/methodology/",
+      "scrollWidth": 1280,
+      "width": 1280
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/notes/",
+      "scrollWidth": 1280,
+      "width": 1280
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/research/",
+      "scrollWidth": 1280,
+      "width": 1280
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/subscribe/",
+      "scrollWidth": 1280,
+      "width": 1280
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/notes/2026-07-28/",
+      "scrollWidth": 1280,
+      "width": 1280
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/notes/2026-07-29/",
+      "scrollWidth": 1280,
+      "width": 1280
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/notes/2026-07-30/",
+      "scrollWidth": 1280,
+      "width": 1280
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/notes/2026-08-02/",
+      "scrollWidth": 1280,
+      "width": 1280
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/notes/2026-08-04/",
+      "scrollWidth": 1280,
+      "width": 1280
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/notes/2026-08-06/",
+      "scrollWidth": 1280,
+      "width": 1280
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/notes/2026-08-11/",
+      "scrollWidth": 1280,
+      "width": 1280
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/notes/2026-09-26/",
+      "scrollWidth": 1280,
+      "width": 1280
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/notes/2026-10-29/",
+      "scrollWidth": 1280,
+      "width": 1280
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/notes/2026-10-31/",
+      "scrollWidth": 1280,
+      "width": 1280
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/research/001-why-this-desk-exists/",
+      "scrollWidth": 1280,
+      "width": 1280
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/research/003-tokenized-securities-stack/",
+      "scrollWidth": 1280,
+      "width": 1280
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/research/004-sbi-distribution-thesis/",
+      "scrollWidth": 1280,
+      "width": 1280
+    },
+    {
+      "brokenFragments": [],
+      "h1": 1,
+      "lang": "en",
+      "main": 1,
+      "route": "/research/005-announced-isnt-built/",
+      "scrollWidth": 1280,
+      "width": 1280
+    }
+  ]
+}

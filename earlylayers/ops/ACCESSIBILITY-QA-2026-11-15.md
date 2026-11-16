@@ -41,4 +41,6 @@ Print follow-up was attempted after restoration, but native control reported the
 
 **Subsequent print continuation:** owner access later allowed the controlled comparison and exports documented in [portable research verification](PORTABLE-RESEARCH-2026-11-15.md). That receipt supersedes the pending-print state above and closes step 20 under a bounded ordinary export workflow. The attached-tab artifact remains documented; step 21 and the scope limits of this accessibility receipt are unchanged. Current programme totals are 6 Verified / 2 Documented / 23 Partial / 24 Open / 5 Conditional.
 
-**Step 21 remains Partial.** Programme totals stay **5 Verified / 2 Documented / 24 Partial / 24 Open / 5 Conditional = 60**.
+**Historical original 15 November checkpoint:** Step 21 was Partial; totals were **5 Verified / 2 Documented / 24 Partial / 24 Open / 5 Conditional = 60**. The subsequent print continuation above superseded that total.
+
+**17 November follow-up:** [Expanded practical QA](ACCESSIBILITY-QA-2026-11-17.md) adds wider reflow/native keyboard and owner-reported physical Safari/VoiceOver/OS-motion evidence, with explicit scope limits. Step 21 moves to Verified for that dated deliverable; current total is 7 Verified / 2 Documented / 22 Partial / 24 Open / 5 Conditional. No formal conformance or independent phone observation claimed.

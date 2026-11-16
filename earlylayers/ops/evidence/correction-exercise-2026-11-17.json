@@ -1,0 +1,333 @@
+{
+  "exercise": "EL-EX-20261117-01",
+  "startedAt": "2026-11-16T20:14:05.095Z",
+  "finishedAt": "2026-11-16T20:14:10.998Z",
+  "builds": [
+    {
+      "stage": "baseline",
+      "startedAt": "2026-11-16T20:14:05.169Z",
+      "finishedAt": "2026-11-16T20:14:07.121Z",
+      "elapsedMs": 1952,
+      "testPasses": 16,
+      "testFailures": 0,
+      "auditedPages": 24,
+      "outputDigest": "9145c150139c2593507bf1d66c12e7ebd994b37705cc7a629de51120cc4b7205"
+    },
+    {
+      "stage": "corrected",
+      "startedAt": "2026-11-16T20:14:07.127Z",
+      "finishedAt": "2026-11-16T20:14:08.386Z",
+      "elapsedMs": 1259,
+      "testPasses": 16,
+      "testFailures": 0,
+      "auditedPages": 25,
+      "outputDigest": "a38107f0523142f38a2093e971f30b86617b6fbd314895e5746e7cf4932327b6"
+    },
+    {
+      "stage": "source-unavailable",
+      "startedAt": "2026-11-16T20:14:08.390Z",
+      "finishedAt": "2026-11-16T20:14:09.578Z",
+      "elapsedMs": 1188,
+      "testPasses": 16,
+      "testFailures": 0,
+      "auditedPages": 25,
+      "outputDigest": "b9edace8f2d8eef7aeff520fa7502efd10b6a6178676af66afc1b661d712eb6e"
+    },
+    {
+      "stage": "draft-linked-negative",
+      "startedAt": "2026-11-16T20:14:09.580Z",
+      "finishedAt": "2026-11-16T20:14:09.788Z",
+      "elapsedMs": 208,
+      "outcome": "expected prebuild rejection; no output accepted",
+      "testPasses": 15,
+      "testFailures": 1
+    },
+    {
+      "stage": "draft-exclusion",
+      "startedAt": "2026-11-16T20:14:09.788Z",
+      "finishedAt": "2026-11-16T20:14:10.996Z",
+      "elapsedMs": 1208,
+      "testPasses": 16,
+      "testFailures": 0,
+      "auditedPages": 23,
+      "outputDigest": "cb6c574e480508af1130b0be460cf276d422f0dccb6f30d87c9d46973e87022b"
+    }
+  ],
+  "checks": [
+    {
+      "label": "Baseline has the deliberate fictional error",
+      "passed": true
+    },
+    {
+      "label": "Baseline explicitly marked exercise only",
+      "passed": true
+    },
+    {
+      "label": "Baseline publication metadata is 1 November",
+      "passed": true
+    },
+    {
+      "label": "Baseline RSS publication date captured",
+      "passed": true
+    },
+    {
+      "label": "Original publication metadata unchanged",
+      "passed": true
+    },
+    {
+      "label": "Separate modified metadata is 17 November",
+      "passed": true
+    },
+    {
+      "label": "Dated correction notice visible",
+      "passed": true
+    },
+    {
+      "label": "Original erroneous claim preserved as history",
+      "passed": true
+    },
+    {
+      "label": "Original signed position preserved verbatim",
+      "passed": true
+    },
+    {
+      "label": "Original links to correction",
+      "passed": true
+    },
+    {
+      "label": "Correction links back to original",
+      "passed": true
+    },
+    {
+      "label": "Corrected conclusion is explicit",
+      "passed": true
+    },
+    {
+      "label": "No fabricated execution evidence",
+      "passed": true
+    },
+    {
+      "label": "Notification requires separate exact approval",
+      "passed": true
+    },
+    {
+      "label": "Original RSS pubDate stable",
+      "passed": true
+    },
+    {
+      "label": "Original RSS includes correction context",
+      "passed": true
+    },
+    {
+      "label": "Original RSS links to correction absolutely",
+      "passed": true
+    },
+    {
+      "label": "Correction RSS preserves new correct summary",
+      "passed": true
+    },
+    {
+      "label": "Citation retains original date and separate update",
+      "passed": true
+    },
+    {
+      "label": "Index exposes both linked records",
+      "passed": true
+    },
+    {
+      "label": "Index orders correction by its new publication date",
+      "passed": true
+    },
+    {
+      "label": "Sitemap includes both reviewed fictional routes in isolated build only",
+      "passed": true
+    },
+    {
+      "label": "Availability note accurately limits access claim",
+      "passed": true
+    },
+    {
+      "label": "Earlier correction trace remains visible",
+      "passed": true
+    },
+    {
+      "label": "Availability note reaches RSS",
+      "passed": true
+    },
+    {
+      "label": "Linked unpublished exercise references fail closed in prebuild",
+      "passed": true
+    },
+    {
+      "label": "Draft route absent: 999-exercise-only-original",
+      "passed": true
+    },
+    {
+      "label": "Draft excluded from home/index.html: 999-exercise-only-original",
+      "passed": true
+    },
+    {
+      "label": "Draft excluded from research/index.html: 999-exercise-only-original",
+      "passed": true
+    },
+    {
+      "label": "Draft excluded from rss.xml: 999-exercise-only-original",
+      "passed": true
+    },
+    {
+      "label": "Draft excluded from sitemap-0.xml: 999-exercise-only-original",
+      "passed": true
+    },
+    {
+      "label": "Draft route absent: 998-exercise-only-correction",
+      "passed": true
+    },
+    {
+      "label": "Draft excluded from home/index.html: 998-exercise-only-correction",
+      "passed": true
+    },
+    {
+      "label": "Draft excluded from research/index.html: 998-exercise-only-correction",
+      "passed": true
+    },
+    {
+      "label": "Draft excluded from rss.xml: 998-exercise-only-correction",
+      "passed": true
+    },
+    {
+      "label": "Draft excluded from sitemap-0.xml: 998-exercise-only-correction",
+      "passed": true
+    },
+    {
+      "label": "Real source tree unchanged by all exercise builds",
+      "passed": true
+    }
+  ],
+  "checkCount": 37,
+  "unexpectedFailures": 0,
+  "expectedNegativeBuilds": 1,
+  "sourceTreeBefore": {
+    "src/components/Falsification.astro": "11354f0c45f5e4a2a3a5bd63907c1bc20b2965739950263d2307bef14d4cf7fb",
+    "src/components/Handles.astro": "b83b0495d33962dbfb412b6dedb36aff860ccf9e7033e5389b03fbaa245f719e",
+    "src/components/LogoMark.astro": "7ac78f7f8d479edcf554371fea961d0a8408d9e12b1f385b287d52b81ce75362",
+    "src/components/PositionBlock.astro": "c5ba94f0b222140a2b7a1f33cc117c3afd3ec41c1cf6399623903f5c4ad98222",
+    "src/components/RecordRow.astro": "a033481c4de580db584faddb12eb87c692c7844b63a00519d524e1f8eb4453f3",
+    "src/components/RevisionHistory.astro": "9547c998e52ea4a48ea72cb6e49c1c301fb390da0d126ebc9b92540c2c2a62c1",
+    "src/components/SiteFooter.astro": "d4c0623085a4f5d0805ef830e2f7537c1c5b51c7516503b5c42a0d47db1f46a5",
+    "src/components/SiteHeader.astro": "b63ce2b0454eeb3109386b566c4bac0703dd9df4b4b68edc56df2178bb1d5bee",
+    "src/components/StatusBadge.astro": "31ef4c9118fd21282bbebef6ac5f1e25758458f523a0d50239dc296cb4fe4370",
+    "src/components/Subscribe.astro": "feed01caf45743b4d1c73e8c0c9a4c10656cbc54eb1465a7ec0353915eb9b404",
+    "src/components/Wipe.astro": "b949c81d8f4574bae651aabee0627b575e6665a610e6461af111e65ea731a9a4",
+    "src/components/Wordmark.astro": "a6424d4813b202feed680edde4196f5c2691743003c739b742b9e650d8bbd491",
+    "src/content.config.ts": "f32a4c39ab8dc045d66113a969c5160b9e96a361169f21a600db0817fad95f4c",
+    "src/content/notes/2026-07-28.md": "e644ca63b502f23f7e2f875558c772a1c3369ed6494bb39615f2bfebf9c294f1",
+    "src/content/notes/2026-07-29.md": "d070575968237ceea2e9e0eafdcf739af67851bd5ab9e8f2d34b40099ae30f52",
+    "src/content/notes/2026-07-30.md": "dfbd9f726cddc2969b845bc2715eb1cdc87ea81c211c46a9d706c659a5d98a49",
+    "src/content/notes/2026-08-02.md": "7b63d0524a300b08371d2ddfc68e2d2b5df6e74fe7c9caccec0db22f37602125",
+    "src/content/notes/2026-08-04.md": "d312ffb53976faae620005464516cffb89c4257d2c6fc7f0fb0ef24b66036992",
+    "src/content/notes/2026-08-06.md": "4306b3911ee81817ba625cabd77a866a619ea5d05e27e0eb1f8689ff08069ff9",
+    "src/content/notes/2026-08-11.md": "7639d129a75cf87778caa4f2d474b41bb86f15eb063baeb2b3b1522453a86fcf",
+    "src/content/notes/2026-09-26.md": "8aa308bc81ed20adf12f823f8b1c0848c9aa3e31424e5595d4b98c02f4a47729",
+    "src/content/notes/2026-10-29.md": "7c11c5326b468deaa9c451541f72f6a578fe1a2c4f1c7e503c959e553d927a4a",
+    "src/content/notes/2026-10-31.md": "3d66fca3559507e1bf181e8152f9218de52b857703ddfab4422c222fadf3834d",
+    "src/content/research/001-why-this-desk-exists.md": "81b86872be872eb99e8a8ee0c5cf2090e240318a2f328b0395dc06cfba5897f2",
+    "src/content/research/002-strium-primer.md": "b74fe7b42e2da903a22cd78e5b19f8126394ae9d5a6a9fc5669cf05f121cf803",
+    "src/content/research/003-tokenized-securities-stack.md": "9b2ebdab57e0f48336593392319ab5d8b4d53d58b8e089db8be57bff58b0b8df",
+    "src/content/research/004-sbi-distribution-thesis.md": "9e26012746bbdb88a241371cfe94a74340b047ac6f29e4ccad82f6d4396f38e9",
+    "src/content/research/005-announced-isnt-built.md": "d1a289349a41652e9b05bd3026a1e2521359d4f71b51f071f98e4a16081172c4",
+    "src/layouts/Base.astro": "81f44d33c1dbd00f898a23ea0d26564e5e8134e8f1fb8391243a0399466d1d14",
+    "src/lib/publication.js": "f0db701f1637ac00a5384d61e78b28421a3291d987d2315fcfd78989acb63d4f",
+    "src/lib/records.ts": "3fa14eea35b898dc5e3ba681cc325d91ce4ff33f2c833807bc0b6ea73769f0ec",
+    "src/lib/site.ts": "9d94a6f9ad80059c00f44322d39952effe9103904337d0a0e821f2c30bcfcfe7",
+    "src/lib/uid.ts": "99e40fd94ed15921fc5b63b40e1b676734094eb2f7c36ae0e347a18e6dfa7e9d",
+    "src/pages/404.astro": "ce256c50268d872a3e0e7572d1a0a322e9fc90891fcac84ce8995b337e599805",
+    "src/pages/about.astro": "1f501dc0ad63fba550b6b889f2c90749353839980a2d109bb0e166f01e396396",
+    "src/pages/disclosure.astro": "ceed5f9e7a1af33eaf49a566b27b1c418b84bdfa1e20305f799e117e809f5ab6",
+    "src/pages/home.astro": "5972e36878f61e0dd972750b237022ecb646172e45bb45e76e5c367b6639323e",
+    "src/pages/index.astro": "f1120f6a94094953ea271faecc98f0278c09cc9c9c8f25444fd3cd5af83acfe1",
+    "src/pages/methodology.astro": "6d4ffd7b49208b3c450307e54e605183e14924536c0c46cf823f94181f9d385f",
+    "src/pages/notes/[...id].astro": "e2b7587c3926037b53c92221412fd6a9cd53dfdc86f2a9580b1833f31dd21720",
+    "src/pages/notes/index.astro": "e5e64a40033d4abf3a16d05d6b9212b282f6535b8b70bb49829422b5bb5faa3f",
+    "src/pages/research/[...id].astro": "bcf95bc30bf4e8fe69563de2ab19557f6e50b2ddf164e112d764482fbb1a92b9",
+    "src/pages/research/index.astro": "e9f8e514b794282c8f18bb7ce251ee16d6f0a23058f49c6d0eac99124c65223d",
+    "src/pages/rss.xml.js": "48970b63314c4f65dd58dfe1ffa8eafdee6abe0a3badea0aacee05d9f3963864",
+    "src/pages/subscribe.astro": "4f4e298328261ec0d54b565028425018e6122d0fd9087271f196438cf9485610",
+    "src/styles/fonts.css": "4e9c8f01f0372a600b3f0dc6b637353d4c5f34f756b24060cb083e4bab51a9ee",
+    "src/styles/global.css": "f6f20aab08631a5449044e45fe15d24f1f2cbc495292724674b72d2455c49a9a",
+    "src/styles/motion.css": "188f70ed2dc1e96c7d3a2d6a1907e7d9b9d4c3c2bbcb50000c4245b0426e6f15",
+    "src/styles/research-print.css": "bd139a13f5261a594821342a841dfc65fb06458b8d452f08289e83bd8b066a20"
+  },
+  "sourceTreeAfter": {
+    "src/components/Falsification.astro": "11354f0c45f5e4a2a3a5bd63907c1bc20b2965739950263d2307bef14d4cf7fb",
+    "src/components/Handles.astro": "b83b0495d33962dbfb412b6dedb36aff860ccf9e7033e5389b03fbaa245f719e",
+    "src/components/LogoMark.astro": "7ac78f7f8d479edcf554371fea961d0a8408d9e12b1f385b287d52b81ce75362",
+    "src/components/PositionBlock.astro": "c5ba94f0b222140a2b7a1f33cc117c3afd3ec41c1cf6399623903f5c4ad98222",
+    "src/components/RecordRow.astro": "a033481c4de580db584faddb12eb87c692c7844b63a00519d524e1f8eb4453f3",
+    "src/components/RevisionHistory.astro": "9547c998e52ea4a48ea72cb6e49c1c301fb390da0d126ebc9b92540c2c2a62c1",
+    "src/components/SiteFooter.astro": "d4c0623085a4f5d0805ef830e2f7537c1c5b51c7516503b5c42a0d47db1f46a5",
+    "src/components/SiteHeader.astro": "b63ce2b0454eeb3109386b566c4bac0703dd9df4b4b68edc56df2178bb1d5bee",
+    "src/components/StatusBadge.astro": "31ef4c9118fd21282bbebef6ac5f1e25758458f523a0d50239dc296cb4fe4370",
+    "src/components/Subscribe.astro": "feed01caf45743b4d1c73e8c0c9a4c10656cbc54eb1465a7ec0353915eb9b404",
+    "src/components/Wipe.astro": "b949c81d8f4574bae651aabee0627b575e6665a610e6461af111e65ea731a9a4",
+    "src/components/Wordmark.astro": "a6424d4813b202feed680edde4196f5c2691743003c739b742b9e650d8bbd491",
+    "src/content.config.ts": "f32a4c39ab8dc045d66113a969c5160b9e96a361169f21a600db0817fad95f4c",
+    "src/content/notes/2026-07-28.md": "e644ca63b502f23f7e2f875558c772a1c3369ed6494bb39615f2bfebf9c294f1",
+    "src/content/notes/2026-07-29.md": "d070575968237ceea2e9e0eafdcf739af67851bd5ab9e8f2d34b40099ae30f52",
+    "src/content/notes/2026-07-30.md": "dfbd9f726cddc2969b845bc2715eb1cdc87ea81c211c46a9d706c659a5d98a49",
+    "src/content/notes/2026-08-02.md": "7b63d0524a300b08371d2ddfc68e2d2b5df6e74fe7c9caccec0db22f37602125",
+    "src/content/notes/2026-08-04.md": "d312ffb53976faae620005464516cffb89c4257d2c6fc7f0fb0ef24b66036992",
+    "src/content/notes/2026-08-06.md": "4306b3911ee81817ba625cabd77a866a619ea5d05e27e0eb1f8689ff08069ff9",
+    "src/content/notes/2026-08-11.md": "7639d129a75cf87778caa4f2d474b41bb86f15eb063baeb2b3b1522453a86fcf",
+    "src/content/notes/2026-09-26.md": "8aa308bc81ed20adf12f823f8b1c0848c9aa3e31424e5595d4b98c02f4a47729",
+    "src/content/notes/2026-10-29.md": "7c11c5326b468deaa9c451541f72f6a578fe1a2c4f1c7e503c959e553d927a4a",
+    "src/content/notes/2026-10-31.md": "3d66fca3559507e1bf181e8152f9218de52b857703ddfab4422c222fadf3834d",
+    "src/content/research/001-why-this-desk-exists.md": "81b86872be872eb99e8a8ee0c5cf2090e240318a2f328b0395dc06cfba5897f2",
+    "src/content/research/002-strium-primer.md": "b74fe7b42e2da903a22cd78e5b19f8126394ae9d5a6a9fc5669cf05f121cf803",
+    "src/content/research/003-tokenized-securities-stack.md": "9b2ebdab57e0f48336593392319ab5d8b4d53d58b8e089db8be57bff58b0b8df",
+    "src/content/research/004-sbi-distribution-thesis.md": "9e26012746bbdb88a241371cfe94a74340b047ac6f29e4ccad82f6d4396f38e9",
+    "src/content/research/005-announced-isnt-built.md": "d1a289349a41652e9b05bd3026a1e2521359d4f71b51f071f98e4a16081172c4",
+    "src/layouts/Base.astro": "81f44d33c1dbd00f898a23ea0d26564e5e8134e8f1fb8391243a0399466d1d14",
+    "src/lib/publication.js": "f0db701f1637ac00a5384d61e78b28421a3291d987d2315fcfd78989acb63d4f",
+    "src/lib/records.ts": "3fa14eea35b898dc5e3ba681cc325d91ce4ff33f2c833807bc0b6ea73769f0ec",
+    "src/lib/site.ts": "9d94a6f9ad80059c00f44322d39952effe9103904337d0a0e821f2c30bcfcfe7",
+    "src/lib/uid.ts": "99e40fd94ed15921fc5b63b40e1b676734094eb2f7c36ae0e347a18e6dfa7e9d",
+    "src/pages/404.astro": "ce256c50268d872a3e0e7572d1a0a322e9fc90891fcac84ce8995b337e599805",
+    "src/pages/about.astro": "1f501dc0ad63fba550b6b889f2c90749353839980a2d109bb0e166f01e396396",
+    "src/pages/disclosure.astro": "ceed5f9e7a1af33eaf49a566b27b1c418b84bdfa1e20305f799e117e809f5ab6",
+    "src/pages/home.astro": "5972e36878f61e0dd972750b237022ecb646172e45bb45e76e5c367b6639323e",
+    "src/pages/index.astro": "f1120f6a94094953ea271faecc98f0278c09cc9c9c8f25444fd3cd5af83acfe1",
+    "src/pages/methodology.astro": "6d4ffd7b49208b3c450307e54e605183e14924536c0c46cf823f94181f9d385f",
+    "src/pages/notes/[...id].astro": "e2b7587c3926037b53c92221412fd6a9cd53dfdc86f2a9580b1833f31dd21720",
+    "src/pages/notes/index.astro": "e5e64a40033d4abf3a16d05d6b9212b282f6535b8b70bb49829422b5bb5faa3f",
+    "src/pages/research/[...id].astro": "bcf95bc30bf4e8fe69563de2ab19557f6e50b2ddf164e112d764482fbb1a92b9",
+    "src/pages/research/index.astro": "e9f8e514b794282c8f18bb7ce251ee16d6f0a23058f49c6d0eac99124c65223d",
+    "src/pages/rss.xml.js": "48970b63314c4f65dd58dfe1ffa8eafdee6abe0a3badea0aacee05d9f3963864",
+    "src/pages/subscribe.astro": "4f4e298328261ec0d54b565028425018e6122d0fd9087271f196438cf9485610",
+    "src/styles/fonts.css": "4e9c8f01f0372a600b3f0dc6b637353d4c5f34f756b24060cb083e4bab51a9ee",
+    "src/styles/global.css": "f6f20aab08631a5449044e45fe15d24f1f2cbc495292724674b72d2455c49a9a",
+    "src/styles/motion.css": "188f70ed2dc1e96c7d3a2d6a1907e7d9b9d4c3c2bbcb50000c4245b0426e6f15",
+    "src/styles/research-print.css": "bd139a13f5261a594821342a841dfc65fb06458b8d452f08289e83bd8b066a20"
+  },
+  "sourceHash": "a90cf3dd223f19fd3cf6330a74e23b5a16cab06670c459cfa8c71bb2827a4d7c",
+  "limits": [
+    "Fictional, isolated exercise only; never deployed or emailed",
+    "Build elapsed times are not incident response or recovery times",
+    "Owner delegated editorial judgment; no independent owner diagnosis/reviewer sign-off claimed",
+    "Actual provider recovery and remaining incident exercise gates stay open"
+  ],
+  "browserVerification": {
+    "originalNotice": true,
+    "originalDate": "2026-11-01",
+    "correctionDate": "2026-11-17",
+    "forwardUrl": "http://127.0.0.1:8770/research/998-exercise-only-correction/",
+    "returnUrl": "http://127.0.0.1:8770/research/998-exercise-only-correction/",
+    "indexUrl": "http://127.0.0.1:8770/research/",
+    "sourceAvailabilityNote": "UPDATES AND CORRECTIONS\n\nUpdate, 17 November 2026: EXERCISE ONLY: A simulated later source access failure does not establish withdrawal, contradiction or failed settlement. The previously inspected synthetic excerpt is preserved as authored fixture evidence; no newly verified remote access or permission to copy third-party documents is claimed."
+  },
+  "reviewNotes": {
+    "initialCitationAssertion": "First harness run stopped on whitespace-sensitive citation matching; actual dates were correct. Text normalization fixed in runner; failed output retained locally.",
+    "draftGuard": "Initial linked-draft run exposed the pre-existing unresolved-link rejection. Final runner explicitly reproduces it as a required negative case, then uses plain draft references for positive exclusion checks. No production check weakened.",
+    "reporterParsing": "Node spec reporter counts now parsed explicitly and asserted 16/0 for successful builds, 15/1 for expected negative case.",
+    "timing": "Raw final build window 2026-11-16T20:14:05.169Z to 20:14:10.996Z = 17 November 01:44:05 to 01:44:10 IST. Build times only, not incident-response performance."
+  }
+}
