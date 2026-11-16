@@ -27,3 +27,7 @@ This receipt follows the earlier agent-only privacy walkthrough. The owner subse
 No live subscriber, case-log row, import/export, deletion, credential/access setting, publication, correction email, newsletter resend, X queue or counterparty message changed. These decisions do not authorise any specific later irreversible action, paid commitment, disclosure or send.
 
 **Step 13 remains Partial:** the guided decision portion progressed, while applied correction/recovery/notification verification and remaining acceptance evidence are open. Steps 10–12 and independent reviewer/legal gates are not closed by this tabletop. Counts remain **5 Verified / 2 Documented / 24 Partial / 24 Open / 5 Conditional = 60**.
+
+## Applied follow-up — 17 November 2026 IST
+
+The [fictional correction/source-availability exercise](APPLIED-CORRECTION-EXERCISE-2026-11-17.md) was executed through the actual isolated build and browser flow. The owner delegated judgment rather than independently diagnosing the invented error. Thirty-seven checks, four full positive builds and the expected linked-draft prebuild rejection are recorded; original publication/signature/history and feed/index effects verified. No real correction or email. Step 13 remains Partial for other practical provider/recovery/absence/timing gates. Counts above are dated history; current count after practical accessibility QA is 7 Verified / 2 Documented / 22 Partial / 24 Open / 5 Conditional.

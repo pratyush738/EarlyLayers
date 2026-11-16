@@ -1,0 +1,9 @@
+EXERCISE ONLY — EL-EX-20261117-01
+Fictional North Harbour Test Market, exercise rulebook, section 4.
+Written solely for this exercise; no real venue, instrument or regulatory evidence.
+
+Buyer pays by bank transfer; seller confirms receipt and then delivers securities.
+Neither obligation automatically triggers the other.
+
+This establishes only the fictional prescribed sequence. It is not an executed
+settlement receipt, proof of atomic delivery-versus-payment, or proof of failure.

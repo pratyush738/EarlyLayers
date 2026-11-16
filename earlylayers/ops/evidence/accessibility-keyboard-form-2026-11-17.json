@@ -1,0 +1,121 @@
+{
+  "keyboard": [
+    {
+      "href": "/home/",
+      "label": "EarlyLayers \u2014 home",
+      "outline": "solid",
+      "outlineWidth": "2px",
+      "tag": "A"
+    },
+    {
+      "href": "/research/",
+      "label": "Research",
+      "outline": "solid",
+      "outlineWidth": "2px",
+      "tag": "A"
+    },
+    {
+      "href": "/notes/",
+      "label": "Notes",
+      "outline": "solid",
+      "outlineWidth": "2px",
+      "tag": "A"
+    },
+    {
+      "href": "https://x.com/EarlyLayers",
+      "label": "X",
+      "outline": "solid",
+      "outlineWidth": "2px",
+      "tag": "A"
+    },
+    {
+      "href": "/subscribe/",
+      "label": "Subscribe",
+      "outline": "solid",
+      "outlineWidth": "2px",
+      "tag": "A"
+    },
+    {
+      "href": null,
+      "label": "subscribe-email",
+      "outline": "solid",
+      "outlineWidth": "2px",
+      "tag": "INPUT"
+    },
+    {
+      "href": null,
+      "label": "Subscribe",
+      "outline": "solid",
+      "outlineWidth": "2px",
+      "tag": "BUTTON"
+    },
+    {
+      "href": "/rss.xml",
+      "label": "RSS",
+      "outline": "solid",
+      "outlineWidth": "2px",
+      "tag": "A"
+    },
+    {
+      "href": "/home/",
+      "label": "EarlyLayers \u2014 home",
+      "outline": "solid",
+      "outlineWidth": "2px",
+      "tag": "A"
+    }
+  ],
+  "emptyForm": {
+    "active": "subscribe-email",
+    "label": "Email address",
+    "message": "",
+    "required": true,
+    "type": "email",
+    "url": "https://earlylayers.xyz/subscribe/",
+    "valueMissing": true
+  },
+  "invalidForm": {
+    "active": "subscribe-email",
+    "message": "",
+    "typeMismatch": true,
+    "url": "https://earlylayers.xyz/subscribe/"
+  },
+  "comparisonJump": {
+    "hash": "#comparison-and-limits",
+    "headingTop": 9625.6171875,
+    "scrollBehavior": "smooth",
+    "scrollWidth": 320,
+    "tableWidth": 280,
+    "width": 320
+  },
+  "limits": "Normal-motion jump alignment not established in attached-tab observations; form contained no valid email and stayed on-site",
+  "nativeKeyboardFollowUp": {
+    "context": "Fresh foreground native Chrome tab; site zoom not changed",
+    "skipLink": "Tab reached Skip to content; Return changed #main; next Tab reached All records",
+    "sourceRegister": "Eight subsequent Tabs reached Source register; Return changed #source-register; later settled screenshot showed heading at top",
+    "restoration": "Temporary native public tab closed; prior article tab returned",
+    "limit": "Earlier attached-tab comparison jump was captured while smooth scroll was incomplete, not counted as alignment success"
+  },
+  "physicalDevice": {
+    "reporter": "Pratyush Ranjan",
+    "evidenceType": "user-reported task result; not independently observed by agent",
+    "device": "iPhone 17 Pro",
+    "osVersionAsReported": "27.2.1",
+    "browser": "Safari",
+    "exactBrowserBuild": "not supplied",
+    "tasks": [
+      "Home to Research to Record 003",
+      "Source register contents link",
+      "Subscribe without submitting",
+      "VoiceOver enabled and spoke links, Email address and Subscribe controls",
+      "OS Reduce Motion enabled; requested Home/contents tasks reported pass"
+    ],
+    "result": "pass as reported",
+    "restoration": "Owner instructed to restore original Motion and VoiceOver settings; not independently observed",
+    "verbatimReplies": [
+      "everything is working fine",
+      "Yes\u2014VoiceOver was on and spoke those controls",
+      "Iphone 17 pro - 27.2.1 - pass"
+    ]
+  },
+  "macVoiceOverLimit": "Utility caption setting inspected, already on; shortcut attempts yielded no observed VoiceOver task result. No desktop VoiceOver pass claimed; no utility preference value changed."
+}
