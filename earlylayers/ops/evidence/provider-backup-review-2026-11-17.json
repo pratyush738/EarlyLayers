@@ -1,0 +1,155 @@
+{
+  "observedDate": "2026-11-17",
+  "baseline": "19be3952c5b82a691b4d89c983bbc851a7cd7252",
+  "kind": "read-only provider configuration and cold-backup preflight",
+  "providers": {
+    "vercel": {
+      "observedDate": "2026-11-17",
+      "account": "pratyush738",
+      "url": "https://vercel.com/account/settings/authentication",
+      "emailMethod": {
+        "configuredAddresses": 2,
+        "ownerPersonalAndBusiness": true
+      },
+      "passkeysRegistered": 1,
+      "googleConnection": "UI says Connect your Google account; Connect button present",
+      "githubConnection": "pratyush738; UI last-used label Jul 27",
+      "twoFactor": "Active",
+      "totp": "Enrolled",
+      "recoveryCodes": "not viewed or generated",
+      "freshRecoveryDrill": "not performed",
+      "changes": "none"
+    },
+    "github": {
+      "observedDate": "2026-11-17",
+      "account": "pratyush738",
+      "url": "https://github.com/settings/security",
+      "emailMethod": "1 verified email configured",
+      "password": "Configured",
+      "passkeysRegistered": 1,
+      "googleConnection": "Connect control shown",
+      "appleConnection": "Connect control shown",
+      "preferredTwoFactor": "Passkeys",
+      "authenticatorApp": "Configured",
+      "githubMobile": {
+        "status": "Configured",
+        "devices": 1
+      },
+      "sms": "Add control shown; no configured number observed",
+      "securityKeys": "Edit control shown; count not established",
+      "recoveryCodeUiStatus": "Viewed (existing provider status); agent did not open or generate codes",
+      "freshRecoveryDrill": "not performed",
+      "changes": "none"
+    },
+    "buttondown": {
+      "observedDate": "2026-11-17",
+      "account": "earlylayers",
+      "url": "https://buttondown.com/settings/security",
+      "businessEmailMatches": true,
+      "waysToProveWhoYouAre": [
+        "Google"
+      ],
+      "additionalMethodControl": "Add another way to sign in or verify",
+      "independentLoginOrRecovery": "not established by this view",
+      "recoveryCodes": "not viewed or generated",
+      "changes": "none"
+    },
+    "cloudflare": {
+      "observedDate": "2026-11-17",
+      "account": "Existing business account matching research@",
+      "ownerSignIn": "Owner reported ready; authenticated account/profile inspected",
+      "membership": {
+        "observedMembers": 1,
+        "businessOwnerSuperAdmin": true,
+        "status": "Active",
+        "twoFactorCell": "\u2014"
+      },
+      "url": "https://dash.cloudflare.com/profile/access-management/authentication/password",
+      "twoFactor": "Inactive",
+      "securityKeyControl": "Add",
+      "mobileTotpControl": "Add",
+      "emailFactorControl": "Enable",
+      "passwordTab": "Change Password control; does not prove existing-password availability",
+      "independentLoginOrRecovery": "not established",
+      "tokenMetadata": {
+        "activeTunnelNamedTokens": 3,
+        "scopeLabels": [
+          "Zone.DNS",
+          "Account.Cloudflare One Networks",
+          "Account.Cloudflare One Connector: cloudflared",
+          "Account.Load Balancing: Monitors And Pools"
+        ],
+        "limits": "Labels only; full resources/actions and dependency purpose not established. Values not revealed or changed."
+      },
+      "changes": "none; no factor, password, token, grant, DNS, tunnel, domain or payment change"
+    }
+  },
+  "usb": {
+    "image": "EarlyLayers-mailbox-preservation-2026-11-10.dmg",
+    "volume": "EarlyLayers",
+    "sizeBytes": 278528,
+    "sha256": "c40858015dce198b42fdf73fee2d7e47e816dfc5b97bec11c66154641d528e63",
+    "matchesPreservedCopy": true,
+    "matchingCurrentAttachments": [],
+    "ownerPasswordUnlock": "Earlier failed attempt retained; superseded by successful explicit-input unlock in completionVerification.usb",
+    "postUnlockVerification": "Passed in completionVerification.usb: 14 manifest entries, six ZIPs, 11 payloads, four messages",
+    "preservationImageAttachedAfterAttempt": false,
+    "ownerTypedEntryReport": "not separately confirmed",
+    "nextGate": "Independent custody, another-device/provider/private-state recovery and retirement gates remain open"
+  },
+  "helperMechanismValidation": {
+    "image": "Separate disposable image; non-secret test credential",
+    "invalidPassphrase": "rejected: Incorrect passphrase",
+    "validPassphrase": "attached",
+    "readOnlyDeviceAndVolume": true,
+    "disposableImageEjected": true,
+    "preservationPasswordVerified": false
+  },
+  "changes": {
+    "credentialsFactorsGrantsSessions": false,
+    "passwordOrKeychain": false,
+    "sourceArchiveContents": false,
+    "subscriberOrMailSend": false,
+    "dnsDomainPaymentLicences": false
+  },
+  "counts": {
+    "Verified": 7,
+    "Documented": 2,
+    "Partial": 22,
+    "Open": 24,
+    "Conditional": 5
+  },
+  "observationOrder": "Earlier provider/USB fields below retain the first review; completionVerification supersedes inactive-MFA/failed-password states.",
+  "completionVerification": {
+    "cloudflare": {
+      "observedDate": "2026-11-17",
+      "url": "https://dash.cloudflare.com/profile/access-management/authentication/two-factor",
+      "twoFactorPage": "Inactive heading no longer present",
+      "mobileAppAuthentication": "Configured; Reconfigure and Delete controls observed in its own section",
+      "emailAuthentication": "Enabled; Disable control observed in its own section",
+      "securityKeyAuthentication": "Add control; no configured hardware key inferred",
+      "backupCodes": "Backup codes section and Regenerate control present; values not opened or read; safe storage not independently verified",
+      "freshSignInOrLostFactorRecovery": "Not tested",
+      "changesByAgent": "none; read-only verification after owner reported completion"
+    },
+    "usb": {
+      "observedDate": "2026-11-17",
+      "sourceImage": "Actual USB preservation image",
+      "sha256": "c40858015dce198b42fdf73fee2d7e47e816dfc5b97bec11c66154641d528e63",
+      "explicitInputControl": [
+        "negative_control=rejected",
+        "owner_password_attach=succeeded"
+      ],
+      "readOnlyVolume": true,
+      "readOnlyMedia": true,
+      "manifestReferenceMatches": true,
+      "manifestFilesVerified": 14,
+      "zipPartsCrcPassed": 6,
+      "payloadFilesReadableAndHashMatched": 11,
+      "emailMessagesParsed": 4,
+      "operation": "Read from existing owner-mounted image; no extraction or source modification",
+      "scope": "Same-Mac explicit-passphrase unlock and file integrity/readability; not another-device/provider reimport or full recovery",
+      "stillMounted": true
+    }
+  }
+}
