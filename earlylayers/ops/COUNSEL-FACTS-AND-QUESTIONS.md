@@ -6,7 +6,7 @@ Prepared 17 November 2026 IST. Accountable owner: Pratyush Ranjan, based in Silv
 
 | Topic | Current desk evidence | Missing input / counsel task |
 | --- | --- | --- |
-| Business identity | Founder Pratyush Ranjan; public desk uses EarlyLayers Research & Management / ELRM. | Exact contracting entity, legal status, registration/business address and tax position are not established by the site name. Obtain privately before final advice/terms. |
+| Business identity | 17 Nov owner declaration: operated personally, with no registered entity. Founder Pratyush Ranjan; public desk uses EarlyLayers Research & Management / ELRM. | Owner report, not a registry/tax verification or legal classification as a proprietorship. Counsel must confirm the proper contracting capacity, business/address/tax facts privately before final advice/terms. |
 | Current activity | Free public research and notes at earlylayers.xyz; manual Buttondown newsletter; approved X distribution. No client asset management, custody, execution or trading-signal product within this programme's scope. | Confirm actual activity across relevant ventures and whether any broader services alter the assessment; public disclaimers alone do not settle the legal perimeter. |
 | Coverage | Asian onchain capital-market infrastructure, initially Japan/Hong Kong with selective Singapore/Korea; securities, registers, venues, custody, payment and settlement. | Assess actual content and instruments, intended audience and jurisdictions; do not infer an exemption from the “research” label. |
 | Proposed paid service | Bounded documentary dossiers, comparisons/material-change updates, analyst discussion and possible team licences. No paid pilots or approved prices evidenced. | Assess each proposed deliverable and marketing representation before launch; distinguish general publication from client-specific recommendations or other regulated services. |
@@ -34,4 +34,10 @@ Request a quote for a short initial India-perimeter and contracting assessment o
 
 Do not transmit private identifiers, subscriber data, archives, credentials or unpublished research through an introductory enquiry. Prepare the exact recipient/message and obtain authority before outreach; provide a bounded packet only after appropriate scope/confidentiality and owner approval.
 
-Current status: **brief prepared; identity inputs, candidate, quote, engagement and written advice pending**.
+## Owner declaration and intake continuation — 17 November 2026
+
+The owner answered **“Personally; no registered entity”** to the operating-status question. This closes that factual question as an owner declaration only. It does not establish a registered business, exemption, licence, tax position or eligibility to publish/charge. The initial assessment must cover current free publication as well as proposed paid work; remaining unpaid is not assumed to settle the legal perimeter.
+
+[Candidate intake and source classification](EXTERNAL-REVIEW-INTAKE-2026-11-17.md) prepares a bounded availability/conflict/quote enquiry. No outside party has been contacted or engaged through this preparation.
+
+Current status: **brief and owner operating-status declaration prepared; other identity facts, candidate acceptance/conflict clearance, quote, engagement and written advice pending**.

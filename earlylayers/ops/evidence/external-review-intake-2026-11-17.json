@@ -1,0 +1,85 @@
+{
+  "date": "2026-11-17",
+  "baseline": "d141b3eb5a7963902b0b9f470dd0b35aa040631f",
+  "ownerEntityDeclaration": {
+    "response": "Personally; no registered entity",
+    "evidence": "Owner statement in chat",
+    "limits": "No registry/tax/licensing verification; not classified as a registered proprietorship"
+  },
+  "candidates": [
+    {
+      "name": "Spice Route Legal",
+      "role": "India counsel first enquiry",
+      "sources": [
+        "https://spiceroutelegal.com/financial-services/",
+        "https://spiceroutelegal.com/industries/wealthtech-and-financial-markets/",
+        "https://spiceroutelegal.com/contact/"
+      ],
+      "contact": "contact@spiceroutelegal.com",
+      "claimClassification": "Firm-described practice; initial fit is editorial inference"
+    },
+    {
+      "name": "Ikigai Law",
+      "role": "India counsel alternative",
+      "sources": [
+        "https://www.ikigailaw.com/faqs"
+      ],
+      "contact": "contact@ikigailaw.com",
+      "claimClassification": "Firm-described practice; no securities-perimeter competence inferred solely from crypto expertise"
+    },
+    {
+      "name": "Dr Hossein Nabilou",
+      "role": "Independent research reviewer first enquiry",
+      "sources": [
+        "https://www.uva.nl/en/profile/n/a/h.nabilou/h.nabilou.html"
+      ],
+      "contact": "h.nabilou@uva.nl",
+      "claimClassification": "University-published role/research/contact; assignment fit is editorial inference"
+    },
+    {
+      "name": "Professor Alistair Milne",
+      "role": "Independent research reviewer alternative",
+      "sources": [
+        "https://www.lboro.ac.uk/schools/business-school/our-people/alistair-milne/"
+      ],
+      "contact": "A.K.L.Milne@lboro.ac.uk",
+      "claimClassification": "University-published role/research/contact; private consulting mentioned, assignment independence not established"
+    }
+  ],
+  "notEstablished": [
+    "Individual legal qualification/standing",
+    "Fees and affordability",
+    "Availability and willingness",
+    "Relevant conflicts and institutional approvals",
+    "Japanese-language/local-law competence",
+    "Acceptance, engagement or sign-off"
+  ],
+  "drafts": [
+    {
+      "id": "counsel-quote-01",
+      "recipient": "contact@spiceroutelegal.com",
+      "subject": "EarlyLayers \u2014 initial India research-publication scope and quote enquiry",
+      "bodySha256": "8eae85714c8eb4092177c8a37416e157b55e85b08ed0626b49b8d24d7db9a5a1",
+      "status": "Private prepared draft; not approved or sent",
+      "attachments": 0
+    },
+    {
+      "id": "reviewer-quote-01",
+      "recipient": "h.nabilou@uva.nl",
+      "subject": "EarlyLayers \u2014 availability for a bounded settlement/finality research review",
+      "bodySha256": "3e3cb062a69f357d1a2f86b3d48c938d6b84c2baf181722ef3e766dc2cce9925",
+      "status": "Private prepared draft; not approved or sent",
+      "attachments": 0
+    }
+  ],
+  "counts": {
+    "Verified": 7,
+    "Documented": 2,
+    "Partial": 22,
+    "Open": 24,
+    "Conditional": 5
+  },
+  "sendCount": 0,
+  "engagements": 0,
+  "spendCommitted": 0
+}
