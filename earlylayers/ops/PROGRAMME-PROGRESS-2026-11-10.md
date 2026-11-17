@@ -1,6 +1,6 @@
 # EarlyLayers — full programme progress checklist
 
-**Updated 17 November 2026 IST. Owner: Pratyush Ranjan.** Verified release baseline after PR #35: `72ed6e264995172c7f9d04f5664cc2c5039f7c93`. [Operating receipt](OPERATING-READINESS-2026-11-15.md), [accessibility QA](ACCESSIBILITY-QA-2026-11-15.md), [guided owner decisions](GUIDED-TABLETOP-2026-11-15.md) and [portable research verification](PORTABLE-RESEARCH-2026-11-15.md). Earlier checkpoints remain in the dated history.
+**Updated 17 November 2026 IST. Owner: Pratyush Ranjan.** Verified release baseline after PR #36: `d141b3eb5a7963902b0b9f470dd0b35aa040631f`. [Operating receipt](OPERATING-READINESS-2026-11-15.md), [accessibility QA](ACCESSIBILITY-QA-2026-11-15.md), [guided owner decisions](GUIDED-TABLETOP-2026-11-15.md) and [portable research verification](PORTABLE-RESEARCH-2026-11-15.md). Earlier checkpoints remain in the dated history.
 
 **Where we are:** Phase 1 unfinished, Phase 2 active. Work on costs/data/access/recovery (6, 9, 10, 12–13) continues; Phase 3 evidence pilot and Phase 4 metric-definition desk work can overlap. We have not completed every step through 37.
 
@@ -20,6 +20,9 @@
 | 6. Scale/governance | 55–60 | 0 | 0 | 0 | 1 | 5 |
 
 ## Immediate checklist
+
+- [x] 17 Nov external-review intake: owner reports personal operation/no registered entity; two first-contact candidates and two alternatives researched using primary firm/university pages; exact private enquiries prepared with fit/conflict/qualification/quote gates. [Intake evidence and sequence](EXTERNAL-REVIEW-INTAKE-2026-11-17.md).
+- [ ] Exact outreach approval/send, candidate acceptance/conflict clearance, fee approval, independent review and qualified written assessment. No contact, appointment, spend or legal conclusion from preparation; counts unchanged.
 
 - [x] 17 Nov follow-through: Buttondown actual password/passkey methods verified; Google retained. Owner reports private-iPhone passkey sign-in without Google and off-Mac recovery-code custody. Cloudflare private sign-in/custody owner reports retained with unspecified-method limits. [Account/readiness receipt](ACCOUNT-READINESS-2026-11-17.md).
 - [x] Independent [reviewer brief](REVIEWER-ENGAGEMENT-BRIEF.md), [counsel fact/question pack](COUNSEL-FACTS-AND-QUESTIONS.md) and [capacity/cost/governance logs](OPERATING-LOGS.md) prepared; no outreach, hiring, spend or legal opinion. Missing people, actual hours and invoices remain gates.
