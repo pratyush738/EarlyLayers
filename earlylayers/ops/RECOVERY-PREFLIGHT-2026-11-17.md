@@ -1,6 +1,6 @@
 # Recovery and mail preflight — 17 November 2026 IST
 
-Accountable owner: Pratyush Ranjan. Current production/main baseline: `f893a9f3e3ea8862ba80a38e7916f6bc93850645`. This is a read-only account/configuration check and applied local source reconstruction, not evidence of a compromise, provider-account recovery or fresh mail delivery.
+Accountable owner: Pratyush Ranjan. Current production/main baseline: `f893a9f3e3ea8862ba80a38e7916f6bc93850645`. This records read-only account/configuration checks, applied local source reconstruction and an explicitly approved two-message owned-account mail test. It is not evidence of a compromise or lost-factor/provider-account recovery.
 
 ## Actual current service and account evidence
 
@@ -25,11 +25,24 @@ The exact current main commit was exported into a restricted, isolated local dir
 
 All **26 restored HTML/XML outputs** matched current public production bytes, with expected successful statuses. This demonstrates current tracked website reconstruction. It does not restore Vercel/GitHub identities, domain control, Google mail, private/untracked research, subscriber/suppression records, access grants, secrets or a lost device. No production rollback/promotion occurred. Reconstruction observation timestamps are retained; no whole-platform recovery-time guarantee is derived from local build timings.
 
-## Concrete pending owner checks
+## Completed owner access report and controlled mail test
 
-1. **Second-device access:** owner asked to sign in from a private iPhone Safari tab using existing credentials/factors, while leaving the Mac session intact. Report successful/unsuccessful access and method, plus independent access to configured recovery contacts; no values/codes in chat. A result is pending. Even a successful new sign-in is distinct from a lost-factor recovery.
-2. **Controlled mail:** exact-reference search returned no matching attempt before drafting. An unsent research@ → previously authorised personal Gmail draft is prepared with reference **ELFORGE-20261117-MAIL-01**, no attachments/Cc/Bcc/subscribers. Approval requested for that exact message and one specified reply only. No send, receipt, authentication or delivery-time claim until the corresponding action/result exists. No blind retry if an attempt becomes uncertain.
-3. **Absence:** no agreed human backup operator exists. Preserve the earlier adopted hold on new publication/distribution decisions during unavailability, and leave the already-approved X schedule unchanged. No actual absence or substitute-operator exercise was performed; the assistant is not appointed as a human backup.
+The owner reports successful sign-in from a private browser and says the requested checks worked. This is **user-reported**, not independently observed. The response does not name the authentication method or separately isolate recovery-email/phone access; those details remain unverified. A fresh sign-in does not establish recovery after losing factors or a locked-out account.
+
+The owner then explicitly approved **both exact test messages**, limited to the already-authorised owned accounts. Reference: **ELFORGE-20261117-MAIL-01**. No attachments, Cc/Bcc, subscribers, newsletter or resend.
+
+| Direction | Actual receiving result | Received authentication summary | Provider-reported interval |
+| --- | --- | --- | --- |
+| research@ → owned personal Gmail | Exact approved message verified in recipient Inbox; Message-ID matches the sender original. Sent-message date: 17 Nov 17:59 IST. | SPF PASS; DKIM PASS with earlylayers.xyz; DMARC PASS. | Gmail original summary: delivered after 20 seconds. |
+| Owned personal Gmail → research@ | Exact approved return sentence plus normal quoted test verified in business Inbox; sent-message date 17 Nov 18:07 IST. | SPF PASS; DKIM PASS with gmail.com; DMARC PASS. | Gmail original summary: delivered after 11 seconds. |
+
+**One send per direction; zero resends.** The recipient browser initially returned stale/timed-out observations. Native foreground selection then revealed the already-received message. That UI difficulty is not evidence that delivery took the full inspection interval, and its exact browser mechanism is not diagnosed. The return sentence was initially hidden by Gmail's trimmed-content UI; expanding it verified the actual sentence before completion. No unrelated message was sent or subscriber/provider configuration changed.
+
+[Sanitized mail receipt](evidence/owned-mail-test-2026-11-17.json) retains message-ID hashes; exact IDs/screenshots remain restricted locally. These are two controlled samples, not all providers/subscribers, general deliverability, an enforced DMARC policy, a whole-platform recovery-time measurement or a future service guarantee. No follow-up send is authorised by the completed test.
+
+## Remaining absence and recovery gates
+
+No agreed human backup operator exists. Preserve the earlier adopted hold on **new** publication/distribution decisions during unavailability, and leave the already-approved X schedule unchanged. No actual absence or substitute-operator exercise was performed; the assistant is not appointed as a human backup. Actual lost-factor/locked-out recovery, independent recovery-contact control, cold backup password/another-device/provider recovery, app scopes/alternative provider paths and ordinary-account retirement remain open.
 
 ## Containment and closure limits
 
@@ -37,6 +50,6 @@ Google's general compromised-user checklist includes suspension, which resets si
 
 The connected-app list identifies potential Google-identity dependencies, not proof that every provider has no alternative login/recovery. Check those paths separately before identity containment. Keep unknown Notion/Squarespace dependencies unchanged pending review. Cold backup password/another-device/provider recovery and ordinary-account retirement gates remain open.
 
-[Sanitized observation/reconstruction receipt](evidence/recovery-preflight-2026-11-17.json). Private screenshots and exact mail draft remain restricted local artifacts, not deployment routes.
+[Sanitized observation/reconstruction receipt](evidence/recovery-preflight-2026-11-17.json). Private screenshots and exact test identifiers remain restricted local artifacts, not deployment routes.
 
 **Counts unchanged: 7 Verified / 2 Documented / 22 Partial / 24 Open / 5 Conditional = 60.** Phase 1 unfinished; Phase 2 active. Steps 10, 12 and 13 remain Partial; step 11 remains Open. Current configuration, owner reauthentication and a successful source build do not establish full continuity or provider recovery.

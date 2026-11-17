@@ -22,7 +22,7 @@
 ## Immediate checklist
 
 - [x] 17 Nov recovery continuation: current Business Base Active / three seats; research@ MFA/passkey/contact presence and root self-recovery settings read after owner reauthentication. Isolated current-main source restore verifies all 149 blobs, fresh installation, 16 tests / 23-page audit and 26 matching production HTML/XML outputs. [Preflight and limits](RECOVERY-PREFLIGHT-2026-11-17.md). Counts unchanged.
-- [ ] Fresh private-tab iPhone sign-in/recovery-contact access result and exact two-message owned-account mail approval/results pending. Current mail draft remains unsent. No provider-account recovery, compromise containment or actual absence drill claimed.
+- [x] Owner reports private-browser sign-in success; exact method and independent recovery-contact control remain unverified. Two explicitly approved owned-account messages sent once each and verified in receiving Inboxes, with SPF/DKIM/DMARC PASS both ways; provider-reported 20s/11s samples only. [Mail/recovery receipt](RECOVERY-PREFLIGHT-2026-11-17.md). No lost-factor/provider recovery, compromise containment or actual absence drill claimed.
 
 - [x] 17 Nov: Step 21 Partial → Verified for dated practical checks: 92 Chrome route/width observations, keyboard/form/native skip/source tasks; owner-reported iPhone 17 Pro / iOS 27.2.1 Safari, VoiceOver and OS Reduce Motion pass, with independent-observation/version limits. [QA receipt](ACCESSIBILITY-QA-2026-11-17.md). No formal conformance claim.
 - [x] 17 Nov: applied fictional correction/source-availability exercise: 37 assertions, four full positive builds and expected linked-draft rejection, browser reciprocal links/index, RSS/citation/date/history and draft exclusion verified. [Exercise receipt](APPLIED-CORRECTION-EXERCISE-2026-11-17.md). Owner delegated judgment; no independent owner diagnosis/reviewer or real incident/send claimed. Step 13 stays Partial.
@@ -178,3 +178,7 @@ Step 21 moves Partial → Verified for the scoped dated practical checks. Count:
 ## 17 November recovery preflight continuation
 
 [Read-only account/service evidence and applied source reconstruction](RECOVERY-PREFLIGHT-2026-11-17.md) extend steps 10/12/13 without closing them. Super-admin self-recovery ON, ordinary-user self-recovery OFF; policies unchanged. Current source restored and built with 26 matching production outputs. Owner second-device result and controlled mail approval/results remain pending; no real send, suspension, reset, grant change, licence/DNS/payment or new absence pause. Count stays 7 Verified / 2 Documented / 22 Partial / 24 Open / 5 Conditional; Phase 1 unfinished, Phase 2 active.
+
+## 17 November approved mail completion
+
+This supersedes the pending-mail/owner-report state in the earlier preflight paragraph. Owner private-browser sign-in reported successful, method/contact-control limits retained. ELFORGE-20261117-MAIL-01 sent once each approved direction; both receiving Inboxes and SPF/DKIM/DMARC PASS verified, provider summaries 20s outbound/11s reply. [Completed receipt](RECOVERY-PREFLIGHT-2026-11-17.md). No resend, subscriber/newsletter/X change or provider configuration action. Source reconstruction remains verified; steps 10/12/13 Partial and step 11 Open. Counts unchanged: 7 Verified / 2 Documented / 22 Partial / 24 Open / 5 Conditional.

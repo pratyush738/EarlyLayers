@@ -93,3 +93,7 @@ The backup paragraph above is the historical 9 November export checkpoint. Subse
 ## Recovery preflight continuation — 17 November 2026 IST
 
 [Current recovery/service configuration and applied source reconstruction](RECOVERY-PREFLIGHT-2026-11-17.md) record owner reauthentication, active service, actual super-admin recovery policy, 149 restored source blobs, fresh build and 26 matching production outputs. Second-device/private sign-in and controlled mail test results are pending; the exact mail draft is unsent awaiting approval. No actual compromised account or founder absence is asserted, and no account containment/credential/provider change was executed. Source reconstruction does not establish lost-factor, mailbox, provider or whole-platform recovery; step 13 stays Partial.
+
+## Approved mail-verification completion — 17 November 2026 IST
+
+The [completed owned-account test](RECOVERY-PREFLIGHT-2026-11-17.md) supersedes the pending-mail statement above. The owner reported private-browser sign-in success and approved exactly two test messages; one per direction was sent and verified in receiving Inboxes, with SPF/DKIM/DMARC PASS on both originals. No resend occurred during stale-browser uncertainty; native foreground inspection supplied the receiving evidence. Provider-reported 20s/11s intervals are samples, not incident recovery times or delivery guarantees. Other recovery, actual compromise/provider execution, absence and independent-review gates remain open; step 13 stays Partial.
