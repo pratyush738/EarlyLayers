@@ -1,0 +1,243 @@
+{
+  "baseline": "f893a9f3e3ea8862ba80a38e7916f6bc93850645",
+  "workspace": {
+    "observedAt": "2026-11-17T11:13:23.603Z",
+    "status": "Active",
+    "plan": "Business Base",
+    "assignedLicences": 3,
+    "paymentPlan": "Flexible"
+  },
+  "identityVerification": "Owner completed Google reauthentication; signed-in Admin reached",
+  "connector": "UNAUTHORIZED; needs reauthentication; browser fallback used",
+  "security": {
+    "account": "research@earlylayers.xyz",
+    "role": "Super admin",
+    "twoStep": "ON",
+    "orgEnforcement": "Not enforced across organisation",
+    "passkeys": 1,
+    "securityKeys": 0,
+    "recoveryEmailPresent": true,
+    "recoveryPhonePresent": true,
+    "recoveryContactValues": "Excluded",
+    "appPasswords": 0,
+    "connectedApplications": [
+      "iOS Account Manager",
+      "Vercel",
+      "Cloudflare Dashboard",
+      "Notion",
+      "Squarespace",
+      "X",
+      "Google Chrome",
+      "Buttondown"
+    ],
+    "connectedAppCount": 8,
+    "scopesAndAlternativeRecovery": "Not verified; no grants revoked"
+  },
+  "rootRecoveryPolicy": {
+    "superAdminSelfRecovery": "ON",
+    "ordinaryUserSelfRecovery": "OFF",
+    "allowRecoveryEmail": "ON",
+    "allowRecoveryPhone": "ON",
+    "changed": false
+  },
+  "sourceRestore": {
+    "kind": "isolated tracked-source restore",
+    "sha": "f893a9f3e3ea8862ba80a38e7916f6bc93850645",
+    "filesVerified": 149,
+    "blobMismatches": [],
+    "restoredAtUtc": "2026-11-17T11:29:24Z",
+    "limitations": [
+      "Tracked source only; excludes untracked/private evidence, mailbox/provider state, credentials and account recovery",
+      "No production rollback, promotion or DNS action"
+    ],
+    "build": {
+      "node": "v24.19.0",
+      "npmInstall": "220 packages installed from restored lockfile; no separate security-audit result asserted",
+      "installWarning": "fsevents install script not allowlisted; no approval added, full static build succeeds",
+      "testsPassed": 16,
+      "testsFailed": 0,
+      "siteAuditPages": 23
+    },
+    "productionComparison": {
+      "checkedAtUtc": "2026-11-17T11:32:35.915Z",
+      "htmlXmlChecks": 26,
+      "errors": [],
+      "results": [
+        {
+          "route": "/sitemap-0.xml",
+          "status": 200,
+          "match": true
+        },
+        {
+          "route": "/404.html",
+          "status": 200,
+          "match": true
+        },
+        {
+          "route": "/rss.xml",
+          "status": 200,
+          "match": true
+        },
+        {
+          "route": "/",
+          "status": 200,
+          "match": true
+        },
+        {
+          "route": "/sitemap-index.xml",
+          "status": 200,
+          "match": true
+        },
+        {
+          "route": "/home/",
+          "status": 200,
+          "match": true
+        },
+        {
+          "route": "/disclosure/",
+          "status": 200,
+          "match": true
+        },
+        {
+          "route": "/about/",
+          "status": 200,
+          "match": true
+        },
+        {
+          "route": "/methodology/",
+          "status": 200,
+          "match": true
+        },
+        {
+          "route": "/notes/",
+          "status": 200,
+          "match": true
+        },
+        {
+          "route": "/research/",
+          "status": 200,
+          "match": true
+        },
+        {
+          "route": "/subscribe/",
+          "status": 200,
+          "match": true
+        },
+        {
+          "route": "/notes/2026-07-28/",
+          "status": 200,
+          "match": true
+        },
+        {
+          "route": "/notes/2026-08-02/",
+          "status": 200,
+          "match": true
+        },
+        {
+          "route": "/notes/2026-07-29/",
+          "status": 200,
+          "match": true
+        },
+        {
+          "route": "/notes/2026-07-30/",
+          "status": 200,
+          "match": true
+        },
+        {
+          "route": "/notes/2026-08-04/",
+          "status": 200,
+          "match": true
+        },
+        {
+          "route": "/notes/2026-09-26/",
+          "status": 200,
+          "match": true
+        },
+        {
+          "route": "/notes/2026-08-06/",
+          "status": 200,
+          "match": true
+        },
+        {
+          "route": "/notes/2026-08-11/",
+          "status": 200,
+          "match": true
+        },
+        {
+          "route": "/notes/2026-10-31/",
+          "status": 200,
+          "match": true
+        },
+        {
+          "route": "/notes/2026-10-29/",
+          "status": 200,
+          "match": true
+        },
+        {
+          "route": "/research/003-tokenized-securities-stack/",
+          "status": 200,
+          "match": true
+        },
+        {
+          "route": "/research/001-why-this-desk-exists/",
+          "status": 200,
+          "match": true
+        },
+        {
+          "route": "/research/004-sbi-distribution-thesis/",
+          "status": 200,
+          "match": true
+        },
+        {
+          "route": "/research/005-announced-isnt-built/",
+          "status": 200,
+          "match": true
+        }
+      ]
+    },
+    "operationalRecoveryTime": "Not measured; local reconstruction timings are not a whole-platform RTO"
+  },
+  "freshSecondDeviceSignIn": {
+    "evidence": "owner report in chat",
+    "outcome": "Private-browser sign-in succeeded as reported",
+    "deviceContext": "Requested private Safari on iPhone; owner says private browser without restating browser/device",
+    "verbatim": "everything is fine i logined on my private browser and have checked everything no problem everything works on point no problem",
+    "authenticationMethod": "not stated",
+    "independentRecoveryEmailPhoneAccess": "not separately isolated in the general report",
+    "limitations": [
+      "Not independently observed",
+      "Not a lost-factor or locked-out recovery",
+      "No new credential or reset reported"
+    ]
+  },
+  "mailTest": {
+    "reference": "ELFORGE-20261117-MAIL-01",
+    "state": "Completed; two explicitly approved owned-account messages, one each direction, both receiving Inbox results verified",
+    "authentication": "SPF/DKIM/DMARC PASS on both received originals; domains earlylayers.xyz outbound, gmail.com reply",
+    "providerReportedDeliverySeconds": {
+      "outbound": 20,
+      "reply": 11
+    },
+    "resends": 0,
+    "receipt": "owned-mail-test-2026-11-17.json"
+  },
+  "absence": {
+    "backupOperator": "Unfilled",
+    "newPublicationDistributionDecisions": "Hold while owner unavailable under earlier adopted decision",
+    "approvedXSchedule": "Unchanged",
+    "actualAbsenceDrill": "Not performed; no substitute operator appointed"
+  },
+  "counts": {
+    "Verified": 7,
+    "Documented": 2,
+    "Partial": 22,
+    "Open": 24,
+    "Conditional": 5
+  },
+  "limits": [
+    "Current authorised sign-in is not locked-out recovery",
+    "Tracked source restore excludes mailbox/provider/untracked/private data, credentials and recovery factors",
+    "No actual compromise, containment, reset, account or licence retirement, DNS, payment, send or distribution change",
+    "Raw private screenshots, recovery contacts, authentication URLs and mail data excluded from Git"
+  ]
+}

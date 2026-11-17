@@ -1,0 +1,49 @@
+{
+  "reference": "ELFORGE-20261117-MAIL-01",
+  "approval": "Owner approved both exact test messages in chat",
+  "outboundAttemptObservedAt": "2026-11-17T12:29:20.200Z",
+  "directions": [
+    "business to owned personal Gmail",
+    "owned personal Gmail reply to business"
+  ],
+  "outboundAttempts": 1,
+  "replyAttempts": 1,
+  "senderOriginalCreated": "17 November 2026 at 17:59",
+  "senderCopyOnly": true,
+  "outboundRecipientInboxVerified": true,
+  "recipientObservedAt": "2026-11-17T12:35:20.215Z",
+  "outboundAuthentication": {
+    "spf": "PASS",
+    "dkim": "PASS",
+    "dkimDomain": "earlylayers.xyz",
+    "dmarc": "PASS",
+    "evidence": "Received original summary in owned personal Gmail",
+    "providerReportedDeliverySeconds": 20
+  },
+  "replyAttemptObservedAt": "2026-11-17T12:37:29.885Z",
+  "replyRecipientInboxVerified": true,
+  "replyRecipientObservedAt": "2026-11-17T12:39:54.160Z",
+  "replyExactTextVerified": true,
+  "outboundSentProviderDate": "17 November 2026 17:59 IST",
+  "replySentProviderDate": "17 November 2026 18:07 IST",
+  "replyAuthentication": {
+    "spf": "PASS",
+    "dkim": "PASS",
+    "dkimDomain": "gmail.com",
+    "dmarc": "PASS",
+    "evidence": "Received original summary in business Gmail",
+    "providerReportedDeliverySeconds": 11
+  },
+  "complete": "Both approved messages sent once and verified in their receiving inboxes",
+  "resends": 0,
+  "limits": [
+    "Two owned-account samples only; not every sender/provider/subscriber",
+    "Provider-reported intervals, not a whole-platform recovery time or guarantee",
+    "Recipient browser gave stale/timed-out readings until native foreground selection; no independent root-cause diagnosis"
+  ],
+  "messageIdSha256": {
+    "outbound": "dedfff5577c31f000094083316183a977feb52b5da0714e1320f8ac471565108",
+    "reply": "6fe598d865e87b6400401acc857147459a2800af62977f7df2253ba0d0a363da"
+  },
+  "rawEvidence": "Restricted local screenshots/IDs; no personal address, raw headers, IPs or authentication URLs committed"
+}
