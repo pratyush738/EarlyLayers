@@ -1,6 +1,6 @@
 # EarlyLayers — full programme progress checklist
 
-**Updated 17 November 2026 IST. Owner: Pratyush Ranjan.** Verified release baseline after PR #32: `347d0bd9e159d755ccf4b563fecb29f4b5f7b7ae`. [Operating receipt](OPERATING-READINESS-2026-11-15.md), [accessibility QA](ACCESSIBILITY-QA-2026-11-15.md), [guided owner decisions](GUIDED-TABLETOP-2026-11-15.md) and [portable research verification](PORTABLE-RESEARCH-2026-11-15.md). Earlier checkpoints remain in the dated history.
+**Updated 17 November 2026 IST. Owner: Pratyush Ranjan.** Verified release baseline after PR #34: `19be3952c5b82a691b4d89c983bbc851a7cd7252`. [Operating receipt](OPERATING-READINESS-2026-11-15.md), [accessibility QA](ACCESSIBILITY-QA-2026-11-15.md), [guided owner decisions](GUIDED-TABLETOP-2026-11-15.md) and [portable research verification](PORTABLE-RESEARCH-2026-11-15.md). Earlier checkpoints remain in the dated history.
 
 **Where we are:** Phase 1 unfinished, Phase 2 active. Work on costs/data/access/recovery (6, 9, 10, 12–13) continues; Phase 3 evidence pilot and Phase 4 metric-definition desk work can overlap. We have not completed every step through 37.
 
@@ -20,6 +20,9 @@
 | 6. Scale/governance | 55–60 | 0 | 0 | 0 | 1 | 5 |
 
 ## Immediate checklist
+
+- [x] 17 Nov provider continuation: actual Vercel and GitHub methods plus Buttondown Google-only configuration inspected read-only. USB encrypted image hash matches; explicit-password mechanism validated on a disposable image. [Review and limits](PROVIDER-RECOVERY-REVIEW-2026-11-17.md).
+- [ ] Owner-entered preservation-password unlock and post-unlock read-only verification; Cloudflare current security settings; existing alternative-method possession and lost-factor/provider/private-state recovery remain open. No factor, Keychain, licence, DNS, payment or send changed.
 
 - [x] 17 Nov recovery continuation: current Business Base Active / three seats; research@ MFA/passkey/contact presence and root self-recovery settings read after owner reauthentication. Isolated current-main source restore verifies all 149 blobs, fresh installation, 16 tests / 23-page audit and 26 matching production HTML/XML outputs. [Preflight and limits](RECOVERY-PREFLIGHT-2026-11-17.md). Counts unchanged.
 - [x] Owner reports private-browser sign-in success; exact method and independent recovery-contact control remain unverified. Two explicitly approved owned-account messages sent once each and verified in receiving Inboxes, with SPF/DKIM/DMARC PASS both ways; provider-reported 20s/11s samples only. [Mail/recovery receipt](RECOVERY-PREFLIGHT-2026-11-17.md). No lost-factor/provider recovery, compromise containment or actual absence drill claimed.
