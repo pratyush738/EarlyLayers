@@ -2,7 +2,15 @@
 
 Owner: Pratyush Ranjan. Review baseline: main `19be3952c5b82a691b4d89c983bbc851a7cd7252` after [PR #34](https://github.com/pratyush738/EarlyLayers/pull/34). This extends the [Google/source/mail preflight](RECOVERY-PREFLIGHT-2026-11-17.md). Configuration evidence, successful ordinary access and actual recovery are different claims.
 
-## Actual account observations
+## Latest verified owner completion — 17 November 2026 IST
+
+This supersedes the earlier inactive-MFA and failed-password observations below, which remain as trace.
+
+- **Actual USB password unlock succeeded.** The owner-run result records the deliberately invalid control rejected and the subsequent explicit-password attachment succeeded. The exact USB backing image was identified through macOS; its SHA-256 still matches the preserved image. Both mounted volume and media explicitly report read-only. All **14 manifest entries**, **six ZIP CRC checks**, **11 payload hashes/readability checks** and **four parsed email messages** passed against the earlier preserved reference. Files were read in memory, with no extraction or source modification. This verifies same-Mac explicit-passphrase unlock and file readability, not another-device/provider reimport or full recovery.
+- **Cloudflare authenticator configured and email authentication enabled.** Read-only inspection after owner completion showed Reconfigure/Delete in the Mobile App Authentication section and Disable in Email Authentication; the earlier Inactive heading is absent. Security-key Add remains available; no hardware key inferred. Backup-code section/Regenerate control present, but values were not opened or read and custody/fresh sign-in are not established by these settings alone. The owner made the factor changes; the assistant only inspected them.
+- **Remaining gates:** independent recovery-material custody, fresh alternate-method access, another-device backup unlock, provider/private-state restoration, independent completeness, human backup and account-retirement approval. Steps 10/12 stay Partial, step 11 Open; programme counts unchanged.
+
+## Earlier account observations — before owner completion
 
 | Provider | Dated observation | Remaining recovery gate |
 | --- | --- | --- |
@@ -16,7 +24,7 @@ An initial GitHub sign-in view resolved to authenticated owner settings without 
 
 Cloudflare token metadata also lists three active tunnel-named tokens, with four displayed permission labels: Zone.DNS, Account.Cloudflare One Networks, Account.Cloudflare One Connector: cloudflared, and Account.Load Balancing: Monitors And Pools. Token values were not revealed. Labels alone do not establish exact resource/action scope, current dependence, or safe revocation; leave them unchanged while the API/tunnel purpose remains unknown.
 
-## Cold USB verification
+## Earlier cold USB attempts — retained history
 
 The connected removable USB is named **EarlyLayers**. The existing encrypted image is 278,528 bytes; SHA-256 `c40858015dce198b42fdf73fee2d7e47e816dfc5b97bec11c66154641d528e63` matches the preserved copy. The preservation image was not attached at preflight. No volume formatting, image content, password or Keychain item changed.
 
@@ -36,6 +44,6 @@ Primary provider instructions were reviewed on 17 November; they describe availa
 - [Buttondown account management](https://docs.buttondown.com/account): authenticator/passkey MFA and recovery options; changing a third-party-created account to username/password requires contacting Buttondown. No reset or support message initiated.
 - Installed macOS `diskutil image attach --help` documents stdin passphrase and forced read-only attachment; `diskutil image create from --help` documents the disposable encrypted-image check.
 
-Next: the owner privately retrieves the original backup password before any further attempt; a successful explicit-password unlock must precede actual read-only USB content verification; prepare Cloudflare-native MFA enrollment for owner completion, with recovery material kept privately and current access preserved; confirm owner-controlled availability of existing alternative methods without disclosing secrets or removing current access. A future independent Buttondown route needs an exact reviewed account-change plan and owner credential handling. Keep another-device unlock, provider/private-state restore, independent completeness, ordinary-account retirement and human backup separate and open. No deliberate sole-admin lockout is needed to make progress.
+Next: establish safe custody of existing recovery material and owner-controlled availability of alternative methods without disclosing secrets or removing current access. The same-Mac password/file checks and Cloudflare factor setup above now supersede their earlier pending gates. A future independent Buttondown route needs an exact reviewed account-change plan and owner credential handling. Keep another-device unlock, provider/private-state restore, independent completeness, ordinary-account retirement and human backup separate and open. No deliberate sole-admin lockout is needed to make progress.
 
-**Checklist unchanged: 7 Verified / 2 Documented / 22 Partial / 24 Open / 5 Conditional = 60.** Phase 1 unfinished; Phase 2 active. Steps 10 and 12 remain Partial; step 11 Open. No credential/factor/grant/session, licence, payment, newsletter, approved X schedule, public research or deferred domain-renewal change.
+**Checklist unchanged: 7 Verified / 2 Documented / 22 Partial / 24 Open / 5 Conditional = 60.** Phase 1 unfinished; Phase 2 active. Steps 10 and 12 remain Partial; step 11 Open. No assistant credential/factor/grant/session change; owner-created Cloudflare factors are separately recorded above. No licence, payment, newsletter, approved X schedule, public research or deferred domain-renewal change.

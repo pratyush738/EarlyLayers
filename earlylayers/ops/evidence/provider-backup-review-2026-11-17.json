@@ -91,11 +91,11 @@
     "sha256": "c40858015dce198b42fdf73fee2d7e47e816dfc5b97bec11c66154641d528e63",
     "matchesPreservedCopy": true,
     "matchingCurrentAttachments": [],
-    "ownerPasswordUnlock": "not verified: deliberately invalid control rejected; subsequent password attach failed with Incorrect passphrase in owner-reported console output",
-    "postUnlockVerification": "not performed in this checkpoint",
+    "ownerPasswordUnlock": "Earlier failed attempt retained; superseded by successful explicit-input unlock in completionVerification.usb",
+    "postUnlockVerification": "Passed in completionVerification.usb: 14 manifest entries, six ZIPs, 11 payloads, four messages",
     "preservationImageAttachedAfterAttempt": false,
     "ownerTypedEntryReport": "not separately confirmed",
-    "nextGate": "Owner privately retrieves the original password; no automatic retry, reset or retirement"
+    "nextGate": "Independent custody, another-device/provider/private-state recovery and retirement gates remain open"
   },
   "helperMechanismValidation": {
     "image": "Separate disposable image; non-secret test credential",
@@ -118,5 +118,38 @@
     "Partial": 22,
     "Open": 24,
     "Conditional": 5
+  },
+  "observationOrder": "Earlier provider/USB fields below retain the first review; completionVerification supersedes inactive-MFA/failed-password states.",
+  "completionVerification": {
+    "cloudflare": {
+      "observedDate": "2026-11-17",
+      "url": "https://dash.cloudflare.com/profile/access-management/authentication/two-factor",
+      "twoFactorPage": "Inactive heading no longer present",
+      "mobileAppAuthentication": "Configured; Reconfigure and Delete controls observed in its own section",
+      "emailAuthentication": "Enabled; Disable control observed in its own section",
+      "securityKeyAuthentication": "Add control; no configured hardware key inferred",
+      "backupCodes": "Backup codes section and Regenerate control present; values not opened or read; safe storage not independently verified",
+      "freshSignInOrLostFactorRecovery": "Not tested",
+      "changesByAgent": "none; read-only verification after owner reported completion"
+    },
+    "usb": {
+      "observedDate": "2026-11-17",
+      "sourceImage": "Actual USB preservation image",
+      "sha256": "c40858015dce198b42fdf73fee2d7e47e816dfc5b97bec11c66154641d528e63",
+      "explicitInputControl": [
+        "negative_control=rejected",
+        "owner_password_attach=succeeded"
+      ],
+      "readOnlyVolume": true,
+      "readOnlyMedia": true,
+      "manifestReferenceMatches": true,
+      "manifestFilesVerified": 14,
+      "zipPartsCrcPassed": 6,
+      "payloadFilesReadableAndHashMatched": 11,
+      "emailMessagesParsed": 4,
+      "operation": "Read from existing owner-mounted image; no extraction or source modification",
+      "scope": "Same-Mac explicit-passphrase unlock and file integrity/readability; not another-device/provider reimport or full recovery",
+      "stillMounted": true
+    }
   }
 }
