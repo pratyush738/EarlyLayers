@@ -21,6 +21,9 @@
 
 ## Immediate checklist
 
+- [x] 17 Nov recovery continuation: current Business Base Active / three seats; research@ MFA/passkey/contact presence and root self-recovery settings read after owner reauthentication. Isolated current-main source restore verifies all 149 blobs, fresh installation, 16 tests / 23-page audit and 26 matching production HTML/XML outputs. [Preflight and limits](RECOVERY-PREFLIGHT-2026-11-17.md). Counts unchanged.
+- [ ] Fresh private-tab iPhone sign-in/recovery-contact access result and exact two-message owned-account mail approval/results pending. Current mail draft remains unsent. No provider-account recovery, compromise containment or actual absence drill claimed.
+
 - [x] 17 Nov: Step 21 Partial → Verified for dated practical checks: 92 Chrome route/width observations, keyboard/form/native skip/source tasks; owner-reported iPhone 17 Pro / iOS 27.2.1 Safari, VoiceOver and OS Reduce Motion pass, with independent-observation/version limits. [QA receipt](ACCESSIBILITY-QA-2026-11-17.md). No formal conformance claim.
 - [x] 17 Nov: applied fictional correction/source-availability exercise: 37 assertions, four full positive builds and expected linked-draft rejection, browser reciprocal links/index, RSS/citation/date/history and draft exclusion verified. [Exercise receipt](APPLIED-CORRECTION-EXERCISE-2026-11-17.md). Owner delegated judgment; no independent owner diagnosis/reviewer or real incident/send claimed. Step 13 stays Partial.
 
@@ -171,3 +174,7 @@ Later 15 November client-date print continuation: owner access allowed native pr
 ## 17 November practical QA and correction exercise
 
 Step 21 moves Partial → Verified for the scoped dated practical checks. Count: **7 Verified / 2 Documented / 22 Partial / 24 Open / 5 Conditional = 60**; Phase 1 unfinished, Phase 2 active (6 Verified / 9 Partial / 1 Open). The fictional applied correction exercise is complete, but step 13 overall remains Partial. See [QA](ACCESSIBILITY-QA-2026-11-17.md) and [exercise](APPLIED-CORRECTION-EXERCISE-2026-11-17.md). Earlier snapshots above remain historical; no source cutoff, real correction, send or provider setting changes.
+
+## 17 November recovery preflight continuation
+
+[Read-only account/service evidence and applied source reconstruction](RECOVERY-PREFLIGHT-2026-11-17.md) extend steps 10/12/13 without closing them. Super-admin self-recovery ON, ordinary-user self-recovery OFF; policies unchanged. Current source restored and built with 26 matching production outputs. Owner second-device result and controlled mail approval/results remain pending; no real send, suspension, reset, grant change, licence/DNS/payment or new absence pause. Count stays 7 Verified / 2 Documented / 22 Partial / 24 Open / 5 Conditional; Phase 1 unfinished, Phase 2 active.

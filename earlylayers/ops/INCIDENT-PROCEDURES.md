@@ -89,3 +89,7 @@ The backup paragraph above is the historical 9 November export checkpoint. Subse
 ## Applied correction follow-up — 17 November 2026 IST
 
 [EL-EX-20261117-01](APPLIED-CORRECTION-EXERCISE-2026-11-17.md) executes the research-correction/source-availability part with fictional fixtures, owner-delegated editorial judgment, preserved original date/position, dated reciprocal correction, browser/index/RSS/citation verification and safe draft exclusion. Four positive full builds and 37 assertions passed; one deliberately linked-draft build was correctly rejected. The raw build timings are not incident response/recovery times. Other provider/recovery, compromise/mail, absence and independent-review gates remain open; step 13 stays Partial. No actual research error, public correction, source withdrawal, message or account action asserted.
+
+## Recovery preflight continuation — 17 November 2026 IST
+
+[Current recovery/service configuration and applied source reconstruction](RECOVERY-PREFLIGHT-2026-11-17.md) record owner reauthentication, active service, actual super-admin recovery policy, 149 restored source blobs, fresh build and 26 matching production outputs. Second-device/private sign-in and controlled mail test results are pending; the exact mail draft is unsent awaiting approval. No actual compromised account or founder absence is asserted, and no account containment/credential/provider change was executed. Source reconstruction does not establish lost-factor, mailbox, provider or whole-platform recovery; step 13 stays Partial.
