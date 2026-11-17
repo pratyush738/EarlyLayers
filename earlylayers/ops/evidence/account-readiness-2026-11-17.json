@@ -1,0 +1,129 @@
+{
+  "date": "2026-11-17",
+  "baseline": "72ed6e264995172c7f9d04f5664cc2c5039f7c93",
+  "buttondown": {
+    "observedDate": "2026-11-17",
+    "account": "earlylayers; business email matches",
+    "password": "Actions for password present after owner setup",
+    "google": "Actions for Google remains present",
+    "authenticator": "Not shown; do not infer TOTP enrollment",
+    "ownerCustody": "Owner answered yes to Buttondown recovery codes stored securely outside Mac; no values/location inspected",
+    "freshIndependentSignIn": {
+      "evidence": "Owner report in response to exact private-iPhone-Safari/passkey task",
+      "response": "done",
+      "result": "Reported passkey sign-in to earlylayers without Google; not independently observed"
+    },
+    "changesByAgent": "none; owner entered/submitted credentials",
+    "cloudflareOwnerReport": {
+      "custody": "yes to requested off-Mac codes/password custody; location/values not collected or independently inspected",
+      "privateSafariSignIn": "done and working fine",
+      "verificationMethod": "not specified"
+    },
+    "passkey": "EarlyLayers; UI explicitly Passkey \u00b7 Added 11/17/2026"
+  },
+  "xDistribution": {
+    "observedAtUtc": "2026-11-17T16:25:11+00:00",
+    "managerMain": "98678a9ffa30f7519150cc53b8a4832d463ab54e",
+    "statusCounts": {
+      "approved": 5,
+      "published": 16
+    },
+    "dueIdsAtObservation": [
+      "a25a6f70a2254c5f"
+    ],
+    "latestObservedRun": {
+      "id": 43973865293,
+      "event": "schedule",
+      "conclusion": "success",
+      "createdAtUtc": "2026-11-16T22:50:35Z",
+      "result": "nothing_due at that earlier run",
+      "summaryPublished": 16,
+      "summaryApproved": 5,
+      "reservedUsd": 0.95
+    },
+    "scope": "Read-only exact tracked ledger; no queue, workflow, spend control, source revision, dispatch, X API or publication change",
+    "limits": [
+      "Latest run result does not establish no due work at observation time",
+      "One 17 Nov approved row is due with no post ID at this ledger snapshot",
+      "GitHub scheduled jobs may be delayed; exact cause not diagnosed",
+      "Ledger post IDs are not independent timeline or invoice proof"
+    ]
+  },
+  "readinessArtifacts": {
+    "reviewer": "Prepared; no outreach, candidate, appointment or quote",
+    "counsel": "Prepared factual briefing, no opinion or engagement",
+    "capacity": "No actual founder-hour entries; two-week log prepared",
+    "costs": "Dated evidence and missing receipts; no fabricated complete total"
+  },
+  "counts": {
+    "Verified": 7,
+    "Documented": 2,
+    "Partial": 22,
+    "Open": 24,
+    "Conditional": 5
+  },
+  "xDryRun": {
+    "run": "https://github.com/pratyush738/earlylayers-x-manager/actions/runs/44127793033",
+    "sha": "98678a9ffa30f7519150cc53b8a4832d463ab54e",
+    "mode": "dry-run",
+    "conclusion": "success",
+    "status": "dry_run",
+    "candidate": "a25a6f70a2254c5f",
+    "estimatedApplicationCostUsd": 0.015,
+    "published": 16,
+    "approved": 5,
+    "reservedUsd": 0.95,
+    "effects": "Temporary runner database only; no X publication, remote ledger write or reserve change",
+    "limitations": "Dry-run result is not a guarantee that every later live guard will pass; re-read exact current head/ledger before any authorised live dispatch"
+  },
+  "vercelReplyCheck": {
+    "date": "2026-11-17",
+    "account": "Verified business research@ account",
+    "query": "in:anywhere (from:vercel.com OR to:privacy@vercel.com) after:2026/11/14",
+    "result": "One matching original outgoing 15 Nov clarification; no incoming response matched this scoped search",
+    "limit": "Search scope only; not a guarantee about every support channel/sender",
+    "connector": "Gmail connector UNAUTHORIZED; existing owned browser session used",
+    "sendActions": 0
+  },
+  "ownerProviderDrills": {
+    "date": "2026-11-17",
+    "githubPrivateIphoneSignIn": {
+      "ownerResponse": "Passed with existing passkey",
+      "independentObservation": false
+    },
+    "vercelPrivateIphoneSignIn": {
+      "ownerResponse": "Passed with existing passkey",
+      "independentObservation": false
+    },
+    "recoveryCustody": {
+      "ownerResponse": "yes to requested separate Github/Vercel custody question",
+      "valuesLocationsNotInspected": true
+    },
+    "scope": "Ordinary alternate-device access reports; not lost-factor or locked-out recovery; no credential creation/reset requested"
+  },
+  "currentPlanObservations": {
+    "date": "2026-11-17",
+    "workspace": {
+      "status": "Active",
+      "plan": "Business Base / Flexible",
+      "assignedSeats": 3,
+      "rateInrPerUserMonth": 120,
+      "estimatedMonthlyBaseInr": 360,
+      "limits": "Provider estimate; actual invoice/tax/proration may vary"
+    },
+    "cloudflare": {
+      "subscriptions": [
+        "Workers Free Active",
+        "Free Plan Active"
+      ],
+      "limits": "Observed subscription bases; not a registrar renewal receipt or complete invoice audit"
+    },
+    "buttondown": {
+      "plan": "Free",
+      "billableSubscribers": 3,
+      "invoices": "No invoices found",
+      "limits": "Billing count is not readership, consent proof or send approval"
+    },
+    "changes": "none; no plan, payment, licence or domain action"
+  }
+}

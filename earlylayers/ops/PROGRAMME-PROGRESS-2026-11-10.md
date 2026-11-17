@@ -1,6 +1,6 @@
 # EarlyLayers — full programme progress checklist
 
-**Updated 17 November 2026 IST. Owner: Pratyush Ranjan.** Verified release baseline after PR #34: `19be3952c5b82a691b4d89c983bbc851a7cd7252`. [Operating receipt](OPERATING-READINESS-2026-11-15.md), [accessibility QA](ACCESSIBILITY-QA-2026-11-15.md), [guided owner decisions](GUIDED-TABLETOP-2026-11-15.md) and [portable research verification](PORTABLE-RESEARCH-2026-11-15.md). Earlier checkpoints remain in the dated history.
+**Updated 17 November 2026 IST. Owner: Pratyush Ranjan.** Verified release baseline after PR #35: `72ed6e264995172c7f9d04f5664cc2c5039f7c93`. [Operating receipt](OPERATING-READINESS-2026-11-15.md), [accessibility QA](ACCESSIBILITY-QA-2026-11-15.md), [guided owner decisions](GUIDED-TABLETOP-2026-11-15.md) and [portable research verification](PORTABLE-RESEARCH-2026-11-15.md). Earlier checkpoints remain in the dated history.
 
 **Where we are:** Phase 1 unfinished, Phase 2 active. Work on costs/data/access/recovery (6, 9, 10, 12–13) continues; Phase 3 evidence pilot and Phase 4 metric-definition desk work can overlap. We have not completed every step through 37.
 
@@ -20,6 +20,9 @@
 | 6. Scale/governance | 55–60 | 0 | 0 | 0 | 1 | 5 |
 
 ## Immediate checklist
+
+- [x] 17 Nov follow-through: Buttondown actual password/passkey methods verified; Google retained. Owner reports private-iPhone passkey sign-in without Google and off-Mac recovery-code custody. Cloudflare private sign-in/custody owner reports retained with unspecified-method limits. [Account/readiness receipt](ACCOUNT-READINESS-2026-11-17.md).
+- [x] Independent [reviewer brief](REVIEWER-ENGAGEMENT-BRIEF.md), [counsel fact/question pack](COUNSEL-FACTS-AND-QUESTIONS.md) and [capacity/cost/governance logs](OPERATING-LOGS.md) prepared; no outreach, hiring, spend or legal opinion. Missing people, actual hours and invoices remain gates.
 
 - [x] 17 Nov owner completion: USB explicit-password unlock succeeded after the invalid control was rejected; unchanged image hash, actual read-only mount, 14 manifest files, six ZIPs, 11 payloads and four emails verified. Cloudflare authenticator configured and email authentication enabled after owner action; values/codes not viewed. [Superseding result and retained earlier failures](PROVIDER-RECOVERY-REVIEW-2026-11-17.md).
 - [ ] Recovery-material custody/fresh alternate-method access, Buttondown independent access, another-device/provider/private-state recovery and retirement approval remain open. Steps 10/12 stay Partial, step 11 Open. No assistant credential, Keychain, licence, DNS, payment or send change.
