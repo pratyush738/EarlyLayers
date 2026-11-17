@@ -67,9 +67,11 @@
     "sha256": "c40858015dce198b42fdf73fee2d7e47e816dfc5b97bec11c66154641d528e63",
     "matchesPreservedCopy": true,
     "matchingCurrentAttachments": [],
-    "ownerPasswordUnlock": "not verified: corrected owner-run check rejected the deliberately invalid control, then reported password attach failed; actual error and typed-entry report not yet established",
+    "ownerPasswordUnlock": "not verified: deliberately invalid control rejected; subsequent password attach failed with Incorrect passphrase in owner-reported console output",
     "postUnlockVerification": "not performed in this checkpoint",
-    "preservationImageAttachedAfterAttempt": false
+    "preservationImageAttachedAfterAttempt": false,
+    "ownerTypedEntryReport": "not separately confirmed",
+    "nextGate": "Owner privately retrieves the original password; no automatic retry, reset or retirement"
   },
   "helperMechanismValidation": {
     "image": "Separate disposable image; non-secret test credential",
