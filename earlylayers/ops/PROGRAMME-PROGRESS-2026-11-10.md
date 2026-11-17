@@ -21,8 +21,8 @@
 
 ## Immediate checklist
 
-- [x] 17 Nov provider continuation: actual Vercel and GitHub methods plus Buttondown Google-only configuration inspected read-only. USB encrypted image hash matches; explicit-password mechanism validated on a disposable image. [Review and limits](PROVIDER-RECOVERY-REVIEW-2026-11-17.md).
-- [ ] Owner-entered preservation-password unlock and post-unlock read-only verification; Cloudflare current security settings; existing alternative-method possession and lost-factor/provider/private-state recovery remain open. No factor, Keychain, licence, DNS, payment or send changed.
+- [x] 17 Nov provider continuation: actual Vercel/GitHub methods, Buttondown Google-only configuration and owner-signed-in Cloudflare profile inspected read-only. Cloudflare-native two-factor is Inactive. USB encrypted image hash matches; explicit-password mechanism validated on a disposable image. [Review and limits](PROVIDER-RECOVERY-REVIEW-2026-11-17.md).
+- [ ] Owner-entered preservation-password unlock and post-unlock read-only verification; Cloudflare-native MFA and independent recovery; existing alternative-method possession and lost-factor/provider/private-state recovery remain open. No factor, Keychain, licence, DNS, payment or send changed.
 
 - [x] 17 Nov recovery continuation: current Business Base Active / three seats; research@ MFA/passkey/contact presence and root self-recovery settings read after owner reauthentication. Isolated current-main source restore verifies all 149 blobs, fresh installation, 16 tests / 23-page audit and 26 matching production HTML/XML outputs. [Preflight and limits](RECOVERY-PREFLIGHT-2026-11-17.md). Counts unchanged.
 - [x] Owner reports private-browser sign-in success; exact method and independent recovery-contact control remain unverified. Two explicitly approved owned-account messages sent once each and verified in receiving Inboxes, with SPF/DKIM/DMARC PASS both ways; provider-reported 20s/11s samples only. [Mail/recovery receipt](RECOVERY-PREFLIGHT-2026-11-17.md). No lost-factor/provider recovery, compromise containment or actual absence drill claimed.

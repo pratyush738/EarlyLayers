@@ -55,9 +55,33 @@
       "changes": "none"
     },
     "cloudflare": {
-      "state": "Signed out",
-      "signIn": "Existing-business-profile Google button includes terms agreement; not submitted by agent",
-      "currentSecurityConfiguration": "not inspected"
+      "observedDate": "2026-11-17",
+      "account": "Existing business account matching research@",
+      "ownerSignIn": "Owner reported ready; authenticated account/profile inspected",
+      "membership": {
+        "observedMembers": 1,
+        "businessOwnerSuperAdmin": true,
+        "status": "Active",
+        "twoFactorCell": "\u2014"
+      },
+      "url": "https://dash.cloudflare.com/profile/access-management/authentication/password",
+      "twoFactor": "Inactive",
+      "securityKeyControl": "Add",
+      "mobileTotpControl": "Add",
+      "emailFactorControl": "Enable",
+      "passwordTab": "Change Password control; does not prove existing-password availability",
+      "independentLoginOrRecovery": "not established",
+      "tokenMetadata": {
+        "activeTunnelNamedTokens": 3,
+        "scopeLabels": [
+          "Zone.DNS",
+          "Account.Cloudflare One Networks",
+          "Account.Cloudflare One Connector: cloudflared",
+          "Account.Load Balancing: Monitors And Pools"
+        ],
+        "limits": "Labels only; full resources/actions and dependency purpose not established. Values not revealed or changed."
+      },
+      "changes": "none; no factor, password, token, grant, DNS, tunnel, domain or payment change"
     }
   },
   "usb": {
