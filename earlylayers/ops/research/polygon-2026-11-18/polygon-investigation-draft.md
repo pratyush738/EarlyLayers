@@ -2,9 +2,15 @@
 
 EarlyLayers internal research draft · 18 November 2026 · Prepared for Pratyush Ranjan's review.
 
-**Status: unpublished; proposed verdict not adopted or signed.** Documentary investigation, not an observed customer transaction, a comprehensive current licence register or a legal opinion. Evidence is bounded to the sources and access methods in [the register](sources.md); material claims and limits are in [the matrix](claims.csv).
+**Status: unpublished. Owner adopted the short scope/verdict below; the longer proposed paragraph and full article are not approved for publication.** Documentary investigation, not an observed customer transaction, a comprehensive current licence register or a legal opinion. Evidence is bounded to the sources and access methods in [the register](sources.md); material claims and limits are in [the matrix](claims.csv).
 
-## Proposed verdict for the owner
+## Adopted short scope/verdict — owner decision, 18 November
+
+> This is worth covering as an Asian-relevant payments infrastructure case. Acquisitions can add regulated access, but we need entity-specific permissions, actual customer delivery and economics before calling it a global banking success.
+
+[Exact decision and limits](https://github.com/pratyush738/EarlyLayers/pull/41#issuecomment-6981910168). This v3 local addendum follows the pre-decision v2 repository snapshot. Adoption covers this short formulation only; source gaps, the expanded wording, full-text review and publication remain separate.
+
+## Expanded proposed wording — still for review
 
 This is worth covering. Polygon is trying to own more of the businesses between a blockchain transfer and a usable payment. Acquisitions can supply an operating business, customers and regulated access. They also bring compliance costs, restrictions and execution risk. We should judge the strategy by the specific entity, permission and completed customer outcome—not treat the announcement as proof that Polygon already operates a global bank. The evidence supports a serious payments expansion thesis; it does not yet establish the future acquisitions, a Polygon banking charter, dependable economics or an investment return for POL holders.
 

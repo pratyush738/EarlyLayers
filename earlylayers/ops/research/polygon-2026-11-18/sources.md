@@ -157,3 +157,7 @@ Private originals, screenshots, article reading and receipts are in the restrict
 
 
 S19 direct HTML receipt: HTTP 200; 39,930 bytes; retrieved 2026-11-18T14:30:37.163274+00:00; SHA-256 `0d5fa03c3f2bc5a190b9e09de5afabd9e0912ca8cfadc0bf1c4f583184d6fe57`. The publication field's machine-readable date is 9 March 2026; general metadata issued/modified fields say 27 April. Neither is an acquisition closing date. S20/S21 browser evidence and failed raw access are retained separately; no successful HTTP hash is invented for those pages. POLTRACK was a source-discovery lead for these government records; substantive claims were checked in the government records themselves.
+
+## Candidate source continuation,18 November
+
+Six cited documents revisited: S01 full expanded browser report; S03 freshHTTP 200 bytes equal earlier visual copy; S04/S05 raw 403 with actual rendered browser readings; S06 raw 403 with current linked PDF page1/version/opening visually checked after paint, without a new full-file hash; S12 HTTP 200 plus process-section reread. Earlier successful receipts retain original times. See candidate-claim-check.md; failed requests are not relabelled successful.

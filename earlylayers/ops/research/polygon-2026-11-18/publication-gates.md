@@ -12,7 +12,7 @@ Internal checklist · 18 November 2026. Work prepared for Pratyush Ranjan, not p
 
 ## Ordered gates
 
-1. [ ] **Scope and argument:** owner adopts or edits the proposed verdict and permits the comparative note within the desk's Asian mandate. Do not assign a signed view automatically.
+1. [x] **Short scope/verdict:** owner adopted the exact Asian-relevant comparative formulation on 18 November; see OWNER-DECISION-2026-11-18.md. This does not approve the expanded paragraph, exact full article or publication.
 2. [ ] **Material claim resolution:** either obtain permitted current records/clarifications or narrow each claim explicitly. Full current licence coverage and formal banking status are not verified. Do not bypass NMLS restrictions or treat issuer counts as regulator findings.
 3. [ ] **Fairness and appropriate review:** resolve the chronology/product-status discrepancies; obtain qualified/independent review required by the actual claims. External enquiries already sent for the broader desk do not constitute completed review. Ask separately before any new outreach or expenditure.
 4. [ ] **Freshness and rights:** reread every cited destination at final cut-off; log changes/unavailable pages, maintain exact PDF versions/hashes, check source permissions and use original summaries. Source access does not grant redistribution rights. Keep full article, screenshots and agreement copies out of public deployment.
@@ -29,3 +29,5 @@ Internal checklist · 18 November 2026. Work prepared for Pratyush Ranjan, not p
 18 November v2: government notification/continuance/amalgamation evidence added. Exact purchase closing and payment remain distinct and unverified.
 
 No recipient address has been invented, no right-of-reply request sent, and no response inferred from silence. Missing responses do not prove either confirmation or wrongdoing.
+
+18 November continuation: a narrower [exact-text candidate](publication-candidate.md) and [claim/access check](candidate-claim-check.md) separate the proposed publication from the broader open investigation. Six cited documents revisited; unknown wider claims omitted or expressly bounded. Full-text approval, appropriate independent review and public release remain open. Internal documentation release does not close them.

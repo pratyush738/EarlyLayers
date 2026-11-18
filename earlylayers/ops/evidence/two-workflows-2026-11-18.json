@@ -41,5 +41,22 @@
   "ownerVerdictAdopted": false,
   "externalMessages": false,
   "rawSourcesIncluded": false,
-  "validation": "Local build/test and exact preview results must be read from the PR/dated issue receipt; not inferred from document preparation."
+  "validation": "Local build/test and exact preview results must be read from the PR/dated issue receipt; not inferred from document preparation.",
+  "ownerShortDecision": {
+    "adopted": true,
+    "url": "https://github.com/pratyush738/EarlyLayers/pull/41#issuecomment-6981910168",
+    "fullArticleApproved": false
+  },
+  "continuation": {
+    "baselineAfterPR39": "b4d6dabe4dc7cd8d1b639820eef4210d03fcfc00",
+    "pr39Production": "dpl_4y5R15yEZS5jE26Ea4xZhiSUyk64",
+    "httpChecks": 28,
+    "httpErrors": 0,
+    "publicHtmlXmlMatches": 26,
+    "candidateSources": 6,
+    "candidatePropositions": 9,
+    "independentReviewComplete": false,
+    "externalReplies": "Refreshed bounded sender/date query: no matches; no universal absence/delivery proof",
+    "rawSourceFilesIncluded": false
+  }
 }
