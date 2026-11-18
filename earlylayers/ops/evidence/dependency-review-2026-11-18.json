@@ -1,0 +1,39 @@
+{
+  "date": "2026-11-18",
+  "baseMain": "5a0f703d497d6e51add88301d80677dc5ae580f5",
+  "status": "unresolved - no patched release established",
+  "auditSha256": "bed11d6a3b6df431886a1a48727468a4028f3c390208c742c4ffd0409d96d75d",
+  "vulnerabilities": {
+    "info": 0,
+    "low": 0,
+    "moderate": 0,
+    "high": 10,
+    "critical": 0,
+    "total": 10
+  },
+  "advisory": "https://github.com/advisories/GHSA-fc5q-39xc-vjpf",
+  "installedPicomatch": [
+    "4.0.7",
+    "2.3.2"
+  ],
+  "registryLatest": "4.0.7",
+  "registry4_0_8": "E404",
+  "astro": "7.4.12",
+  "node": "24.19.0",
+  "tests": {
+    "passed": 16,
+    "failed": 0
+  },
+  "siteAuditHtmlPages": 23,
+  "buildOutput": "static",
+  "dependencyChanges": false,
+  "productionChanges": false,
+  "issue": "https://github.com/pratyush738/EarlyLayers/issues/38",
+  "limits": [
+    "Not an exploit test or full reachability audit",
+    "No patched version or remediation claimed",
+    "Preview and production not inspected in this batch"
+  ],
+  "reviewBuildPublicResponsesUnchanged": 26,
+  "internalOpsNotEmitted": true
+}
