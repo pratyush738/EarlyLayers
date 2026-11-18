@@ -1,6 +1,6 @@
 # EarlyLayers — full programme progress checklist
 
-**Updated 17 November 2026 IST. Owner: Pratyush Ranjan.** Verified release baseline after PR #36: `d141b3eb5a7963902b0b9f470dd0b35aa040631f`. [Operating receipt](OPERATING-READINESS-2026-11-15.md), [accessibility QA](ACCESSIBILITY-QA-2026-11-15.md), [guided owner decisions](GUIDED-TABLETOP-2026-11-15.md) and [portable research verification](PORTABLE-RESEARCH-2026-11-15.md). Earlier checkpoints remain in the dated history.
+**Updated 18 November 2026 IST. Owner: Pratyush Ranjan.** Current repository review baseline after PR #37: `5a0f703d497d6e51add88301d80677dc5ae580f5`; production was last verified on 17 November, not reverified by this internal review. Prior PR #36 release baseline: `d141b3eb5a7963902b0b9f470dd0b35aa040631f`. [Operating receipt](OPERATING-READINESS-2026-11-15.md), [accessibility QA](ACCESSIBILITY-QA-2026-11-15.md), [guided owner decisions](GUIDED-TABLETOP-2026-11-15.md) and [portable research verification](PORTABLE-RESEARCH-2026-11-15.md). Earlier checkpoints remain in the dated history.
 
 **Where we are:** Phase 1 unfinished, Phase 2 active. Work on costs/data/access/recovery (6, 9, 10, 12–13) continues; Phase 3 evidence pilot and Phase 4 metric-definition desk work can overlap. We have not completed every step through 37.
 
@@ -21,8 +21,12 @@
 
 ## Immediate checklist
 
+- [x] 18 Nov current-main audit/build and scoped external-reply review completed. **Fresh audit: 10 high package findings / one unpatched picomatch advisory; 0 critical.** The 15 Nov zero-finding result is historical. No valid patched registry version found; no force downgrade applied. [Review and next gates](DEPENDENCY-REVIEW-2026-11-18.md); [open security issue #38](https://github.com/pratyush738/EarlyLayers/issues/38). 16 tests and 23-page audit pass; no remediation or production release claimed.
+- [ ] Step 15 stays Partial: owner handling review, valid fix, isolated upgrade and exact preview/release verification remain open. Record 002 recruiting-page change and fresh-evidence limits are [dated separately](research/record-002-followup-2026-11-18.md); PR #15 remains draft.
+
 - [x] 17 Nov external-review intake: owner reports personal operation/no registered entity; two first-contact candidates and two alternatives researched using primary firm/university pages; exact private enquiries prepared with fit/conflict/qualification/quote gates. [Intake evidence and sequence](EXTERNAL-REVIEW-INTAKE-2026-11-17.md).
-- [ ] Exact outreach approval/send, candidate acceptance/conflict clearance, fee approval, independent review and qualified written assessment. No contact, appointment, spend or legal conclusion from preparation; counts unchanged.
+- [x] Owner approved both exact enquiries; sent once each on 17 Nov from research@ to Spice Route Legal (23:24 IST) and Dr Hossein Nabilou (23:28 IST). [Actual send receipt](https://github.com/pratyush738/EarlyLayers/issues/11#issuecomment-6956487338) supersedes the preparation-only state above.
+- [ ] Candidate acceptance/conflict clearance, fee approval, independent review and qualified written assessment remain open. 18 Nov scoped incoming search found no matching replies; no universal absence or recipient-delivery claim. No engagement/spend; counts unchanged.
 
 - [x] 17 Nov follow-through: Buttondown actual password/passkey methods verified; Google retained. Owner reports private-iPhone passkey sign-in without Google and off-Mac recovery-code custody. Cloudflare private sign-in/custody owner reports retained with unspecified-method limits. [Account/readiness receipt](ACCOUNT-READINESS-2026-11-17.md).
 - [x] Independent [reviewer brief](REVIEWER-ENGAGEMENT-BRIEF.md), [counsel fact/question pack](COUNSEL-FACTS-AND-QUESTIONS.md) and [capacity/cost/governance logs](OPERATING-LOGS.md) prepared; no outreach, hiring, spend or legal opinion. Missing people, actual hours and invoices remain gates.
