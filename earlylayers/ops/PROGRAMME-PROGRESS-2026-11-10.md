@@ -58,6 +58,14 @@
 - [ ] Fresh cold-password/another-device unlock, Google reimport, full platform recovery, independent completeness and account-retirement approval remain open. The first alias trial is recorded below. No licence savings.
 - [ ] Owner incident exercises, reviewer/backup/counsel, full costs/rights/conflicts and broader recovery.
 
+## 18 November session continuation — child receipts, counts unchanged
+
+- [x] PR #39 internal documentation merged at `b4d6dabe4dc7cd8d1b639820eef4210d03fcfc00`; production `dpl_4y5R15yEZS5jE26Ea4xZhiSUyk64` READY at main, expected project and production aliases. Bounded logs confirm 16 passes/0 failures and 23-page audit; provider cache-dir warnings retained. Public HTTP:28 checks/0 errors;26 HTML/XML outputs match saved baseline. Security #38 and owner handling remain open.
+- [x] Two [ordered workflows](WORKFLOWS-2026-11-18.md),21-entry/30-claim [Polygon investigation](research/polygon-2026-11-18/README.md), owner short-verdict decision and bounded publication candidate prepared. Appropriate independent review and full-text publication approval remain open. Internal ops files excluded from the site.
+- [x] Browser research@ scoped all-folder reply search refreshed; no matching messages for inspected sender/date query. Gmail connector requires reauthentication. Other addresses and recipient delivery unverified; no resend/follow-up.
+- [x] Record002 [financing-model questions](research/record-002-financing-followup-2026-11-18.md) preserve founder-claim/testnet/indicative-rate distinctions. No lending permission, APR, collateral enforceability or deployment established.
+- [ ] Dependency resolution, outside written review, Record002 evidence, broader costs/recovery/people and demand remain open. No full step closed:7 Verified / 2 Documented / 22 Partial / 24 Open / 5 Conditional.
+
 ## All 60 steps
 
 ### Phase 1: Foundation — 1–8
