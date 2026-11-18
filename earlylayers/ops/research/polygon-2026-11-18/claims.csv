@@ -1,0 +1,31 @@
+id,claim,classification,sources,locator,current_evidence_limit,next_gate
+C01,"Spending range is per acquisition, not total budget",Attributed report,S01,Announcement body,Attributable; not a funded commitment,"Named targets, agreements and funding"
+C02,US banking licence is an ambition,Attributed report,S01,Banking strategy paragraphs,No identified formal filing established,"Applicant, charter type, filing and status"
+C03,January announcement was definitive agreements,Issuer statement,S02;S18;S19;S20;S21,Opening; closing-conditions paragraph,Signing plus government notification/reorganisation evidence; exact purchase closing remains distinct,Executed closing evidence for Sequence if asserted
+C04,Combined announced consideration exceeded $250m,Issuer statement,S02,Opening,Not standalone target valuations or final paid amount,"Allocation, consideration mix and closing adjustments"
+C05,Coinme closing was announced in October,Issuer statement,S05,Opening,Issuer-reported completion; not independently audited,Retain attribution and check later amendments
+C06,Order includes acquisition-change notice approval,Regulator record,S03,§VI.A p10,Participating licensed states only,Check later regulator amendments
+C07,Kiosk cessation deadline has scoped application,Regulator record,S03;S04,§IV.B p8; Georgia body,Participating states; permission to resume matters,Check amendments and status near deadline
+C08,Georgia permits other money transmission to continue,Regulator record,S04,Body,Georgia-specific statement,Do not generalize to every product/state
+C09,Settlement and compliance oversight accompany deal,Regulator record,S04,Body,Obligations do not establish payment or fulfilment,Actual subsequent public compliance evidence
+C10,Holding and operating entities differ,Regulator/contract records,S03;S06,Order p2; terms opening,Not a complete cap table or ownership chain,Verify exact entity for any new legal claim
+C11,Technology and financial roles are separated,Contract disclosure,S06,Opening; §§1.1–1.2,Applicable provider/customer terms needed,Current executed agreement if analysing customer protection
+C12,Licence coverage count remains operator-attributed,Issuer statement,S05;S07;S08,Coverage and dated table,No completed current state-by-state independent verification,Permitted regulator records and product/exemption mapping
+C13,NMLS lookup produced no licence data,Observed access limitation,S09,Terms/CAPTCHA gate,Research stopped; no confirmation inferred,Permitted state records or authorized access route
+C14,Registration is not government endorsement,Regulator explanation,S10,Non-endorsement paragraphs,General guidance; Coinme current profile not retrieved,Fresh permitted profile if current registration asserted
+C15,Displayed OCC list lacks literal names searched,Bounded negative observation,S11,14 applicant rows,Not proof no filing exists; aliases/routes/status vary,Identify applicant then exact formal record
+C16,Conditional and final approval are distinct,Regulator explanation,S12,OCC Chartering Process,General process; no Polygon-specific stage proved,Actual filing/decision before stage claim
+C17,January acquisition wording conflicts with chronology,Source discrepancy,S07;S02;S05,FAQ answer versus releases,Could be loose/stale wording; no misconduct inference,Clarification or explicit narrower attribution
+C18,Terms carry an older licensing-list date,Version discrepancy,S06,§1.3,November document date does not refresh every statement,Applicable current schedule/version
+C19,Provider and fiat-destination conditions matter,Technical documentation,S13,Prerequisites/destination options,"Documented, not executed; not necessarily an onchain leg",Named live configuration and observed permitted use
+C20,"Refund process is described, not tested",Operator procedure,S14,Answer paragraphs,No recovery/SLA assurance,Permissioned test or independent dated customer evidence
+C21,Bank compliance holds remain possible,Operator procedure,S15,Answer,No guaranteed delivery time,Actual service terms and operational records
+C22,Product-status wording needs reconciliation,Source discrepancy,S16;S05,Component labels versus platform release,Page/configuration/crawl differences possible,Dated live product matrix and clarification
+C23,Fee example is not an actual take rate,Technical documentation,S17,Fee structure example,No observed tariff or retained margin,Executed pricing and reconciled actual revenue/costs
+C24,Corporate expansion does not establish token returns,Analytical boundary,S02;S17,Issuer network-fee thesis; quote examples,No automatic corporate-fee entitlement or valuation derived,Contract/governance evidence and measured token economics
+C25,Asian permissions are not established by a target region,Analytical boundary,S01,Regional acquisition plans,No named local licence verified,"Entity, jurisdiction, permission and actual route"
+C26,No relevant interests declared by owner,Owner declaration,OWNER,Chat reply 18 Nov 2026,Not independently verified; refresh on change/before release,Owner refresh before exact final publication
+C27,"Expansion thesis is worth studying, not yet adopted verdict",Proposed analysis,S01;S02;S03;S04;S05,Synthesis in draft,"Unsigned proposal, not Pratyush's adopted opinion",Owner scope/verdict review and publication gates
+C28,Government record names acquisition investor and investee,Government notification,S19,Case 00037790; publication datetime and entity fields,"Not exact closing, price, payment or complete ownership proof",Exact closing evidence only if that date is asserted
+C29,Sequence target continued into Alberta on 20 January,Corporate-registry record,S20,Sequence Platforms Inc. entry; 2027813928,"Historical entity event, not acquisition closing",Keep event and issue dates distinct
+C30,Buyco and target amalgamated on 5 February,Corporate-registry record,S21,Sequence amalgamation notice; 2027871710,Reorganisation does not date seller payment or purchase closing,No exact closing assertion without separate evidence

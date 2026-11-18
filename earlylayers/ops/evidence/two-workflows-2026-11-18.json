@@ -1,0 +1,45 @@
+{
+  "dateIST": "2026-11-18",
+  "mainBaseline": "5a0f703d497d6e51add88301d80677dc5ae580f5",
+  "sourceEntries": 21,
+  "classifiedClaims": 30,
+  "countsUnchanged": {
+    "verified": 7,
+    "documented": 2,
+    "partial": 22,
+    "open": 24,
+    "conditional": 5
+  },
+  "advisoryRecheck": {
+    "url": "https://github.com/advisories/GHSA-fc5q-39xc-vjpf",
+    "reportedUpdated": "2026-11-17",
+    "affected": "<=4.0.7",
+    "patchedVersions": "None",
+    "scope": "Advisory reread; no second installation/audit in this continuation; no remediation."
+  },
+  "governmentSources": {
+    "S19": {
+      "url": "https://ised-isde.canada.ca/site/investment-canada-act/en/node/242420",
+      "httpStatus": 200,
+      "sha256": "0d5fa03c3f2bc5a190b9e09de5afabd9e0912ca8cfadc0bf1c4f583184d6fe57",
+      "retrievedAtUTC": "2026-11-18T14:30:37.163274+00:00",
+      "publicationDatetime": "2026-03-09T12:00:00Z",
+      "modifiedDate": "2026-04-27"
+    },
+    "S20": {
+      "event": "Continued into Alberta 2026-01-20",
+      "rawHttpStatus": 403,
+      "verification": "Actual rendered Chrome entry; no HTTP-success receipt claimed"
+    },
+    "S21": {
+      "event": "Amalgamation 2026-02-05",
+      "rawHttpStatus": 403,
+      "verification": "Actual rendered Chrome entry; no HTTP-success receipt claimed"
+    }
+  },
+  "publication": false,
+  "ownerVerdictAdopted": false,
+  "externalMessages": false,
+  "rawSourcesIncluded": false,
+  "validation": "Local build/test and exact preview results must be read from the PR/dated issue receipt; not inferred from document preparation."
+}
