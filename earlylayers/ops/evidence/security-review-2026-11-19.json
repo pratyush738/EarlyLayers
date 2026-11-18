@@ -1,0 +1,81 @@
+{
+  "observedAtUTC": "2026-11-18T19:30:37.177383+00:00",
+  "baselineMain": "f0298605f403b3f8e953349410a116dc8b5c6a97",
+  "advisory": {
+    "id": "GHSA-fc5q-39xc-vjpf",
+    "url": "https://github.com/advisories/GHSA-fc5q-39xc-vjpf",
+    "withdrawnAtUTC": "2026-11-18T15:38:56Z",
+    "updatedAtUTC": "2026-11-18T15:38:58Z",
+    "firstPatchedVersion": null,
+    "descriptionAmbiguity": "Withdrawal paragraph says because it is a security issue; linked maintainer comment disputes the classification. No silent correction or global CVE-rejection claim."
+  },
+  "maintainerComment": {
+    "url": "https://github.com/micromatch/picomatch/pull/235#issuecomment-6315749381",
+    "author": "jonschlinkert",
+    "association": "MEMBER",
+    "date": "2026-10-21",
+    "position": "Disputes vulnerability classification; advises against untrusted expression input."
+  },
+  "audit": {
+    "info": 0,
+    "low": 0,
+    "moderate": 0,
+    "high": 0,
+    "critical": 0,
+    "total": 0
+  },
+  "lockOnlyAudit": {
+    "info": 0,
+    "low": 0,
+    "moderate": 0,
+    "high": 0,
+    "critical": 0,
+    "total": 0
+  },
+  "registryLatest": "4.0.7",
+  "dependencyFileHashesUnchanged": {
+    "earlylayers/package.json": "7d4ca97cd8fe8de667ee9b3b7c36e49f6150c163b2488fc6e77c1b131a408490",
+    "earlylayers/package-lock.json": "b6408cd14392c659da63b40481182e3c7398f0152ba79e780bbe4b9834eff9d6"
+  },
+  "configuration": "server.host explicitly127.0.0.1;ordinary local commands tested; CLI overrides remain subject to review",
+  "localFlow": {
+    "dev": {
+      "url": "http://127.0.0.1:44321/home/",
+      "status": 200,
+      "address": "127.0.0.1",
+      "port": 44321,
+      "ownedPid": 96437,
+      "stopped": true
+    },
+    "preview": {
+      "url": "http://127.0.0.1:44322/home/",
+      "status": 200,
+      "address": "127.0.0.1",
+      "port": 44322,
+      "ownedPid": 96617,
+      "stopped": true
+    },
+    "browserChecks": [
+      "Home\u2192003",
+      "Source register hash/heading",
+      "Subscribe label/field/button;no submission",
+      "static preview config path404"
+    ],
+    "consoleLimit": "Dev sample had an unattributed Sender error recorded at @vite/client. Static preview sample had no local-URL error entries; extension/profile logs retained privately. No clean-console assurance."
+  },
+  "localValidation": {
+    "testsPassed": 16,
+    "testsFailed": 0,
+    "siteAuditPages": 23,
+    "publicHtmlXmlMatches": 26,
+    "applicationApiDatabase": "Not part of this static reader flow"
+  },
+  "issue38": "Keep open per owner instruction;withdrawal/feed result is not a code patch or comprehensive security assurance",
+  "programmeCountsUnchanged": {
+    "verified": 7,
+    "documented": 2,
+    "partial": 22,
+    "open": 24,
+    "conditional": 5
+  }
+}
