@@ -1,7 +1,7 @@
 id,claim,classification,sources,locator,current_evidence_limit,next_gate
 C01,"Spending range is per acquisition, not total budget",Attributed report,S01,Announcement body,Attributable; not a funded commitment,"Named targets, agreements and funding"
 C02,US banking licence is an ambition,Attributed report,S01,Banking strategy paragraphs,No identified formal filing established,"Applicant, charter type, filing and status"
-C03,January announcement was definitive agreements,Issuer statement,S02;S18;S19;S20;S21,Opening; closing-conditions paragraph,Signing plus government notification/reorganisation evidence; exact purchase closing remains distinct,Executed closing evidence for Sequence if asserted
+C03,January announcement was definitive agreements,Issuer statement,S02;S18,Opening; closing-conditions paragraph,Signing corroborated by counterparty statement; government notification/reorganisation tracked separately in C28–C30,Executed closing evidence for Sequence if asserted
 C04,Combined announced consideration exceeded $250m,Issuer statement,S02,Opening,Not standalone target valuations or final paid amount,"Allocation, consideration mix and closing adjustments"
 C05,Coinme closing was announced in October,Issuer statement,S05,Opening,Issuer-reported completion; not independently audited,Retain attribution and check later amendments
 C06,Order includes acquisition-change notice approval,Regulator record,S03,§VI.A p10,Participating licensed states only,Check later regulator amendments
