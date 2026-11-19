@@ -1,0 +1,30 @@
+{
+  "dateIST": "2026-11-20",
+  "baselineMain": "4f6960855817c41ff67d08003d5215e01d95a26f",
+  "inventoryAssertions": 40,
+  "publishedRecords": 4,
+  "distinctUnits": 5,
+  "forecasts": 2,
+  "carryForwardReferences": 1,
+  "build": {
+    "tests": 16,
+    "failures": 0,
+    "htmlPageAudit": 23
+  },
+  "publicHTMLXMLMatches": 26,
+  "csvRows": 5,
+  "csvForecasts": 2,
+  "opsOutputAbsent": true,
+  "initialCheckerFailure": "Relative ls-tree paths from app subdirectory matched no full repository paths; corrected checker to --full-tree. No inventory-content change needed.",
+  "externalSourceReview": "Not performed in this inventory pass",
+  "independentReview": false,
+  "previewRelease": "Pending exact review/release receipt",
+  "programmeCounts": {
+    "Verified": 7,
+    "Documented": 2,
+    "Partial": 22,
+    "Open": 24,
+    "Conditional": 5
+  },
+  "limits": "All review queue entries open; step32 Partial; step60 Open; no public text/source cutoff/forecast outcome/approval changed."
+}

@@ -1,0 +1,247 @@
+{
+  "schemaVersion": 1,
+  "preparedDateIST": "2026-11-20",
+  "sourceCommit": "4f6960855817c41ff67d08003d5215e01d95a26f",
+  "purpose": "Internal inventory of published signed text and proposed review queue; not new editorial approval or fresh verification of its underlying external sources.",
+  "counts": {
+    "publishedRecords": 4,
+    "distinctAnalyticalUnits": 5,
+    "forecastUnits": 2,
+    "carryForwardReferences": 1
+  },
+  "excluded": [
+    {
+      "recordId": "ELRM-002",
+      "reason": "Draft/unpublished; no approved signed position."
+    },
+    {
+      "id": "polygon-2026-11-18",
+      "reason": "Internal candidate; short scope/verdict adopted only, exact expanded text/publication not approved."
+    }
+  ],
+  "records": [
+    {
+      "recordId": "ELRM-001",
+      "slug": "001-why-this-desk-exists",
+      "title": "Why this desk exists, and what it will refuse to do",
+      "publishedDate": "2026-07-28",
+      "sourcePath": "earlylayers/src/content/research/001-why-this-desk-exists.md",
+      "sourceCommit": "4f6960855817c41ff67d08003d5215e01d95a26f",
+      "sourceUrl": "https://github.com/pratyush738/EarlyLayers/blob/4f6960855817c41ff67d08003d5215e01d95a26f/earlylayers/src/content/research/001-why-this-desk-exists.md",
+      "publicUrl": "https://earlylayers.xyz/research/001-why-this-desk-exists/",
+      "sourceSha256": "81b86872be872eb99e8a8ee0c5cf2090e240318a2f328b0395dc06cfba5897f2",
+      "positionSha256": "419f7a99354db6f41f5c96838ef206647d11ee9e4f5ea9fc50c217a4c81f2dc0",
+      "positionVerbatim": "The edge here is not being smarter. It is reading the source documents on the day they appear, in the language they appear in, and being willing to say when the announced thing and the built thing are different.\n\nI would rather publish a narrow claim I can defend than a broad one I can't.\n",
+      "publishedPositionStatus": null,
+      "publishedPositionKind": null,
+      "falsificationDate": null,
+      "falsificationCriteria": null,
+      "revisions": [],
+      "correctedBy": null,
+      "supersedes": null
+    },
+    {
+      "recordId": "ELRM-003",
+      "slug": "003-tokenized-securities-stack",
+      "title": "Tokens, registers and cash are different layers",
+      "publishedDate": "2026-11-05",
+      "sourcePath": "earlylayers/src/content/research/003-tokenized-securities-stack.md",
+      "sourceCommit": "4f6960855817c41ff67d08003d5215e01d95a26f",
+      "sourceUrl": "https://github.com/pratyush738/EarlyLayers/blob/4f6960855817c41ff67d08003d5215e01d95a26f/earlylayers/src/content/research/003-tokenized-securities-stack.md",
+      "publicUrl": "https://earlylayers.xyz/research/003-tokenized-securities-stack/",
+      "sourceSha256": "9b2ebdab57e0f48336593392319ab5d8b4d53d58b8e089db8be57bff58b0b8df",
+      "positionSha256": "334b9787c494a4337c45e8b07c019ff5a0f34454b12d33d2c8a0385432f7e5db",
+      "positionVerbatim": "The useful unit of comparison is an instrument inside a legal and settlement process. A chain name, a licence and a sponsor relationship cannot substitute for that work.\n\nODX's public documents let me identify a listed instrument, the register described in its historical offer, a bank-money settlement sequence and a correction procedure. They do not let me certify current contractual completeness or executed settlement. DigiFT's permissions are established, but its public platform terms cannot answer the product-level questions left to other documents. Korea's regulatory chronology is not evidence of an operating token market's settlement.\n\nI would describe these as distinct arrangements with different evidence boundaries. I would not describe them as interchangeable token exchanges or as a demonstrated shared production stack. I will revisit the comparison when definitive current instrument/rulebook documents or independently corroborated settlement evidence become available, and review the Korean rulemaking position after 4 February 2027. This is a present documentary judgment, not a forecast of which venue wins.\n",
+      "publishedPositionStatus": null,
+      "publishedPositionKind": "documentary",
+      "falsificationDate": null,
+      "falsificationCriteria": null,
+      "revisions": [],
+      "correctedBy": null,
+      "supersedes": null
+    },
+    {
+      "recordId": "ELRM-004",
+      "slug": "004-sbi-distribution-thesis",
+      "title": "The distribution thesis is becoming a capital allocation thesis",
+      "publishedDate": "2026-07-29",
+      "sourcePath": "earlylayers/src/content/research/004-sbi-distribution-thesis.md",
+      "sourceCommit": "4f6960855817c41ff67d08003d5215e01d95a26f",
+      "sourceUrl": "https://github.com/pratyush738/EarlyLayers/blob/4f6960855817c41ff67d08003d5215e01d95a26f/earlylayers/src/content/research/004-sbi-distribution-thesis.md",
+      "publicUrl": "https://earlylayers.xyz/research/004-sbi-distribution-thesis/",
+      "sourceSha256": "9e26012746bbdb88a241371cfe94a74340b047ac6f29e4ccad82f6d4396f38e9",
+      "positionSha256": "be34ce859659e4c6aacc312c6c3d8279fd44c171f4cea4805ec4f20d0cf79818",
+      "positionVerbatim": "The SBI investment makes the distribution thesis materially more credible.\n\nDistribution partnerships are common in digital assets. Equity ownership is not. A commercial agreement can be replaced with relatively little cost; an equity stake creates incentives that are harder to unwind. It does not guarantee adoption, but it changes how I interpret SBI's commitment.\n\nI no longer see Strium as a network merely seeking distribution through SBI. I see it as infrastructure SBI has begun integrating into a broader strategy spanning issuance, settlement, and distribution.\n\nThat changes the question. The issue is not whether SBI can introduce Strium to the market. The issue is whether combining infrastructure, regulated settlement assets such as JPYSC, and SBI's financial businesses creates a distribution advantage that competing tokenization platforms cannot easily reproduce.\n\nThe evidence that would change my mind is straightforward. By 31 December 2028, I would expect to see regulated issuance, institutional customers, or measurable product adoption that demonstrates the investment has translated into commercial execution. If those signals fail to emerge — or if competing platforms achieve comparable distribution without similar ownership structures — then the case for vertical integration weakens significantly.\n\nFor now, the public record supports a stronger conclusion than it did before the investment. SBI is no longer simply partnering with the ecosystem; it has become economically exposed to its success. That raises the evidentiary bar for anyone arguing the relationship is merely promotional.\n",
+      "publishedPositionStatus": "held",
+      "publishedPositionKind": null,
+      "falsificationDate": "2028-12-31",
+      "falsificationCriteria": "By 31 December 2028, I would expect to see regulated issuance, institutional customers, or measurable product adoption that demonstrates the investment has translated into commercial execution. If those signals fail to emerge — or if competing platforms achieve comparable distribution without similar ownership structures — then the case for vertical integration weakens significantly.",
+      "revisions": [
+        {
+          "date": "2026-08-02",
+          "kind": "Update",
+          "text": "SBI Group holds 59% of the voting rights in Osaka Digital Exchange, which already operates Japan's first secondary market for security tokens. That complicates the vertical-integration reading advanced here — see the note [ODX complicates my SBI thesis](/notes/2026-08-02/)."
+        },
+        {
+          "date": "2026-08-04",
+          "kind": "Correction",
+          "text": "[Record 005](/research/005-announced-isnt-built/) revises the characterization advanced here. The position below is unchanged; the description of SBI's approach as vertical integration is not."
+        }
+      ],
+      "correctedBy": "005-announced-isnt-built",
+      "supersedes": null
+    },
+    {
+      "recordId": "ELRM-005",
+      "slug": "005-announced-isnt-built",
+      "title": "Announced isn't built",
+      "publishedDate": "2026-08-04",
+      "sourcePath": "earlylayers/src/content/research/005-announced-isnt-built.md",
+      "sourceCommit": "4f6960855817c41ff67d08003d5215e01d95a26f",
+      "sourceUrl": "https://github.com/pratyush738/EarlyLayers/blob/4f6960855817c41ff67d08003d5215e01d95a26f/earlylayers/src/content/research/005-announced-isnt-built.md",
+      "publicUrl": "https://earlylayers.xyz/research/005-announced-isnt-built/",
+      "sourceSha256": "d1a289349a41652e9b05bd3026a1e2521359d4f71b51f071f98e4a16081172c4",
+      "positionSha256": "1697e784680f737e5384dc815599cfd5627ec49b5227f1ce5be8a2991dd5c6fa",
+      "positionVerbatim": "1. What stands. The Record 004 position and its 31 December 2028 criteria — regulated issuance, institutional customers, measurable adoption — are unchanged. Nothing in this record tested them. The revision is to the description, not the position.\n\n2. What doesn't. The architectural description. As of July 2026 the documentary record supported components at different maturities — one operating market, a licensed second venue of unconfirmed status, a proof-of-concept L1, a stablecoin whose settlement role had been demonstrated only with a stand-in token on testnet, and an announced partnership — not an integrated stack. \"Vertical integration\" was the subject's own phrase for its intent. We published it as our finding.\n\n3. The two claims, separated.\n\nThe methods claim: Record 004 promoted an announced strategy into an operating architecture. This is settled by the chronology as it stood when Record 004 was written. No future outcome bears on it — convergence in 2028 would vindicate SBI's strategy, not Record 004's description of it. No date.\n\nThe forward claim: Through 31 December 2028, I expect these components to keep developing as separate systems connected commercially — common ownership, partnership announcements, settlement pilots — rather than consolidating into a single production architecture. Falsifier: verifiable evidence by 31 December 2028 that ODX/START, Strium, and JPYSC settlement operate in production on a shared issuance or settlement layer, with the Ondo channel distributing assets issued on it.\n",
+      "publishedPositionStatus": "held",
+      "publishedPositionKind": null,
+      "falsificationDate": "2028-12-31",
+      "falsificationCriteria": "Verifiable evidence by 31 December 2028 that ODX/START, Strium, and JPYSC settlement operate in production on a shared issuance or settlement layer, with the Ondo channel distributing assets issued on it.",
+      "revisions": [
+        {
+          "date": "2026-09-26",
+          "kind": "Update",
+          "text": "Added a link from the correction section to the [original note of 4 August](/notes/2026-08-04/), which received its correction notice on this date. The correction itself was already in this record when it was published on 4 August. Findings and position unchanged."
+        },
+        {
+          "date": "2026-10-29",
+          "kind": "Revision",
+          "text": "Added this publication history to distinguish the original correction from the later notice on the note. Findings and position unchanged."
+        }
+      ],
+      "correctedBy": null,
+      "supersedes": "004-sbi-distribution-thesis"
+    }
+  ],
+  "units": [
+    {
+      "id": "EL-POS-001-CHARTER",
+      "recordId": "ELRM-001",
+      "kind": "charter",
+      "family": "desk-independence",
+      "sourceLocator": "position; What we refuse to become; How we handle evidence",
+      "assessment": "Published founding commitment; operational adherence is not certified by this inventory.",
+      "outcome": "not-applicable",
+      "reviewHorizon": null,
+      "trigger": "Any proposed policy change, covered-entity compensation, material conflict or evidence/interpretation failure."
+    },
+    {
+      "id": "EL-POS-003-DOCUMENTARY",
+      "recordId": "ELRM-003",
+      "kind": "documentary",
+      "family": "instrument-register-cash",
+      "sourceLocator": "position; source-cutoff paragraph; Korea: keep the chronology intact",
+      "assessment": "Dated documentary judgment at5 November source cutoff; not a forecast or current operating certification.",
+      "outcome": "not-reassessed",
+      "reviewHorizon": {
+        "sourceWording": "review the Korean rulemaking position after 4 February 2027",
+        "earliestCalendarDay": "2027-02-05",
+        "dayDerivation": "Administrative interpretation of after4 February; not an owner-approved appointment or automatic reminder."
+      },
+      "trigger": "Definitive current instrument/rulebook documents, independently corroborated settlement evidence, material source change or Korean rulemaking developments."
+    },
+    {
+      "id": "EL-POS-004-DISTRIBUTION",
+      "recordId": "ELRM-004",
+      "kind": "forecast",
+      "family": "sbi-distribution",
+      "sourceLocator": "position; falsification_criteria; dated revisions2/4August",
+      "assessment": "Original distribution position retained in005; architecture characterization corrected. No present outcome assessment performed.",
+      "outcome": "not-reassessed",
+      "reviewHorizon": {
+        "publishedDate": "2028-12-31"
+      },
+      "trigger": "Regulated issuance, institutional customers or measurable adoption; or comparable competing distribution without similar ownership structures. Check attribution/product/entity before concluding anything."
+    },
+    {
+      "id": "EL-POS-005-METHOD",
+      "recordId": "ELRM-005",
+      "kind": "methodological-judgment",
+      "family": "announced-versus-built",
+      "sourceLocator": "position numbered paragraphs2 and3, methods claim; Sourcing disclosure",
+      "assessment": "Historical sourcing/method correction concerns the record available when004 was written. Future convergence cannot retroactively validate the original architecture description.",
+      "outcome": "not-a-forward-prediction",
+      "reviewHorizon": null,
+      "trigger": "Evidence changing the historical chronology, source attribution or the correction itself; preserve dated reciprocal trace."
+    },
+    {
+      "id": "EL-POS-005-FORWARD",
+      "recordId": "ELRM-005",
+      "kind": "forecast",
+      "family": "sbi-architecture",
+      "sourceLocator": "position paragraph3, forward claim; falsification_criteria",
+      "assessment": "Expects separate commercially connected systems through2028; distinct from004 distribution thesis. No present outcome assessment performed.",
+      "outcome": "not-reassessed",
+      "reviewHorizon": {
+        "publishedDate": "2028-12-31"
+      },
+      "trigger": "Verifiable production evidence of ODX/START, Strium and JPYSC on a shared issuance/settlement layer, with Ondo distributing assets issued on it; every named conjunct matters."
+    }
+  ],
+  "carryForwards": [
+    {
+      "recordId": "ELRM-005",
+      "sourceLocator": "position paragraph1",
+      "referencesUnit": "EL-POS-004-DISTRIBUTION",
+      "reason": "Explicitly carries forward004 position and criteria; do not count it as an independent successful forecast."
+    }
+  ],
+  "reviewQueue": [
+    {
+      "id": "EL-REV-003-KOREA",
+      "priority": 1,
+      "unitId": "EL-POS-003-DOCUMENTARY",
+      "state": "open",
+      "owner": "Pratyush Ranjan",
+      "timing": "Next editorial source review; the5November article predates the11November consultation closing date. That alone does not establish a new final rule.",
+      "evidence": "Read current official FSC decision/rule text, publication/effective dates and applicable entity/activity. Distinguish preliminary/final permission and consultation/commencement. Preserve old cutoff; apply a dated correction only if actual material error is established.",
+      "completion": "Claim-level dated source receipt and documented materiality decision; exact owner approval before any real signed-text change or distribution."
+    },
+    {
+      "id": "EL-REV-004-005-ARCHITECTURE",
+      "priority": 2,
+      "unitId": "EL-POS-005-FORWARD",
+      "relatedUnit": "EL-POS-004-DISTRIBUTION",
+      "state": "open",
+      "owner": "Pratyush Ranjan",
+      "timing": "Event-driven source watch; published horizon remains31December2028, not moved to this register date.",
+      "evidence": "Separate entity/product/permissions from technical integration and actual repeat use. Existing Strium founder/recruiting statements and unrelated Polygon acquisition plans do not prove shared production settlement.",
+      "completion": "Dated evidence mapped separately to distribution and all shared-architecture conjuncts, with contradictory/unknown evidence retained; no forecast scoring from headlines."
+    },
+    {
+      "id": "EL-REV-HISTORY-CROSSCHECK",
+      "priority": 3,
+      "unitId": "EL-POS-005-METHOD",
+      "state": "open",
+      "owner": "Pratyush Ranjan",
+      "timing": "Before any relevant correction/publication.",
+      "evidence": "Crosscheck004 corrections,005 original correction/history and linked2/4August notes; independently review underlying sources if re-evaluating accuracy.",
+      "completion": "Actual independent challenge/reconciliation, not founder self-check relabelled independent."
+    },
+    {
+      "id": "EL-REV-REGISTER-MAINTENANCE",
+      "priority": 4,
+      "state": "open",
+      "owner": "Pratyush Ranjan",
+      "timing": "After each approved research release or material dated revision.",
+      "evidence": "Reinventory published status, file/position hashes, correction links, compound claims and source cutoffs. New draft positions stay excluded.",
+      "completion": "Fresh dated inventory, history preserved and source outcomes assessed only from actual evidence; recurring practice remains open."
+    }
+  ],
+  "limits": [
+    "Source text inventory is not a forecast outcome score, independent review or current market/permission certification.",
+    "Metadata held is preserved historical editorial status, not an independently verified outcome.",
+    "No automatic reminders, messages, public corrections or source-cutoff refresh.",
+    "Programme step32 remains Partial; step60 remains Open."
+  ]
+}
