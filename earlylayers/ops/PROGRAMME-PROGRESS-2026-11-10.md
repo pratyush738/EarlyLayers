@@ -1,6 +1,6 @@
 # EarlyLayers — full programme progress checklist
 
-**Updated 19 November 2026 IST. Owner: Pratyush Ranjan.** Review baseline after PR #41: `f0298605f403b3f8e953349410a116dc8b5c6a97`; production was verified on18 November. [19 November security/control follow-up](SECURITY-REVIEW-2026-11-19.md): GitHub advisory withdrawn, installed/lock-only audits0, unchanged dependencies and explicit loopback binding tested. This follow-up still needs its own exact preview/release receipt. Prior dated operating, accessibility, correction and source receipts remain below; no signed research changed.
+**Updated 20 November 2026 IST. Owner: Pratyush Ranjan.** Baseline main `4f6960855817c41ff67d08003d5215e01d95a26f`. PR 42 production was verified on 19 November; [post-release receipt](https://github.com/pratyush738/EarlyLayers/issues/11#issuecomment-6989541434). GitHub advisory withdrawal and unchanged-dependency zero audits remain dated 19 November; no fresh audit is claimed today. [Published-position inventory](research/position-register-2026-11-20/README.md) now consolidates four published Records into five distinct analytical units, two forecasts and one carry-forward reference. No signed text, source cutoff or forecast outcome changed. Prior operating, accessibility, correction and source receipts remain below.
 
 **Where we are:** Phase 1 unfinished, Phase 2 active. Work on costs/data/access/recovery (6, 9, 10, 12–13) continues; Phase 3 evidence pilot and Phase 4 metric-definition desk work can overlap. We have not completed every step through 37.
 
@@ -21,12 +21,20 @@
 
 ## Immediate checklist
 
+### 20 November — signed-position inventory and review queue
+
+- [x] Current remote main and issue tracker read using authenticated Git/CLI after connector failure; PR 42 post-release receipt reconciled.
+- [x] All four published Research Records inventoried with exact position/file hashes, original metadata, revision links and immutable source baseline. Five distinct analytical units, two forecasts; Record 005's carry-forward of 004 is not counted again. Draft 002 and unapproved expanded Polygon text excluded.
+- [x] Ordered source-review queue prepared, including the elapsed Korean consultation boundary, separate distribution/shared-architecture evidence and dated correction trace. This is preparation, not current source verification, forecast scoring or an automatic reminder.
+- [x] Scoped research@ all-folder sender/date browser search refreshed: no matching counsel/reviewer/Vercel replies. Connector needs reauthentication; other sender addresses/recipient delivery remain unverified. No resend.
+- [ ] Internal review branch/preview validation; independent challenge review, Notes coverage and recurring register maintenance remain open. Step 32 stays Partial; step 60 stays Open. Counts unchanged: 7V/2D/22P/24O/5C.
+
 ### 19 November — current dependency/control follow-up
 
 - [x] GitHub advisory withdrawal metadata and linked maintainer dispute inspected. Fresh installed-tree and lock-only audits report0 findings; package.json/lockfile unchanged. API explanation ambiguity retained; no global CVE-rejection or software-patch claim. [Evidence and limits](SECURITY-REVIEW-2026-11-19.md).
 - [x] Owner's interim plan adopted19 November; project server.host now explicitly127.0.0.1. Actual dev/preview listeners on loopback, reader/Subscribe checks,16 tests/23-page audit and26 matching HTML/XML outputs verified locally. Test-owned processes stopped and ports closed. CLI overrides/future inputs still require review.
 - [x] Bounded research@ sender/date/all-folder reply search refreshed19 November: no matching counsel/reviewer/Vercel messages. Other addresses and recipient delivery unverified; no follow-up sent.
-- [ ] Exact review PR/preview/release follow-through; #38 kept open under owner instruction. Step15 remains Partial for recurring controls; independent/legal review, Polygon full text/publication and Record002 gates unchanged. Counts remain7V/2D/22P/24O/5C.
+- [x] Exact review PR 42/preview/release follow-through completed 19 November; [post-release receipt](https://github.com/pratyush738/EarlyLayers/issues/11#issuecomment-6989541434). #38 remains open under owner instruction; step 15 Partial for recurring controls. Independent/legal review, Polygon full text/publication and Record002 gates unchanged. Counts remain7V/2D/22P/24O/5C.
 
 ### Earlier18 November checkpoint — retained history
 
@@ -116,7 +124,7 @@
 - [ ] **29. Classify every material claim — Partial.** Partial practice; unified register open. Evidence/next gate: Documented fact, attributed sponsor claim, analytical inference or unknown; exact support/contradiction and claim scope. Do not infer non-existence from missing evidence.
 - [ ] **30. Create a source refresh queue — Partial.** Six pilot review items assigned to founder; recurring execution open. Evidence/next gate: Review dates, material-change triggers, sensitivity/rights and stale or inaccessible evidence, with an accountable owner.
 - [ ] **31. Add independent review — Open.** Open; role unfilled. Evidence/next gate: Suitable real reviewer, conflict/scope agreement, recorded challenges/resolutions and sign-off. Founder self-checking is not independent review; engagement needs an approved scope/cost.
-- [ ] **32. Maintain signed position register — Partial.** Partial publications; consolidated register open. Evidence/next gate: Dated position, uncertainty, forecast falsifier and review horizon where applicable; preserve historical assessments and charter exceptions.
+- [ ] **32. Maintain signed position register — Partial.** [20 November published-Record inventory](research/position-register-2026-11-20/README.md): four Records, five distinct analytical units, two forecasts, immutable text/hashes/history and ordered review queue. Next gate: Notes coverage, actual source/outcome review, independent challenge and repeated maintenance. Historical assessments, original horizons and charter/documentary exceptions preserved; no forecast win inferred from metadata.
 - [ ] **33. Operationalise corrections — Partial.** Published procedure and historical corrections retained; 17 Nov fictional applied exercise verifies dated reciprocal trace, original date/position, feed/index/citation effects, source-availability limits and separately approved notification rule. [Receipt](APPLIED-CORRECTION-EXERCISE-2026-11-17.md). Recurring operation and independent review remain open; no false public correction or real notification sent.
 - [ ] **34. Audit historic accuracy and consistency — Open.** Open beyond dated release audits. Evidence/next gate: Exact primary documents/links, chronology, classification and cross-page consistency with dated exceptions; reachability is not factual verification.
 - [ ] **35. Build initial dossier set — Open.** Open. Evidence/next gate: Target six or an explicitly narrower verified scope, including non-SBI systems and Record 003 follow-ups; no volume claim without completed dossiers.
