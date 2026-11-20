@@ -1,0 +1,305 @@
+{
+  "dateIST": "2026-11-20",
+  "baseline": "d884d93b32ac63c0f49c8b2db295b1bf4812a486",
+  "scope": "Dated bounded internal research and mail review; raw sources and mail details private",
+  "originResponses": [
+    {
+      "id": "strium-privacy",
+      "url": "https://strium.org/privacy-policy",
+      "startedUTC": "2026-11-20T16:57:24.159Z",
+      "status": 200,
+      "finalUrl": "https://strium.org/privacy-policy",
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 38136,
+      "sha256": "54926bd8618835e35880185732e750466edd4c6e3438c0e54c95f9f07887d093",
+      "finishedUTC": "2026-11-20T16:57:24.743Z"
+    },
+    {
+      "id": "strium-home",
+      "url": "https://strium.org/",
+      "startedUTC": "2026-11-20T16:57:24.215Z",
+      "status": 200,
+      "finalUrl": "https://strium.org/",
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 64715,
+      "sha256": "698eeeafdc1b586ad0ab1648934aaedba14e5ff3913f7beb5ca8a681091a3670",
+      "finishedUTC": "2026-11-20T16:57:25.183Z"
+    },
+    {
+      "id": "strium-announcement",
+      "url": "https://startale.com/en/news/strium-announcement",
+      "startedUTC": "2026-11-20T16:57:24.216Z",
+      "status": 200,
+      "finalUrl": "https://startale.com/en/news/strium-announcement",
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 103053,
+      "sha256": "fd127565c21c6a7667b6e53dfa936117ca957ea5832cbdf6e3ce89c88a0dce91",
+      "finishedUTC": "2026-11-20T16:57:25.190Z"
+    },
+    {
+      "id": "startale-news",
+      "url": "https://startale.com/en/news",
+      "startedUTC": "2026-11-20T16:57:24.216Z",
+      "status": 200,
+      "finalUrl": "https://startale.com/en/news",
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 241286,
+      "sha256": "d7dccb1070fa9c31662763445ef11f5eed6de796b8d34e56330c2df437d52ce1",
+      "finishedUTC": "2026-11-20T16:57:25.423Z"
+    },
+    {
+      "id": "security-role",
+      "url": "https://startale.com/en/career/5186125008",
+      "startedUTC": "2026-11-20T16:57:25.429Z",
+      "status": 200,
+      "finalUrl": "https://startale.com/en/career/5186125008",
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 142441,
+      "sha256": "16e233c4693c3a2aaedd0af5c5d5de30a0430a8e66ac0f17c654199f3f783772",
+      "finishedUTC": "2026-11-20T16:57:25.944Z"
+    },
+    {
+      "id": "devops",
+      "url": "https://startale.com/en/career/4016929008",
+      "startedUTC": "2026-11-20T16:57:25.430Z",
+      "status": 200,
+      "finalUrl": "https://startale.com/en/career/4016929008",
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 117109,
+      "sha256": "0e68e97731c574a0787e20ee3fd35d5e7be7cc63d2903b8be4a0848cd253b203",
+      "finishedUTC": "2026-11-20T16:57:26.208Z"
+    },
+    {
+      "id": "rust-role",
+      "url": "https://startale.com/en/career/4922565008",
+      "startedUTC": "2026-11-20T16:57:25.431Z",
+      "status": 200,
+      "finalUrl": "https://startale.com/en/career/4922565008",
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 105718,
+      "sha256": "4e8d62f73e23aadd863cab61ab0a2afcf70d1ef9fefedb98ad606dc52c6c8ad4",
+      "finishedUTC": "2026-11-20T16:57:26.493Z"
+    },
+    {
+      "id": "app-doc-index",
+      "url": "https://docs.startale.com/llms.txt",
+      "startedUTC": "2026-11-20T16:57:25.436Z",
+      "status": 200,
+      "finalUrl": "https://docs.startale.com/llms.txt",
+      "contentType": "text/plain; charset=utf-8",
+      "bytes": 4564,
+      "sha256": "3690d9b4317366be6b8ed91e0b32ece022253c3841b9044faeb407a7f20dda1c",
+      "finishedUTC": "2026-11-20T16:57:26.987Z"
+    },
+    {
+      "id": "app-networks",
+      "url": "https://docs.startale.com/concepts/networks",
+      "startedUTC": "2026-11-20T16:57:26.989Z",
+      "status": 200,
+      "finalUrl": "https://docs.startale.com/concepts/networks",
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 149158,
+      "sha256": "f415b5991267a3d7a85f7637021e958c7235f42405a45018dcb10af003e79199",
+      "finishedUTC": "2026-11-20T16:57:27.307Z"
+    },
+    {
+      "id": "fsc-consultation",
+      "url": "https://www.fsc.go.kr/no010101/87838",
+      "startedUTC": "2026-11-20T16:57:26.992Z",
+      "status": 200,
+      "finalUrl": "https://www.fsc.go.kr/no010101/87838",
+      "contentType": "text/html;charset=UTF-8",
+      "bytes": 122841,
+      "sha256": "5d22b3aa199974a9cdd3b61d0d1217247b9673e8ea0d69ba30a4b5984f2a3120",
+      "finishedUTC": "2026-11-20T16:57:29.609Z"
+    },
+    {
+      "id": "fsc-proposal-decree",
+      "url": "https://www.fsc.go.kr/po040301/view?noticeId=4179",
+      "startedUTC": "2026-11-20T16:57:26.990Z",
+      "status": 200,
+      "finalUrl": "https://www.fsc.go.kr/po040301/view?noticeId=4179",
+      "contentType": "text/html;charset=UTF-8",
+      "bytes": 91993,
+      "sha256": "d59e247d2a5906491c8e917d34ad105ef5d3ea67155165ddb0790cf2b46fec8d",
+      "finishedUTC": "2026-11-20T16:57:30.288Z"
+    },
+    {
+      "id": "fsc-preliminary",
+      "url": "https://www.fsc.go.kr/no010101/86295",
+      "startedUTC": "2026-11-20T16:57:26.991Z",
+      "status": 200,
+      "finalUrl": "https://www.fsc.go.kr/no010101/86295",
+      "contentType": "text/html;charset=UTF-8",
+      "bytes": 176748,
+      "sha256": "ce6e034c36cbff7976fbf35f3a6f171e6f9c60ecc7c14094dc8a8df60111ff0f",
+      "finishedUTC": "2026-11-20T16:57:33.341Z"
+    },
+    {
+      "id": "polygon-announcement",
+      "url": "https://polygon.technology/blog/polygon-open-money-stack-us-regulated-payments-platform",
+      "startedUTC": "2026-11-20T16:57:33.352Z",
+      "status": 200,
+      "finalUrl": "https://polygon.technology/blog/polygon-open-money-stack-us-regulated-payments-platform",
+      "contentType": "text/html",
+      "bytes": 246269,
+      "sha256": "688b50e1cabd8ce32f9f7475201f54081cdd08898020e129e4bbb57cd529fabd",
+      "finishedUTC": "2026-11-20T16:57:33.751Z"
+    },
+    {
+      "id": "fsc-notice-index",
+      "url": "https://www.fsc.go.kr/po040301",
+      "startedUTC": "2026-11-20T16:57:33.354Z",
+      "status": 200,
+      "finalUrl": "https://www.fsc.go.kr/po040301",
+      "contentType": "text/html;charset=UTF-8",
+      "bytes": 150571,
+      "sha256": "ffb495ee6dabc817dc0669e323ec8389da7df2cab3ab9ce511a244e24a14d58b",
+      "finishedUTC": "2026-11-20T16:57:34.548Z"
+    },
+    {
+      "id": "fsc-recent-press",
+      "url": "https://www.fsc.go.kr/no010101",
+      "startedUTC": "2026-11-20T16:57:33.354Z",
+      "status": 200,
+      "finalUrl": "https://www.fsc.go.kr/no010101",
+      "contentType": "text/html;charset=UTF-8",
+      "bytes": 126494,
+      "sha256": "3dd3c6c70060612d2e108e393e7d1162bc08b09a704a19920149c0d675d1d3d2",
+      "finishedUTC": "2026-11-20T16:57:34.936Z"
+    },
+    {
+      "id": "fsc-proposal-rule",
+      "url": "https://www.fsc.go.kr/po040301/view?noticeId=4180",
+      "startedUTC": "2026-11-20T16:57:33.353Z",
+      "status": 200,
+      "finalUrl": "https://www.fsc.go.kr/po040301/view?noticeId=4180",
+      "contentType": "text/html;charset=UTF-8",
+      "bytes": 91612,
+      "sha256": "e1d63f1e89e8f6c6cbe3728152447cef12c0e5622f3eba59c3459549d7a06945",
+      "finishedUTC": "2026-11-20T16:57:34.967Z"
+    },
+    {
+      "id": "oms-terms",
+      "url": "https://dashboard.polygon.technology/tos.pdf",
+      "startedUTC": "2026-11-20T16:57:34.973Z",
+      "status": 200,
+      "finalUrl": "https://dashboard.polygon.technology/tos.pdf",
+      "contentType": "application/pdf",
+      "bytes": 233037,
+      "sha256": "cbd531a0cdbe0a4344981b69f8a94716ec753eb9ffebbe4207c61aab9c4e0475",
+      "finishedUTC": "2026-11-20T16:57:35.262Z"
+    },
+    {
+      "id": "coinme-order",
+      "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/dobs/documents/enforcement-orders/2026/100826%20coinme%20settlement%20agreement_redacted.pdf",
+      "startedUTC": "2026-11-20T16:57:34.975Z",
+      "status": 200,
+      "finalUrl": "https://www.pa.gov/content/dam/copapwp-pagov/en/dobs/documents/enforcement-orders/2026/100826%20coinme%20settlement%20agreement_redacted.pdf",
+      "contentType": "application/pdf",
+      "bytes": 666617,
+      "sha256": "c5543408b192107eed4b9ba0e7dd3521516b795d4eed4959088757bb32c3050d",
+      "finishedUTC": "2026-11-20T16:57:35.760Z"
+    },
+    {
+      "id": "occ-chartering",
+      "url": "https://www.occ.gov/topics/charters-and-licensing/de-novo-chartering/index-de-novo-chartering.html",
+      "startedUTC": "2026-11-20T16:57:34.977Z",
+      "status": 200,
+      "finalUrl": "https://www.occ.gov/topics/charters-and-licensing/de-novo-chartering/index-de-novo-chartering.html",
+      "contentType": "text/html",
+      "bytes": 65477,
+      "sha256": "06cf8498ab810cf6c4217e41702eda0d1b465c81fc51d963062d8532a4f833f8",
+      "finishedUTC": "2026-11-20T16:57:36.373Z"
+    },
+    {
+      "id": "georgia-coinme",
+      "url": "https://dbf.georgia.gov/press-releases/2026-10-08/consent-order-entered-coinme-inc",
+      "startedUTC": "2026-11-20T16:57:34.976Z",
+      "status": 200,
+      "finalUrl": "https://dbf.georgia.gov/press-releases/2026-10-08/consent-order-entered-coinme-inc",
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 381194,
+      "sha256": "c5d505e9bf440fddc35001a0ba1518bee7741f340af04268f3b8463a017f3911",
+      "finishedUTC": "2026-11-20T16:57:37.105Z"
+    }
+  ],
+  "fscBoundedSearches": [
+    {
+      "id": "fsc-final-token-search",
+      "url": "https://www.fsc.go.kr/po040200?srchKey=all&srchText=%ED%86%A0%ED%81%B0&srchBeginDt=2026-11-01&srchEndDt=2026-11-20",
+      "at": "2026-11-20T17:03:49.666Z",
+      "status": 200,
+      "sha256": "f2c9d9e4962fd58f3d66986f582e7bad7d9180362482cc00d334fb78cb9ae50f",
+      "bytes": 88744,
+      "links": []
+    },
+    {
+      "id": "fsc-final-permission-search",
+      "url": "https://www.fsc.go.kr/po040200?srchKey=all&srchText=%EC%9E%A5%EC%99%B8%EA%B1%B0%EB%9E%98&srchBeginDt=2026-02-13&srchEndDt=2026-11-20",
+      "at": "2026-11-20T17:03:51.449Z",
+      "status": 200,
+      "sha256": "33aed591adb93a688b82844b70e4e942c0147a391f6c554a5a00871ae568a707",
+      "bytes": 93560,
+      "links": [
+        {
+          "text": "금융투자업규정 일부개정고시",
+          "url": "/po040200/86716?srchCtgry=&curPage=&srchKey=all&srchText=%EC%9E%A5%EC%99%B8%EA%B1%B0%EB%9E%98&srchBeginDt=2026-02-13&srchEndDt=2026-11-20"
+        }
+      ]
+    },
+    {
+      "id": "fsc-press-token-search",
+      "url": "https://www.fsc.go.kr/no010101?srchKey=all&srchText=%ED%86%A0%ED%81%B0%EC%A6%9D%EA%B6%8C&srchBeginDt=2026-11-12&srchEndDt=2026-11-20",
+      "at": "2026-11-20T17:03:52.438Z",
+      "status": 200,
+      "sha256": "21e87c4f47569f08c0bbda0d044d8342d6349b52e8e019849c1f6feb49d17bd0",
+      "bytes": 90309,
+      "links": []
+    }
+  ],
+  "additionalFscRead": {
+    "url": "https://www.fsc.go.kr/po040200/86716",
+    "status": 200,
+    "atUTC": "2026-11-20T17:04:26.258Z",
+    "sha256": "ec26ad02f7fd184b9aad58d9f603d5417f02a6473c3f52d9567b3a00eacc7ecc",
+    "result": "16 April foreign-investor OTC amendment, not October token package or final NXT/KDX permission"
+  },
+  "pdfContinuity": {
+    "coinmeOrderMatchesPreviouslyVisuallyInspected": true,
+    "omsTermsMatchesPreviouslyInspected": true,
+    "omsTermsPage1FreshlyRendered": true
+  },
+  "browserChecks": {
+    "observedAtUTC": "2026-11-20T17:08:13.703Z",
+    "strium": "Rendered English release card 5 Feb2026 plus two Coming soon placeholders and testnet waitlist; no launch inferred",
+    "moneycontrol": "Full article expanded and read, displayed 18 Nov2026 15:23 IST; per-acquisition sum, intentions, banking ambition preserved",
+    "mail": "DKIM active; scoped IP search0; sender-only3 outgoing traces; two Google-internal and one TLS external-SMTP handoff. No DKIM reason or aggregate correlation.",
+    "linkedin": "Freshly reloaded and attempted Company: insufficient connections restriction"
+  },
+  "counts": {
+    "verified": 7,
+    "documented": 2,
+    "partial": 22,
+    "open": 24,
+    "conditional": 5
+  },
+  "phase": "2 active; 1 unfinished",
+  "publication": false,
+  "distribution": false,
+  "accountOrDnsChanges": false,
+  "rawSourcesIncluded": false,
+  "independentReviewComplete": false,
+  "record002DraftHead": "fa781cd7debedc7de581ae7f0ab6a59aa5676aac",
+  "validation": {
+    "localTests": {
+      "passed": 16,
+      "failed": 0
+    },
+    "builtHtmlPagesAudited": 23,
+    "unchangedPublicHtmlXmlFiles": 26,
+    "internalLinksAndPrivateDataCheck": "pass",
+    "preview": "pending exact pushed commit inspection",
+    "production": "unchanged at prior baseline; no new merge yet"
+  }
+}
