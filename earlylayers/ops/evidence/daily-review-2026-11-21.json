@@ -1,0 +1,42 @@
+{
+  "dateIST": "2026-11-21",
+  "observedAtUTC": "2026-11-21T12:58:48.821885+00:00",
+  "baselineMain": "d7adb8388e477fb0178a8965dbf1591ee58493fe",
+  "npmAuditVulnerabilities": {
+    "info": 0,
+    "low": 0,
+    "moderate": 0,
+    "high": 0,
+    "critical": 0,
+    "total": 0
+  },
+  "registryLatestPicomatch": "4.0.7",
+  "lockPicomatchVersions": [
+    "2.3.2",
+    "4.0.7"
+  ],
+  "advisory": {
+    "id": "GHSA-fc5q-39xc-vjpf",
+    "url": "https://github.com/advisories/GHSA-fc5q-39xc-vjpf",
+    "withdrawnAtUTC": "2026-11-18T15:38:56Z",
+    "updatedAtUTC": "2026-11-19T16:07:41Z",
+    "classification": "GitHub withdrawn; not a dependency patch or global hostile-pattern safety assurance"
+  },
+  "dependenciesChanged": false,
+  "issue38": "OPEN under owner interim plan",
+  "mail": {
+    "connector": "requires reauthentication",
+    "browserAccount": "research@earlylayers.xyz",
+    "replySearch": "All folders after17Nov, non-research sender, specified counsel/uva.nl/Vercel domains; no matches",
+    "reportSearch": "All folders after17Nov, actual Google/Microsoft report senders;2historical messages already analysed, no newer report in this scoped result",
+    "newSend": false,
+    "dkimFailureCause": "unresolved"
+  },
+  "counts": {
+    "verified": 7,
+    "documented": 2,
+    "partial": 22,
+    "open": 24,
+    "conditional": 5
+  }
+}

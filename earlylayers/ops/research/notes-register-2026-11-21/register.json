@@ -1,0 +1,446 @@
+{
+  "schemaVersion": 1,
+  "preparedDateIST": "2026-11-21",
+  "sourceCommit": "d7adb8388e477fb0178a8965dbf1591ee58493fe",
+  "purpose": "Internal published-Note judgment inventory with exact source bodies and selected analytical passages. Not fresh fact verification, new signed positions or an exhaustive claim register.",
+  "counts": {
+    "publishedNotes": 10,
+    "selectedJudgments": 10,
+    "notesWithRevisionHistory": 3,
+    "noteFormalForecastsAdded": 0,
+    "existingRecordForecasts": 2,
+    "existingPublishedRecords": 4,
+    "existingRecordAnalyticalUnits": 5,
+    "kindCounts": {
+      "open-question": 3,
+      "analytical-hypothesis": 1,
+      "corrected-historical-claim": 1,
+      "documentary-reading": 4,
+      "carry-forward-assessment": 1
+    }
+  },
+  "existingRecordInventory": "../position-register-2026-11-20/register.json",
+  "notes": [
+    {
+      "id": "EL-NOTE-20260728",
+      "slug": "2026-07-28",
+      "title": "Ondo and Strium aren't in the same layer",
+      "publishedDate": "2026-07-28",
+      "sourceCommit": "d7adb8388e477fb0178a8965dbf1591ee58493fe",
+      "sourcePath": "earlylayers/src/content/notes/2026-07-28.md",
+      "sourceUrl": "https://github.com/pratyush738/EarlyLayers/blob/d7adb8388e477fb0178a8965dbf1591ee58493fe/earlylayers/src/content/notes/2026-07-28.md",
+      "publicUrl": "https://earlylayers.xyz/notes/2026-07-28/",
+      "sourceSha256": "e644ca63b502f23f7e2f875558c772a1c3369ed6494bb39615f2bfebf9c294f1",
+      "bodySha256": "52c7e814f12bf6fccde1a127c8198c63cc374f01575291d5c736e427a25666f6",
+      "bodyVerbatim": "At first glance, Ondo and Strium appear to be pursuing the same opportunity. The distinction becomes clearer once the stack is separated into products and infrastructure.\n\nOndo issues and distributes regulated onchain assets within existing legal frameworks. Strium, per [Startale's announcement](https://startale.com/en/blog/strium-announcement), leaves issuance and custody with regulated entities and positions itself as the exchange layer where those assets trade.\n\nThe interesting question, then, is not whether Strium can become \"the Ondo of Asia.\" It is whether it can become the venue that projects like Ondo eventually need.",
+      "selectedJudgment": {
+        "paragraphNumber": 3,
+        "textVerbatim": "The interesting question, then, is not whether Strium can become \"the Ondo of Asia.\" It is whether it can become the venue that projects like Ondo eventually need.",
+        "sha256": "aea2a25ee0fcade7615c87fe1520460df581cb640c490b86b7c81adf83a84da6",
+        "kind": "open-question",
+        "family": "issuer-versus-venue",
+        "assessment": "Role distinction and venue question, not a prediction of Ondo using Strium."
+      },
+      "declaredSourceCutoff": null,
+      "revisions": [],
+      "relatedRecordUnits": [],
+      "externalSourceUrls": [
+        "https://startale.com/en/blog/strium-announcement"
+      ],
+      "internalLinks": [],
+      "review": {
+        "status": "open",
+        "owner": "Pratyush Ranjan",
+        "trigger": "Exact issuer/venue/custody roles or an actual agreement/product naming both; Strium sponsor descriptions need their own evidence.",
+        "deadline": null,
+        "forecastOutcome": "not-assigned",
+        "externalSourceReverified": false,
+        "independentReviewComplete": false
+      }
+    },
+    {
+      "id": "EL-NOTE-20260729",
+      "slug": "2026-07-29",
+      "title": "Payments before securities",
+      "publishedDate": "2026-07-29",
+      "sourceCommit": "d7adb8388e477fb0178a8965dbf1591ee58493fe",
+      "sourcePath": "earlylayers/src/content/notes/2026-07-29.md",
+      "sourceUrl": "https://github.com/pratyush738/EarlyLayers/blob/d7adb8388e477fb0178a8965dbf1591ee58493fe/earlylayers/src/content/notes/2026-07-29.md",
+      "publicUrl": "https://earlylayers.xyz/notes/2026-07-29/",
+      "sourceSha256": "d070575968237ceea2e9e0eafdcf739af67851bd5ab9e8f2d34b40099ae30f52",
+      "bodySha256": "1768f0890579e677876e55908cce14d7253b897b57d1f17d392f90f9d36cffcb",
+      "bodyVerbatim": "KB Kookmin Bank's integration of Kinexys by J.P. Morgan for blockchain-based cross-border corporate payments — reported by [Yonhap](https://www.theblock.co/post/409702/kb-kookmin-bank-payment-jpmorgans-kinexys), ahead of any announcement from the bank itself — is easy to dismiss as another payments story. I think it points to something broader.\n\nYesterday I asked whether Strium could become the venue that issuers like Ondo eventually need. This sharpens the same question one layer down. Before institutions trade tokenized securities at scale, they need blockchain-native payment rails that settle continuously, integrate with existing banking systems, and work across jurisdictions.\n\nKinexys is not replacing the banking system — it is extending it. It runs on permissioned infrastructure using tokenized deposits, integrates with SWIFT, and touches no public chain. KB Kookmin's rollout keeps existing rails in the loop while adding near-24/7 settlement for corporate USD payments across ten markets.\n\nThat is where institutional adoption is actually happening: not in speculative assets, but in operational infrastructure that reduces settlement friction for real businesses.\n\nIf issuers represent the asset layer and venues the trading layer, Kinexys is the settlement layer beneath both. Markets cannot become onchain before money does.",
+      "selectedJudgment": {
+        "paragraphNumber": 2,
+        "textVerbatim": "Yesterday I asked whether Strium could become the venue that issuers like Ondo eventually need. This sharpens the same question one layer down. Before institutions trade tokenized securities at scale, they need blockchain-native payment rails that settle continuously, integrate with existing banking systems, and work across jurisdictions.",
+        "sha256": "9346cbb73157e8b08b2b1afe8d408e93d562c9cf9786829420f673005e348390",
+        "kind": "analytical-hypothesis",
+        "family": "cash-before-securities",
+        "assessment": "Broad settlement-prerequisite thesis, without a stated deadline, measurable falsifier or demonstrated universal necessity."
+      },
+      "declaredSourceCutoff": null,
+      "revisions": [],
+      "relatedRecordUnits": [],
+      "externalSourceUrls": [
+        "https://www.theblock.co/post/409702/kb-kookmin-bank-payment-jpmorgans-kinexys"
+      ],
+      "internalLinks": [],
+      "review": {
+        "status": "open",
+        "owner": "Pratyush Ranjan",
+        "trigger": "Primary bank/Kinexys rollout scope, actual timing/corridors and evidence challenging the claimed payment prerequisite. The note links secondary reporting while attributing Yonhap; obtain the direct primary record before treating details as verified.",
+        "deadline": null,
+        "forecastOutcome": "not-assigned",
+        "externalSourceReverified": false,
+        "independentReviewComplete": false
+      }
+    },
+    {
+      "id": "EL-NOTE-20260730",
+      "slug": "2026-07-30",
+      "title": "The central bank isn't waiting",
+      "publishedDate": "2026-07-30",
+      "sourceCommit": "d7adb8388e477fb0178a8965dbf1591ee58493fe",
+      "sourcePath": "earlylayers/src/content/notes/2026-07-30.md",
+      "sourceUrl": "https://github.com/pratyush738/EarlyLayers/blob/d7adb8388e477fb0178a8965dbf1591ee58493fe/earlylayers/src/content/notes/2026-07-30.md",
+      "publicUrl": "https://earlylayers.xyz/notes/2026-07-30/",
+      "sourceSha256": "dfbd9f726cddc2969b845bc2715eb1cdc87ea81c211c46a9d706c659a5d98a49",
+      "bodySha256": "c394ea57c709b7ffb1c7507312dff225e3139de61d7aff1aa668c28167393ac6",
+      "bodyVerbatim": "I've been reading tokenization through the private sector — banks, issuers, infrastructure providers. A [speech Governor Ueda gave in March](https://www.boj.or.jp/en/about/press/koen_2026/ko260303a.htm), which I only got to this week, suggests that framing is too narrow. The BOJ has a sandbox underway testing central bank money in current account deposits for domestic interbank and securities settlement on blockchain, with findings feeding into BOJ-NET.\n\nUeda goes further than the sandbox, though. He describes central bank money as the thing that makes different blockchain systems interoperable — the bridge letting payment instruments exchange at par value across systems that otherwise wouldn't connect.\n\nThat is an answer to the question I would have asked. Markets may not need to converge on one settlement asset if central bank money sits underneath all of them. What I don't yet know is whether that holds when the systems above it are privately operated and competing.",
+      "selectedJudgment": {
+        "paragraphNumber": 3,
+        "textVerbatim": "That is an answer to the question I would have asked. Markets may not need to converge on one settlement asset if central bank money sits underneath all of them. What I don't yet know is whether that holds when the systems above it are privately operated and competing.",
+        "sha256": "99cc028ac571512ba48a92a62f7c1047495dde73f299d13c1627eba0bbc3ea80",
+        "kind": "open-question",
+        "family": "central-bank-interoperability",
+        "assessment": "Conditional interpretation of a speech and question about privately competing systems; not an adopted forecast with invented criteria."
+      },
+      "declaredSourceCutoff": null,
+      "revisions": [],
+      "relatedRecordUnits": [],
+      "externalSourceUrls": [
+        "https://www.boj.or.jp/en/about/press/koen_2026/ko260303a.htm"
+      ],
+      "internalLinks": [],
+      "review": {
+        "status": "open",
+        "owner": "Pratyush Ranjan",
+        "trigger": "Exact BOJ speech/prototype scope and actual interoperability evidence; distinguish sandbox plans from observed production.",
+        "deadline": null,
+        "forecastOutcome": "not-assigned",
+        "externalSourceReverified": false,
+        "independentReviewComplete": false
+      }
+    },
+    {
+      "id": "EL-NOTE-20260802",
+      "slug": "2026-08-02",
+      "title": "ODX complicates my SBI thesis",
+      "publishedDate": "2026-08-02",
+      "sourceCommit": "d7adb8388e477fb0178a8965dbf1591ee58493fe",
+      "sourcePath": "earlylayers/src/content/notes/2026-08-02.md",
+      "sourceUrl": "https://github.com/pratyush738/EarlyLayers/blob/d7adb8388e477fb0178a8965dbf1591ee58493fe/earlylayers/src/content/notes/2026-08-02.md",
+      "publicUrl": "https://earlylayers.xyz/notes/2026-08-02/",
+      "sourceSha256": "7b63d0524a300b08371d2ddfc68e2d2b5df6e74fe7c9caccec0db22f37602125",
+      "bodySha256": "f5be4d6e9c89fae893aa342b69a696750329bf5417ad9460d5ba8f97d33efb68",
+      "bodyVerbatim": "Reading [Osaka Digital Exchange's](https://www.odx.co.jp/en/company/) own materials today, I realized I may have left a gap in [Record 004](/research/004-sbi-distribution-thesis/). ODX already operates Japan's first secondary market for security tokens, and [SBI Group holds 59% of its voting rights](https://www.sbigroup.co.jp/english/company/group/odx.html). If SBI already has exposure to a live tokenized securities venue, then investing in Strium may not be a straightforward vertical integration story. It raises a harder question: why build another layer?\n\nThe next thing I want to understand is whether ODX and Strium target different parts of the stack — or whether Record 004 overstates the case for a single integrated strategy.",
+      "selectedJudgment": {
+        "paragraphNumber": 2,
+        "textVerbatim": "The next thing I want to understand is whether ODX and Strium target different parts of the stack — or whether Record 004 overstates the case for a single integrated strategy.",
+        "sha256": "25bc01dd697642aee23063a0081ff63c066dac42116628cd3c9e33fdef4b8ed7",
+        "kind": "open-question",
+        "family": "architecture-description",
+        "assessment": "Challenge to Record 004 architecture description. Later correction is linked history, not a new independent forecast or a scored win."
+      },
+      "declaredSourceCutoff": null,
+      "revisions": [],
+      "relatedRecordUnits": [
+        "EL-POS-004-DISTRIBUTION",
+        "EL-POS-005-METHOD"
+      ],
+      "externalSourceUrls": [
+        "https://www.odx.co.jp/en/company/",
+        "https://www.sbigroup.co.jp/english/company/group/odx.html"
+      ],
+      "internalLinks": [
+        "/research/004-sbi-distribution-thesis/"
+      ],
+      "review": {
+        "status": "open",
+        "owner": "Pratyush Ranjan",
+        "trigger": "Read with Record 004 revisions and Record 005; new architecture evidence must meet the existing compound falsifier, not merely another group partnership.",
+        "deadline": null,
+        "forecastOutcome": "not-assigned",
+        "externalSourceReverified": false,
+        "independentReviewComplete": false
+      }
+    },
+    {
+      "id": "EL-NOTE-20260804",
+      "slug": "2026-08-04",
+      "title": "Distribution now runs both ways",
+      "publishedDate": "2026-08-04",
+      "sourceCommit": "d7adb8388e477fb0178a8965dbf1591ee58493fe",
+      "sourcePath": "earlylayers/src/content/notes/2026-08-04.md",
+      "sourceUrl": "https://github.com/pratyush738/EarlyLayers/blob/d7adb8388e477fb0178a8965dbf1591ee58493fe/earlylayers/src/content/notes/2026-08-04.md",
+      "publicUrl": "https://earlylayers.xyz/notes/2026-08-04/",
+      "sourceSha256": "d312ffb53976faae620005464516cffb89c4257d2c6fc7f0fb0ef24b66036992",
+      "bodySha256": "8917be64ca6429a40288d90306aa775e4759b105796de2fa2668e50fa2af2835",
+      "bodyVerbatim": "I've been treating distribution as a domestic question: how tokenized assets reach Japanese investors. [SBI's July partnership with Ondo](https://www.sbigroup.co.jp/news/2026/0716_16489.html) runs the other way too — it covers tokenizing Japanese assets for global investors on Ondo's platform, not only bringing Ondo's products into Japan.\n\nTwo details matter more than the headline. Issuance runs through Ondo Global Markets (BVI) Limited, and JPYSC is the settlement and collateral asset. So when SBI needed an issuer for tokenized Japanese equities, it went to a third party — not to Strium, and not to ODX, which it controls.\n\nThat complicates [Record 004](/research/004-sbi-distribution-thesis/) further. I'm reading the release properly before I revise it.",
+      "selectedJudgment": {
+        "paragraphNumber": 2,
+        "textVerbatim": "Two details matter more than the headline. Issuance runs through Ondo Global Markets (BVI) Limited, and JPYSC is the settlement and collateral asset. So when SBI needed an issuer for tokenized Japanese equities, it went to a third party — not to Strium, and not to ODX, which it controls.",
+        "sha256": "33c91dca5d73a1e955e5a62bab7e9040f37581b8ea18af12a5bc7bb9975ef4d6",
+        "kind": "corrected-historical-claim",
+        "family": "architecture-description",
+        "assessment": "Original present-tense distribution/JPYSC claims are preserved beneath a 26 September correction notice. Not a current approved finding or forecast."
+      },
+      "declaredSourceCutoff": null,
+      "revisions": [
+        {
+          "date": "2026-09-26",
+          "kind": "Correction",
+          "text": "This note overstated SBI's 16 July release. The release states aims (目指します) and matters under consideration (検討します); it does not describe existing coverage. See the correction in [Record 005](/research/005-announced-isnt-built/#correction-to-our-note-of-4-august-2026). The original text is preserved below."
+        }
+      ],
+      "relatedRecordUnits": [
+        "EL-POS-004-DISTRIBUTION",
+        "EL-POS-005-METHOD"
+      ],
+      "externalSourceUrls": [
+        "https://www.sbigroup.co.jp/news/2026/0716_16489.html"
+      ],
+      "internalLinks": [
+        "/research/004-sbi-distribution-thesis/",
+        "/research/005-announced-isnt-built/#correction-to-our-note-of-4-august-2026"
+      ],
+      "review": {
+        "status": "open",
+        "owner": "Pratyush Ranjan",
+        "trigger": "Preserve original4 August publication, Record 005 correction at its own4 August publication, and26 September notice on this note; assess new evidence separately.",
+        "deadline": null,
+        "forecastOutcome": "not-assigned",
+        "externalSourceReverified": false,
+        "independentReviewComplete": false
+      }
+    },
+    {
+      "id": "EL-NOTE-20260806",
+      "slug": "2026-08-06",
+      "title": "Agorá kept central banks separate",
+      "publishedDate": "2026-08-06",
+      "sourceCommit": "d7adb8388e477fb0178a8965dbf1591ee58493fe",
+      "sourcePath": "earlylayers/src/content/notes/2026-08-06.md",
+      "sourceUrl": "https://github.com/pratyush738/EarlyLayers/blob/d7adb8388e477fb0178a8965dbf1591ee58493fe/earlylayers/src/content/notes/2026-08-06.md",
+      "publicUrl": "https://earlylayers.xyz/notes/2026-08-06/",
+      "sourceSha256": "4306b3911ee81817ba625cabd77a866a619ea5d05e27e0eb1f8689ff08069ff9",
+      "bodySha256": "21fbd3d2c649c89b0084d24426947eb77616c822d692fc2b5b0fa47e2959caa4",
+      "bodyVerbatim": "I finally read the [Project Agorá prototype report](https://www.bis.org/publ/othp110.htm) — published 27 May, ten weeks ago — rather than the explainers. What surprised me wasn't the tokenisation. It was the architecture.\n\nThe prototype runs two layers: a unifying ledger holding tokenised commercial bank deposits, accessible to all participants, and separate jurisdictional ledgers holding tokenised central bank reserves. The report traces this to a business requirement that central banks retain full control over their reserves, and notes the requirement shaped the architecture. It also says the allocation is a design choice for the prototype rather than a fixed constraint — reserves could sit on the unifying ledger instead.\n\nSix Korean banks are in the participant list, including KB Kookmin, which I wrote about last week without knowing it was here. Korea next.",
+      "selectedJudgment": {
+        "paragraphNumber": 2,
+        "textVerbatim": "The prototype runs two layers: a unifying ledger holding tokenised commercial bank deposits, accessible to all participants, and separate jurisdictional ledgers holding tokenised central bank reserves. The report traces this to a business requirement that central banks retain full control over their reserves, and notes the requirement shaped the architecture. It also says the allocation is a design choice for the prototype rather than a fixed constraint — reserves could sit on the unifying ledger instead.",
+        "sha256": "7c50419238b8fa5916fd13b5a57aa570227e2c26f6c84b654ad0d2e1a4b10cc4",
+        "kind": "documentary-reading",
+        "family": "prototype-reserve-control",
+        "assessment": "Dated interpretation of Agorá prototype design and optionality. Does not certify an operating architecture or current participant use."
+      },
+      "declaredSourceCutoff": null,
+      "revisions": [],
+      "relatedRecordUnits": [],
+      "externalSourceUrls": [
+        "https://www.bis.org/publ/othp110.htm"
+      ],
+      "internalLinks": [],
+      "review": {
+        "status": "open",
+        "owner": "Pratyush Ranjan",
+        "trigger": "Versioned BIS report/design updates and deployment evidence; do not convert a prototype diagram or participant list into measured execution.",
+        "deadline": null,
+        "forecastOutcome": "not-assigned",
+        "externalSourceReverified": false,
+        "independentReviewComplete": false
+      }
+    },
+    {
+      "id": "EL-NOTE-20260811",
+      "slug": "2026-08-11",
+      "title": "Korea added the cash leg",
+      "publishedDate": "2026-08-11",
+      "sourceCommit": "d7adb8388e477fb0178a8965dbf1591ee58493fe",
+      "sourcePath": "earlylayers/src/content/notes/2026-08-11.md",
+      "sourceUrl": "https://github.com/pratyush738/EarlyLayers/blob/d7adb8388e477fb0178a8965dbf1591ee58493fe/earlylayers/src/content/notes/2026-08-11.md",
+      "publicUrl": "https://earlylayers.xyz/notes/2026-08-11/",
+      "sourceSha256": "7639d129a75cf87778caa4f2d474b41bb86f15eb063baeb2b3b1522453a86fcf",
+      "bodySha256": "de9450c7c790e96db6e9dee9a17df0f00d0ed592094e4f1d61b11e7a61d9bb0e",
+      "bodyVerbatim": "I went back to Korea's January and March token-securities releases, both Korean-language. In [January](https://www.fsc.go.kr/no010101/86064), the FSC planned three working groups: technology and infrastructure, issuance, and circulation. By the [4 March kick-off](https://www.fsc.go.kr/no010101/86371) there were four — settlement had been added, alongside an explicit policy direction around on-chain payment.\n\nThat change is easy to miss in the broader regulatory rollout, but it changes how I read Korea's design. Settlement was not part of the original three-track structure; it became a workstream before the framework takes effect on 4 February 2027.\n\nThe FSC had targeted July for the subordinate rules and guidelines. Nothing in the FSC newsroom as of today. That's what I'm checking next.",
+      "selectedJudgment": {
+        "paragraphNumber": 2,
+        "textVerbatim": "That change is easy to miss in the broader regulatory rollout, but it changes how I read Korea's design. Settlement was not part of the original three-track structure; it became a workstream before the framework takes effect on 4 February 2027.",
+        "sha256": "6e196bcc69eb7dc3fb090e7a1e9e0b3eb323e5eb1e39395842d876a97f92e426",
+        "kind": "documentary-reading",
+        "family": "korea-cash-workstream",
+        "assessment": "Interpretation of January/March workstream chronology.26 September update links a later dated note; original awaited-rule statement is historical."
+      },
+      "declaredSourceCutoff": null,
+      "revisions": [
+        {
+          "date": "2026-09-26",
+          "kind": "Update",
+          "text": "The July rules are now scheduled for pre-announcement at the end of September; see [Korea scheduled the cash leg last](/notes/2026-09-26/)."
+        }
+      ],
+      "relatedRecordUnits": [],
+      "externalSourceUrls": [
+        "https://www.fsc.go.kr/no010101/86064",
+        "https://www.fsc.go.kr/no010101/86371"
+      ],
+      "internalLinks": [
+        "/notes/2026-09-26/"
+      ],
+      "review": {
+        "status": "open",
+        "owner": "Pratyush Ranjan",
+        "trigger": "Exact rulemaking/final-authorisation developments. Read through26 September and20 November Korean review; neither publication date nor original text is silently renewed.",
+        "deadline": null,
+        "forecastOutcome": "not-assigned",
+        "externalSourceReverified": false,
+        "independentReviewComplete": false
+      }
+    },
+    {
+      "id": "EL-NOTE-20260926",
+      "slug": "2026-09-26",
+      "title": "Korea scheduled the cash leg last",
+      "publishedDate": "2026-09-26",
+      "sourceCommit": "d7adb8388e477fb0178a8965dbf1591ee58493fe",
+      "sourcePath": "earlylayers/src/content/notes/2026-09-26.md",
+      "sourceUrl": "https://github.com/pratyush738/EarlyLayers/blob/d7adb8388e477fb0178a8965dbf1591ee58493fe/earlylayers/src/content/notes/2026-09-26.md",
+      "publicUrl": "https://earlylayers.xyz/notes/2026-09-26/",
+      "sourceSha256": "8aa308bc81ed20adf12f823f8b1c0848c9aa3e31424e5595d4b98c02f4a47729",
+      "bodySha256": "eaec4111968af717211f9ac83a3b815151e6af60b9174533e4ecd171e2c4ecf5",
+      "bodyVerbatim": "I first noted Korea's token-securities working group on 11 August, when settlement had been added to the three original workstreams. I finally read the FSC's [4 September policy direction](https://fsc.go.kr/po010106/87650). The sequencing is the interesting part.\n\nPhase 1, beginning with the law's February 2027 commencement, does not include on-chain settlement. The FSC places on-chain settlement — securities and payment both on blockchain — in Phase 3, ties the payment instrument to stablecoin legislation, and leaves the timing of Phases 2 and 3 variable.\n\nThe sub-rules I was waiting for in July are now scheduled for pre-announcement at the end of September, and are still not on the FSC's legislative-notice list. I'll read them when they land.",
+      "selectedJudgment": {
+        "paragraphNumber": 2,
+        "textVerbatim": "Phase 1, beginning with the law's February 2027 commencement, does not include on-chain settlement. The FSC places on-chain settlement — securities and payment both on blockchain — in Phase 3, ties the payment instrument to stablecoin legislation, and leaves the timing of Phases 2 and 3 variable.",
+        "sha256": "f18e42424e10525d886392ff10e5590d8b958f5f0126e86f785afe92c2daa47a",
+        "kind": "documentary-reading",
+        "family": "korea-cash-workstream",
+        "assessment": "Dated reading of staged policy direction. Later consultation notices do not certify final rules or operational settlement."
+      },
+      "declaredSourceCutoff": null,
+      "revisions": [],
+      "relatedRecordUnits": [],
+      "externalSourceUrls": [
+        "https://fsc.go.kr/po010106/87650"
+      ],
+      "internalLinks": [],
+      "review": {
+        "status": "open",
+        "owner": "Pratyush Ranjan",
+        "trigger": "Definitive final/transitional rules, payment legislation and actual operating cash/security terms.20 November bounded search receipt does not establish exhaustive legal absence.",
+        "deadline": null,
+        "forecastOutcome": "not-assigned",
+        "externalSourceReverified": false,
+        "independentReviewComplete": false
+      }
+    },
+    {
+      "id": "EL-NOTE-20261029",
+      "slug": "2026-10-29",
+      "title": "BlackRock joins the JPYSC workstream",
+      "publishedDate": "2026-10-29",
+      "sourceCommit": "d7adb8388e477fb0178a8965dbf1591ee58493fe",
+      "sourcePath": "earlylayers/src/content/notes/2026-10-29.md",
+      "sourceUrl": "https://github.com/pratyush738/EarlyLayers/blob/d7adb8388e477fb0178a8965dbf1591ee58493fe/earlylayers/src/content/notes/2026-10-29.md",
+      "publicUrl": "https://earlylayers.xyz/notes/2026-10-29/",
+      "sourceSha256": "7c11c5326b468deaa9c451541f72f6a578fe1a2c4f1c7e503c959e553d927a4a",
+      "bodySha256": "ea2caf54380abf5117791c34fdfcf55c0eb3c646449b1f94548f10f6c6ce3355",
+      "bodyVerbatim": "BlackRock's involvement strengthens the commercial case for connecting JPYSC to tokenized funds. The announcement supplies no evidence of an operating connection.\n\nOn 27 October, SBI Holdings and Startale announced an MOU with BlackRock Financial Management and BlackRock Japan to explore connecting tokenized money market funds with JPYSC, the yen-denominated trust-type stablecoin. The [joint release](https://www.sbigroup.co.jp/english/news/pdf/2026/1027_a_en.pdf) sets out three areas of work: technical infrastructure, business and distribution, and regulation and market development. It also describes the collaboration as open to other market participants.\n\nThe [same announcement on Startale's site](https://startale.com/en/blog/blackrock-startale-sbi) names no specific fund, blockchain, launch date or completed settlement. In particular, it does not name BUIDL. Attaching that fund to this agreement would go beyond the release. These are two copies of a joint announcement, not independent confirmations of implementation.\n\nMy reading is that the scope matters more than the brand. Distribution and regulatory work sit alongside the technical connection. That is the right set of problems: moving a token is only one part of making a fund usable by an eligible investor. A working arrangement would also need to explain who can subscribe, how they acquire and redeem the payment asset, and what happens when one side of a transaction cannot complete.\n\nThe currency question also remains open. Yen settlement would not, by itself, turn a dollar-denominated investment into a yen investment or remove foreign-exchange exposure. Once a fund is named, its denomination and any conversion or hedging arrangements will matter as much as the payment token. The announcement does not settle those choices.\n\nThis leaves the distinction in [Record 005](/research/005-announced-isnt-built/) intact. A stronger group of counterparties is evidence of commitment to explore a connection. It does not establish the shared production architecture that would change that record's forward assessment. Nor does an MOU alone establish that the eventual business model will be viable.\n\nThe next useful disclosure would identify the fund and eligible investors, show the subscription and redemption path, and report what was tested with real assets. I would separate a testnet demonstration, a limited production transaction and repeat customer use: each answers a different question. Until those disclosures arrive, I would record this as a new collaboration with a defined work programme. I would not count it as a launched JPYSC settlement service.\n\n*Source cut-off: 29 October 2026. This note assesses the published announcement; the underlying MOU text was not available in the sources reviewed.*",
+      "selectedJudgment": {
+        "paragraphNumber": 6,
+        "textVerbatim": "This leaves the distinction in [Record 005](/research/005-announced-isnt-built/) intact. A stronger group of counterparties is evidence of commitment to explore a connection. It does not establish the shared production architecture that would change that record's forward assessment. Nor does an MOU alone establish that the eventual business model will be viable.",
+        "sha256": "aceed2c5634443933612ee42ffcc5eb8639f339645e6172edf7853b0360eac68",
+        "kind": "carry-forward-assessment",
+        "family": "architecture-description",
+        "assessment": "Reassesses an announced MOU within Record 005 distinction; its reference carries forward the existing architecture forecast rather than creating a third forecast."
+      },
+      "declaredSourceCutoff": "2026-10-29",
+      "revisions": [],
+      "relatedRecordUnits": [
+        "EL-POS-005-FORWARD"
+      ],
+      "externalSourceUrls": [
+        "https://www.sbigroup.co.jp/english/news/pdf/2026/1027_a_en.pdf",
+        "https://startale.com/en/blog/blackrock-startale-sbi"
+      ],
+      "internalLinks": [
+        "/research/005-announced-isnt-built/"
+      ],
+      "review": {
+        "status": "open",
+        "owner": "Pratyush Ranjan",
+        "trigger": "Named fund/eligible investors, applicable terms and real-asset subscription/redemption path. Separate testnet, limited production and repeated use; preserve29 October declared cutoff.",
+        "deadline": null,
+        "forecastOutcome": "not-assigned",
+        "externalSourceReverified": false,
+        "independentReviewComplete": false
+      }
+    },
+    {
+      "id": "EL-NOTE-20261031",
+      "slug": "2026-10-31",
+      "title": "Hong Kong's 24/7 fund market has two clocks",
+      "publishedDate": "2026-10-31",
+      "sourceCommit": "d7adb8388e477fb0178a8965dbf1591ee58493fe",
+      "sourcePath": "earlylayers/src/content/notes/2026-10-31.md",
+      "sourceUrl": "https://github.com/pratyush738/EarlyLayers/blob/d7adb8388e477fb0178a8965dbf1591ee58493fe/earlylayers/src/content/notes/2026-10-31.md",
+      "publicUrl": "https://earlylayers.xyz/notes/2026-10-31/",
+      "sourceSha256": "3d66fca3559507e1bf181e8152f9218de52b857703ddfab4422c222fadf3834d",
+      "bodySha256": "5b7703124d8c78076b8a154cf44144d2fb6f751948ba703c55c39d9fc8fda8a5",
+      "bodyVerbatim": "Hong Kong has opened a real secondary trading channel for tokenised public funds. That is a production development, not another memorandum of understanding. It is not, by itself, evidence that fund redemptions and cash transfers now operate on the same 24-hour clock.\n\nOn 26 October, Hong Kong's Securities and Futures Commission (SFC) [announced](https://apps.sfc.hk/edistributionWeb/gateway/EN/news-and-announcements/news/corporate-news/doc?refNo=26PR174) that around-the-clock secondary trading had begun for two existing SFC-authorised funds: ChinaAMC HKD Digital Money Market Fund and ChinaAMC USD Digital Money Market Fund. The SFC described this as the first secondary trading of tokenised public funds on an SFC-licensed virtual asset trading platform.\n\nThe [joint launch statement from ChinaAMC (Hong Kong) and PantherTrade](https://conventuslaw.com/press-releases/chinaamc-hk-and-panthertrade-launch-worlds-first-24-7-secondary-trading-of-public-digital-funds/), reproduced by Conventus Law, identifies the venue as PantherTrade and the relevant pairs as the HKD fund's Class F / HKD and the USD fund's Class F / USD. The service covers weekends and public holidays, subject to the platform's operating rules. The funds themselves are not new; the additional secondary trading route is.\n\n**The distinction is between a trade and a redemption.** The launch statement says primary-market subscriptions and redemptions remain subject to the funds' offering documents and NAV calculation. Investors can seek to buy or sell existing fund interests through the trading venue outside the manager's normal dealing windows, but this is not a promise that they can redeem directly with the manager at NAV at any hour. Nor does an executed trade, by itself, establish when its cash proceeds become withdrawable outside the platform.\n\nThe SFC's [20 April secondary trading circular](https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/intermediaries/supervision/doc?refNo=26EC23) explains why the distinction matters. Trading venues must provide indicative NAV information and price-deviation alerts; product providers are expected to use best endeavours to arrange market making. The circular specifically warns of thin trading and potentially large premiums or discounts to NAV outside Hong Kong financial-market hours and on weekends. Regulatory safeguards are not observed evidence of consistently tight spreads or deep overnight liquidity.\n\nThe cash infrastructure is a separate question. In its October announcement, the SFC discusses tokenised deposits developed with the Hong Kong Monetary Authority under Project Ensemble as something tokenised funds **could further leverage**. That is a forward-looking direction, not confirmation that this particular trading service already uses an integrated 24/7 tokenised bank-money settlement rail.\n\n**My reading:** this launch deserves more weight than an announced pilot. A licensed trading channel for designated shares of regulated funds has begun operating. But the claim established by the public record is narrower than an always-on fund-and-cash system. The next evidence worth tracking is actual overnight and weekend turnover, bid-ask spreads relative to indicative NAV, the elapsed time from a secondary sale to usable cash outside the venue, and any documented connection to tokenised deposits. Those outcomes would tell us whether extended trading hours translate into materially better capital mobility.\n\n*Source cut-off: 31 October 2026. This note distinguishes regulator and issuer announcements from independently observed volumes, execution quality and end-to-end cash settlement, which were not established by the sources reviewed.*",
+      "selectedJudgment": {
+        "paragraphNumber": 7,
+        "textVerbatim": "**My reading:** this launch deserves more weight than an announced pilot. A licensed trading channel for designated shares of regulated funds has begun operating. But the claim established by the public record is narrower than an always-on fund-and-cash system. The next evidence worth tracking is actual overnight and weekend turnover, bid-ask spreads relative to indicative NAV, the elapsed time from a secondary sale to usable cash outside the venue, and any documented connection to tokenised deposits. Those outcomes would tell us whether extended trading hours translate into materially better capital mobility.",
+        "sha256": "1933406c0be12a561ba28526b4d2e2998ef18034c2a8eea0d396ee810521aad4",
+        "kind": "documentary-reading",
+        "family": "fund-trading-versus-cash",
+        "assessment": "Dated documentary judgment of trading-channel launch and cash/redemption limits. Listed outcome measures are follow-up questions, without promised targets or a forecast deadline."
+      },
+      "declaredSourceCutoff": "2026-10-31",
+      "revisions": [
+        {
+          "date": "2026-10-31",
+          "kind": "Update",
+          "text": "Directly inspected [ChinaAMC Digital OFC's 23 October 2026 announcement filed on HKEX](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1023/2026102301619.pdf), pages 2–4. It identifies Class F HKD and Class F USD and PantherTrade, preserves primary dealing under the prospectus, and makes broker access subject to broker hours. Secondary trades move interests on the platform ledger while the platform remains the direct shareholder. Settlement between platform accounts is generally within one hour, subject to platform rules; brokers may take longer. This is a contractual description, not an observed settlement measurement or a bank-withdrawal guarantee. The original note below is preserved."
+        }
+      ],
+      "relatedRecordUnits": [],
+      "externalSourceUrls": [
+        "https://apps.sfc.hk/edistributionWeb/gateway/EN/news-and-announcements/news/corporate-news/doc?refNo=26PR174",
+        "https://conventuslaw.com/press-releases/chinaamc-hk-and-panthertrade-launch-worlds-first-24-7-secondary-trading-of-public-digital-funds/",
+        "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/intermediaries/supervision/doc?refNo=26EC23",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1023/2026102301619.pdf"
+      ],
+      "internalLinks": [],
+      "review": {
+        "status": "open",
+        "owner": "Pratyush Ranjan",
+        "trigger": "Actual turnover/spreads, elapsed sale-to-usable-cash timing and exact tokenised-deposit linkage. Preserve23 October filing,31 October same-day update and original note text.",
+        "deadline": null,
+        "forecastOutcome": "not-assigned",
+        "externalSourceReverified": false,
+        "independentReviewComplete": false
+      }
+    }
+  ],
+  "programme": {
+    "verified": 7,
+    "documented": 2,
+    "partial": 22,
+    "open": 24,
+    "conditional": 5,
+    "step32": "Partial; Notes inventory subset advanced, independent review and repeated maintenance open",
+    "step60": "Open; one checkpoint does not establish governance cadence"
+  },
+  "limits": "All 10 published Notes inventoried, selecting one central passage per Note. Full bodies, revisions and links retained; not every atomic claim classified. No Note promoted to a formally approved forecast. No public content/source cutoff/position/outcome changed."
+}

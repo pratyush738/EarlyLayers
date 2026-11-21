@@ -1,0 +1,31 @@
+{
+  "dateIST": "2026-11-21",
+  "baselineMain": "d7adb8388e477fb0178a8965dbf1591ee58493fe",
+  "inventoryAssertions": 68,
+  "failures": 0,
+  "recordFileHashesRechecked": 4,
+  "notes": 10,
+  "notesWithRevisions": 3,
+  "noteFormalForecastsAdded": 0,
+  "existingRecordForecasts": 2,
+  "csvRows": 10,
+  "sourceReview": "Not performed in this inventory pass",
+  "independentReview": false,
+  "release": "Pending exact PR/preview and production receipt",
+  "programmeCounts": {
+    "verified": 7,
+    "documented": 2,
+    "partial": 22,
+    "open": 24,
+    "conditional": 5,
+    "step32": "Partial; Notes inventory subset advanced, independent review and repeated maintenance open",
+    "step60": "Open; one checkpoint does not establish governance cadence"
+  },
+  "build": {
+    "testsPassed": 16,
+    "testsFailed": 0,
+    "htmlPagesAudited": 23,
+    "unchangedPublicHtmlXml": 26
+  },
+  "csvAndRelatedUnitChecks": "pass"
+}
