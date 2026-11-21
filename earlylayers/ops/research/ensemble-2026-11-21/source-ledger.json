@@ -1,0 +1,72 @@
+{
+  "preparedDateIST": "2026-11-21",
+  "baselineMain": "0157c116d78bad6f877b413b9cedcbc3d1d7ad34",
+  "candidatePath": "earlylayers/src/content/notes/2026-11-21.md",
+  "candidateSha256": "237799ec5157227a0fc72bd8397de890307538bb2cb218f8d17c37648b8797c8",
+  "bodyWordCount": 542,
+  "sources": [
+    {
+      "id": "H1",
+      "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261102-5/",
+      "atUTC": "2026-11-21T13:11:31.315Z",
+      "status": 200,
+      "finalUrl": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261102-5/",
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 83426,
+      "sha256": "1683627f53485adb48654430fc07cd8721ac219bda435412e2bcbe2ca38bce4a",
+      "publisher": "Hong Kong Monetary Authority",
+      "date": "2026-11-02",
+      "locator": "Opening three paragraphs; pilot/RTGS history; SFC quote",
+      "classification": "Official announcement of pilot capability; not independent measured service-quality evidence"
+    },
+    {
+      "id": "H2",
+      "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261116-4/",
+      "atUTC": "2026-11-21T13:11:31.385Z",
+      "status": 200,
+      "finalUrl": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261116-4/",
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 82225,
+      "sha256": "4ab3c2f3a6a348868887b457df170d54b69d9afbe1439b9267f1db14b63e2032",
+      "publisher": "Hong Kong Monetary Authority",
+      "date": "2026-11-16",
+      "locator": "Opening and interoperability paragraph; quoted Swift statement",
+      "classification": "Official description of exploratory collaboration; not a completed connection/transaction receipt"
+    },
+    {
+      "id": "B1",
+      "url": "https://www.bochk.com/dam/bochk/desktop/top/aboutus/pressrelease2/2026/261102079_Press_Release_EN.pdf",
+      "atUTC": "2026-11-21T13:11:31.385Z",
+      "status": 200,
+      "finalUrl": "https://www.bochk.com/dam/bochk/desktop/top/aboutus/pressrelease2/2026/261102079_Press_Release_EN.pdf",
+      "contentType": "application/pdf",
+      "bytes": 189444,
+      "sha256": "a615cef0c9e8c1ef4496f598f7988697d169998364fa6acb6829f9d09f8d21b7",
+      "publisher": "Bank of China (Hong Kong)",
+      "date": "2026-11-02",
+      "locator": "PDFp1 treasury/fund paragraphs and end-October volume; PDFp2 read for context",
+      "classification": "Participant self-report of transactions; not independent execution or audit data"
+    }
+  ],
+  "rights": "Original concise summaries/analysis and source links only. Full third-party HTML/PDF/screenshots retained privately, not in Git or website. Access is not redistribution permission.",
+  "conflicts": {
+    "dateIST": "2026-11-21",
+    "declaration": "Owner confirmed no relevant interests involving named banks/Swift/Ant and additionally ChinaAMC/its discussed funds",
+    "independentlyVerified": false
+  },
+  "publicationApproval": "Pending exact final text and preview review",
+  "independentReview": "No independent reviewer appointed or sign-off claimed. Programme step31 and separate Polygon gates unchanged.",
+  "scope": "Unnumbered documentary Note; no legal/permissions adequacy, investment recommendation, execution certification or new formal forecast.",
+  "forecastRegisterEntry": {
+    "kind": "documentary-reading",
+    "family": "tokenised-bank-money-and-interoperability",
+    "newForecast": false,
+    "outcome": "not-assigned",
+    "reviewTriggers": [
+      "Actual completed Swift-Ensemble route and applicable terms",
+      "Independent breakdown of post-upgrade frequency/weekend use and customer concentration",
+      "End-to-end liquidity/failure/usable-cash evidence"
+    ],
+    "status": "Proposed publication entry; current ten-Note inventory remains a dated predecessor until actual release"
+  }
+}
