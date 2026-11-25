@@ -93,3 +93,91 @@ The evidence justifies a research record about the strategic logic and execution
 9. [Japan FSA, financial instruments business classification and transferable rights](https://www.fsa.go.jp/en/policy/marketentry/guidebook/reference1.html)
 
 *Documented-source cut-off: 31 October 2026. Some Japanese SBI pages are rendered through JavaScript or indexed content and need a second browser-level link/content check before publication. This is not a completed link, licensing, or onchain audit.*
+
+## Dated research addendum — 3 November 2026
+
+This addendum updates the 31 October evidence inventory above against repository main `26c4544ef7037ab9f769afe509a3ae93b4b8d080`. It supersedes the earlier blanket unknowns only where specified below. The original cut-off and wording remain visible for traceability. Status remains **drafting**; the frontmatter date remains an unapproved placeholder.
+
+### Funding and entity evidence: narrower unknowns
+
+**Documented sponsor closing statement.** Startale's [26 March announcement](https://startale.com/en/blog/sbi-fundraise), opening funding paragraphs, explicitly reports a US$50m second close completing a US$63m Series A. The earlier paragraph describes only SBI's agreement language; it must not imply that no closing statement exists.
+
+**Documented counterparty disclosure.** SBI's [5 June shareholder-meeting notice](https://www.sbigroup.co.jp/investors/share/pdf/28th_convocation_notice.pdf), printed/PDF p.8, describes Startale as an equity-method affiliate. Its p.42 lists Sota Watanabe as a director of **SBI Startale Labs Pte. Ltd.** from September 2025. These narrow the affiliation and entity-name gaps. They do not establish a current Strium operator cap table, its permissions or paid-in capital.
+
+**Documented proposed ratios.** SBI's [1 May results presentation](https://www.sbigroup.co.jp/investors/library/presentation/pdf/presen260501.pdf#page=103), printed p.102 / PDF page 103, gives a planned development JV split of SBI 40% / Startale 60% and marketing JV split of SBI 60% / Startale 40%. The slide says the JVs are planned (設立予定). These are disclosed proposed ratios, not a verified current shareholder register. The slide does not map the development company conclusively to the legal entity above.
+
+### Architecture: sponsor design statements, with attribution limits
+
+Startale's undated [Senior DevOps / Infrastructure Engineer vacancy](https://startale.com/en/career/4016929008), About the Role, explicitly associates Strium with an onchain order book and a trading-specific consensus layer. This is **sponsor design evidence**, not an implementation specification or benchmark.
+
+A related [Senior Rust Blockchain Engineer vacancy](https://startale.com/ja/career/4922565008), About Us / Position Overview / Responsibilities, describes an SBI-partnered exchange project with a custom state transition and consensus layer, and Rust order-book/matching work. The body does **not name Strium**. Connecting every component to Strium is therefore an **inference**, not an established specification. The requirement's Solana/Cosmos SDK/Substrate examples do not identify the project's framework.
+
+The DevOps page also uses production-oriented language, while the Rust page describes early development. Neither is dated. Record this ambiguity; do not use recruitment language to date a launch, establish customers, identify deployed software or infer validator ownership.
+
+### Deployment and comparison decisions
+
+The [Strium homepage](https://strium.org/), Release / waitlist, still describes the testnet as forthcoming when inspected on 3 November. No official chain ID, RPC, explorer, genesis or reproducible deployment was established in the bounded source/search pass. This is an evidence limit, not proof of non-existence.
+
+Startale's [28 October company announcement](https://www.startale.com/en/blog/cb-insights-fintech-100), About Startale Group, still describes Strium as being developed. That sponsor description does not independently resolve deployment maturity.
+
+| Question | Current classification | Evidence still needed |
+| --- | --- | --- |
+| Parent financing and affiliation | Closing reported by Startale; affiliation disclosed by SBI | Current register/accounts if precise ownership or cash completion is asserted |
+| JV ownership and operator identity | Proposed percentages and a candidate legal entity documented; current mapping unknown | Dated entity registration, current shareholders, development/operator agreement |
+| Exchange design | Sponsor description available; related Rust implementation attribution provisional | Versioned specification/code, named framework, reproducible tests |
+| Public testnet and validator control | Unknown | Official endpoint/configuration, observable blocks, validator/admission/governance records |
+| Securities products, permissions and legal/cash finality | Unknown for Strium | Named entity and permission scope; offering/custody/redemption terms; complete settlement path |
+| Repeat external activity and liquidity | Unknown | Executed trades, independent counterparties, depth/spreads, failures and repeat use |
+
+The stronger corporate evidence supports economic alignment; it does not establish the shared operating architecture tested by Record 005's 31 December 2028 falsifier. Records 004/005 and their signed positions remain unchanged. Any eventual public correction needs its own dated, reciprocal trace.
+
+### Publication decision and next handoff
+
+This is a research update, **not a signed position or approval to publish**. Research/editor must next obtain the versioned technical package and entity/ownership mapping; then instrument and permission documents, counterparty corroboration and activity evidence. Editor conflict/holdings review and exact-text approval remain required. Older source-register entries are not automatically reverified by this addendum.
+
+### Follow-up evidence check — 3 November 2026
+
+**Website operator identified.** The [Strium privacy policy](https://strium.org/privacy-policy), last revised February 2026, names SBI Startale Labs Pte. Ltd., registration 202541123H, as the website operator. Its opening paragraph was read in a rendered browser. This identifies a website role, not an authorised trading venue.
+
+**Independent entity identity.** The [ACRA S-entities dataset](https://data.gov.sg/datasets/d_df7d2d661c0c11a7c367c9ee4bf896c1/view), filtered by that UEN in the browser, matches the name, records incorporation on 15 September 2025 and lists Live Company in its 14 October 2026 snapshot. Registration does not establish operations, shareholders, capital or securities permissions. The direct metadata API returned 403; the browser dataset row supplied the corroboration.
+
+**Public developer material has a different scope.** Startale's [documentation index](https://docs.startale.com/llms.txt) and [Networks page](https://docs.startale.com/concepts/networks) describe the App SDK on Soneium and Ethereum. Those endpoints and chain IDs are not Strium network configuration.
+
+The official documentation links to [StartaleGroup on GitHub](https://github.com/StartaleGroup). A scoped repository-name/description search returned no Strium repository. Code search found internal project-name references in the App SDK's workflow templates, including [this file at commit 44c3b0](https://github.com/StartaleGroup/app-sdk/blob/44c3b0616bd6a205eece45450f60a40159984114/.claude-lib/shared/.github/workflows/sync-to-projects.yml). A branch label is not a chain implementation, deployment or activity receipt. The inspected tree's 501 entries are a path inventory, not a full code audit. Private or differently named repositories remain outside this conclusion.
+
+Bounded MAS/FSA and product-term searches established no Strium-specific permission or instrument document; search misses do not prove that authorisations or documents do not exist. No network endpoint was guessed or transaction fabricated. The next handoff is a versioned technical/deployment package, website-to-developer/venue/issuer role map, current ownership evidence, product and permission terms, and independently corroborated usage. No counterparty was contacted.
+
+## Dated source-watch addendum — 5 November 2026
+
+This bounded follow-up refreshes the sources named below against main `2e96a0cc25e63c55e6830b881a72ef69437ea816`, which has separately published Record 003. It preserves the 31 October inventory and 3 November follow-ups as dated history. Record 002 remains **drafting**, with no signed position or publication decision. Earlier sources not named here have not been reverified by this pass.
+
+| Source and exact location | Finding and classification | What it does not establish |
+| --- | --- | --- |
+| [Strium homepage](https://strium.org/), Release and waitlist, inspected 5 November | **Documented public presentation:** release material is forthcoming and the testnet waitlist remains open. Performance and liquidity language elsewhere is **sponsor marketing**. | Public network availability, a dated launch, deployed software, licensed operation or measured activity. |
+| [Startale Senior DevOps / Infrastructure Engineer vacancy](https://startale.com/en/career/4016929008), About Startale / About the Role, undated; inspected 5 November | **Sponsor recruiting claim:** explicitly names Strium, describes an onchain order book and a trading-specific consensus layer, and places the App and Strium in production-oriented operating conditions. | Versioned implementation, launch environment/date, public access, validator control, authorised securities products or independently observed settlement. |
+| [Startale English homepage](https://startale.com/en), Startale in numbers, undated live page; inspected 5 November | **Sponsor metrics for named other products:** JPYSC issuance, Startale App users and Startale Card reservations are separately labelled. | Strium customers, executed trades, market depth, cash settlement, or integration among these products. |
+
+The recruiting page's operational language does not resolve the product site's forthcoming-testnet message. This may reflect different environments or editorial timing; neither explanation is established. The 5 February announcement's internal-PoC/future-testnet account remains historical sponsor evidence, not a current deployment receipt. Scoped official-site searches in this pass did not establish a Strium chain ID, genesis, RPC, explorer or versioned deployment package. This is a search limitation, not proof that no private network or differently named public material exists.
+
+### Focused evidence questions — prepared, not sent
+
+1. **Environment and reproducibility:** What environment does the recruiting page describe: internal PoC, private testnet, public testnet or restricted production? Supply its dated release, chain ID, genesis/configuration, official endpoint/explorer, and a reproducible transaction or test report. Separate publication date from first operation.
+2. **Control and software:** Supply a versioned architecture specification and implementation/release reference, finality assumptions, validator admission and operator roles, upgrade authority, matching/oracle dependencies and recovery tests. A vacancy's technology requirements are not deployed components.
+3. **Entity and instrument:** Map the verified website operator to developer, venue, issuer, broker, custodian and cash-provider roles. Supply current ownership evidence, exact permission entries and scope, and the issued instrument's title, custody, corporate-action, redemption and liquidation terms. An affiliated entity's licence is not transferable evidence.
+4. **Cash, failures and repeat use:** Identify both securities and cash obligations and their legal discharge points. Provide dated settlement/failure/recovery records and independently corroborated repeat non-affiliate activity, with metric definitions and time windows. Do not substitute App users, card reservations or a different stablecoin's issuance for Strium activity.
+
+No counterparty was contacted, paid registry report ordered, account opened, endpoint guessed or transaction fabricated. The website-operator finding from 3 November remains narrower than a venue/issuer/ownership finding. The published Record 003 provides a documentary comparison method; it does not supply missing Strium permissions, product rights or operational receipts. Records 004/005 and their signed text remain unchanged. Publication requires a separately reviewed final argument, current source register and exact-text approval after the central evidence gaps are addressed.
+
+## Dated source-watch addendum — 15 November 2026
+
+This review incorporates released main `7c2ab664ad6136bf9217efe21d0abb161b75bddb` into the existing draft branch, preserving its 31 October / 3 November / 5 November research history. The [bounded source-and-claim ledger](../../../ops/research/record-002-source-watch-2026-11-15.json) records nine currently inspected sources, their HTTP-body hashes, claim classes, locators and limitations. It is an internal research artifact for review, not a signed position or a published update. Record 002 stays **drafting**, with its placeholder date unchanged.
+
+**Rendered presentation, not deployment evidence.** The [Strium homepage](https://strium.org/) still presents a forthcoming testnet and waitlist. After client-side loading, the browser's Release section displays the **5 February 2026 announcement** and two forthcoming placeholders. The initial text extraction did not show that loaded announcement; do not describe the whole section as empty. Neither the loaded historical release nor the waitlist establishes a current reproducible network.
+
+**Recruiting language remains attributed.** The [DevOps vacancy](https://startale.com/en/career/4016929008), About the Role, retains production-oriented descriptions. The newly inspected [Product Security Engineer vacancy](https://startale.com/en/career/5186125008), About the role and Key responsibilities, explicitly names Strium's exchange components and proposed threat-modelling work. These are **sponsor claims**, not an independent audit, completed assessment, actual vulnerability report or operational receipt. Its target start of Q3 2026 is not an established posting date. The [Rust vacancy](https://startale.com/en/career/4922565008), About Us and Position Overview, still does not name Strium in its role body; mapping its implementation details to Strium remains an **inference**.
+
+**Roles and documentation stay bounded.** The [privacy policy](https://strium.org/privacy-policy), opening paragraph, still identifies SBI Startale Labs Pte. Ltd., UEN 202541123H, as website operator and displays a February 2026 revision. This rechecks the site's self-description, not the ACRA register, current shareholders or a venue/issuer permission. The [developer index](https://docs.startale.com/llms.txt) and [Networks page](https://docs.startale.com/concepts/networks) remain scoped to the App and its Soneium/Ethereum networks. Their identifiers are not Strium configuration. The [news index](https://startale.com/en/news) is a limited visible listing, not an exhaustive search of all releases.
+
+**Dated link trace.** A HEAD-only check of the draft's 22 external URLs returned 18 HTTP 200 results and four HTTP 308 redirects from Startale's `/en/blog/` paths to corresponding `/en/news/` paths. Availability alone is not content verification. The [current February announcement](https://startale.com/en/news/strium-announcement) was fetched and read separately; the other three destination bodies were not reverified by that link check. Python 3.9's client raised the redirects as HTTP errors; they are not recorded as missing pages. Prior dated links remain visible for historical trace.
+
+**Publication gate remains unmet.** This pass does not establish versioned Strium code/configuration, observable blocks or a reproducible official endpoint; validator/upgrade authority; current legal-role and ownership mapping; a specified instrument and permissions; complete cash/failure/finality terms; or independently corroborated usage. These are bounded unknowns, not findings of non-existence. Corporate/registry/regulatory sources outside the named current set are carried forward only at their earlier dates. No counterparty contact, signup, paid lookup, transaction, regulatory permission or deployment evidence was fabricated. The evidence supports further attributed research, not promotion to an operating-institutional-venue claim.
