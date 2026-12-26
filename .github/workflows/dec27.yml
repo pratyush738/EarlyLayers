@@ -1,0 +1,88 @@
+name: December 27 approved Note
+on:
+  push:
+    branches: [ops/dec27-release]
+  schedule:
+    - cron: '30 3 27 12 *'
+permissions:
+  contents: read
+  statuses: read
+concurrency: approved-note-50
+env:
+  HEAD_ID: 13fe79c82312b3bfd899cfbdb6fb91bef93c62db
+  GH_REPO: pratyush738/EarlyLayers
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    outputs:
+      due: ${{ steps.date.outputs.due }}
+    steps:
+      - id: date
+        run: |
+          if [[ "$GITHUB_EVENT_NAME" == schedule && $(TZ=Asia/Kolkata date +%F) == 2026-12-27 ]]; then
+            echo due=yes >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        if: steps.date.outputs.due == 'yes' || github.event_name == 'push'
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Verify reviewed tree and Vercel deployment
+        if: steps.date.outputs.due == 'yes' || github.event_name == 'push'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          test "$(git rev-parse HEAD:earlylayers)" = 701591e01bcac4d7502f0a56163417a7ef9b4e01
+          test "$(git diff --name-only 27a4438edf4826ec9db05b47e286bd6fe554b7bd "$HEAD_ID")" = earlylayers/src/content/notes/2026-12-27.md
+          gh api "repos/$GH_REPO/commits/$HEAD_ID/status" | jq -e '.statuses[] | select(.context=="Vercel" and .state=="success" and .target_url=="https://vercel.com/early-layers/early-layers-y9qp/G4SPkDnu5yPEEw35rmaQ9vMLBhC9")' >/dev/null
+          git checkout "$HEAD_ID" -- earlylayers/src/content/notes/2026-12-27.md
+          python3 .github/check-dec27.py
+      - uses: actions/setup-node@v4
+        if: steps.date.outputs.due == 'yes' || github.event_name == 'push'
+        with:
+          node-version: 24
+      - name: Build, audit and recheck citations
+        if: steps.date.outputs.due == 'yes' || github.event_name == 'push'
+        run: |
+          cd earlylayers
+          npm ci --ignore-scripts --no-audit
+          npm test
+          npm run build
+          for file in home/index.html notes/index.html sitemap-0.xml rss.xml; do
+            grep -q '/notes/2026-12-27/' "dist/$file"
+          done
+          grep -q 'No dealer quotes were obtained' dist/notes/2026-12-27/index.html
+          cd ..
+          python3 .github/check-dec27.py
+  release:
+    if: github.event_name == 'schedule' && needs.verify.outputs.due == 'yes'
+    needs: verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      contents: write
+      statuses: read
+      pull-requests: read
+      issues: write
+    steps:
+      - name: Merge only the approved unchanged Note and verify production
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          test "$(TZ=Asia/Kolkata date +%F)" = 2026-12-27
+          gh api "repos/$GH_REPO/pulls/50" | jq -e --arg head "$HEAD_ID" --arg base "$GITHUB_SHA" '.base.ref=="main" and .base.sha==$base and .head.sha==$head and .state=="open" and .draft==false and .changed_files==1' 
+          sha=$(gh api --method PUT "repos/$GH_REPO/pulls/50/merge" -f sha="$HEAD_ID" -f merge_method=squash --jq '.sha')
+          test -n "$sha"
+          for attempt in {1..24}; do
+            if curl -fsS --max-time 10 https://earlylayers.xyz/notes/2026-12-27/ -o note && grep -q 'No dealer quotes were obtained' note &&
+               curl -fsS --max-time 10 https://earlylayers.xyz/rss.xml -o feed && grep -q 'https://earlylayers.xyz/notes/2026-12-27/' feed &&
+               gh api "repos/$GH_REPO/commits/$sha/status" | jq -e '.statuses[] | select(.context=="Vercel" and .state=="success")' >/dev/null; then
+              gh issue comment 11 --body "27 December — approved PR #50 merged at $sha. Vercel passed, [Note](https://earlylayers.xyz/notes/2026-12-27/) and [RSS](https://earlylayers.xyz/rss.xml) checked. [Run](https://github.com/$GH_REPO/actions/runs/$GITHUB_RUN_ID)."
+              exit 0
+            fi
+            sleep 15
+          done
+          echo "::error::Merged $sha but production verification incomplete. Inspect before any further action."
+          exit 1
