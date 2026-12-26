@@ -1,12 +1,13 @@
 name: December 27 approved Note
 on:
   push:
-    branches: [ops/dec27-release]
+    branches: [ops/dec27-live-check]
   schedule:
     - cron: '30 3 27 12 *'
 permissions:
   contents: read
   statuses: read
+  pull-requests: read
 concurrency: approved-note-50
 env:
   HEAD_ID: 13fe79c82312b3bfd899cfbdb6fb91bef93c62db
@@ -37,6 +38,8 @@ jobs:
           test "$(git diff --name-only 27a4438edf4826ec9db05b47e286bd6fe554b7bd "$HEAD_ID")" = earlylayers/src/content/notes/2026-12-27.md
           gh api "repos/$GH_REPO/commits/$HEAD_ID/status" | jq -e '.statuses[] | select(.context=="Vercel" and .state=="success" and .target_url=="https://vercel.com/early-layers/early-layers-y9qp/G4SPkDnu5yPEEw35rmaQ9vMLBhC9")' >/dev/null
           git checkout "$HEAD_ID" -- earlylayers/src/content/notes/2026-12-27.md
+          gh api "repos/$GH_REPO/git/ref/heads/main" --jq .object.sha
+          gh api "repos/$GH_REPO/pulls/50" | jq -e --arg head "$HEAD_ID" '.base.ref=="main" and .head.sha==$head and .state=="open" and .draft==false and .changed_files==1'
           python3 .github/check-dec27.py
       - uses: actions/setup-node@v4
         if: steps.date.outputs.due == 'yes' || github.event_name == 'push'
@@ -72,7 +75,8 @@ jobs:
         run: |
           set -euo pipefail
           test "$(TZ=Asia/Kolkata date +%F)" = 2026-12-27
-          gh api "repos/$GH_REPO/pulls/50" | jq -e --arg head "$HEAD_ID" --arg base "$GITHUB_SHA" '.base.ref=="main" and .base.sha==$base and .head.sha==$head and .state=="open" and .draft==false and .changed_files==1' 
+          test "$(gh api "repos/$GH_REPO/git/ref/heads/main" --jq .object.sha)" = "$GITHUB_SHA"
+          gh api "repos/$GH_REPO/pulls/50" | jq -e --arg head "$HEAD_ID" '.base.ref=="main" and .head.sha==$head and .state=="open" and .draft==false and .changed_files==1'
           sha=$(gh api --method PUT "repos/$GH_REPO/pulls/50/merge" -f sha="$HEAD_ID" -f merge_method=squash --jq '.sha')
           test -n "$sha"
           for attempt in {1..24}; do
