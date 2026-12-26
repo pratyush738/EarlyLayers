@@ -52,10 +52,19 @@ def check_source(url):
     spec = DATA['sources'][direct]
     with tempfile.TemporaryDirectory() as folder:
         target = Path(folder) / 'source'
-        status = subprocess.check_output([
+        request = [
             'curl', '-q', '-fsSL', '--proto', '=https', '--proto-redir', '=https',
             '--max-time', '45', '--retry', '2', '--max-redirs', '4',
-            '-o', str(target), '-w', '%{http_code} %{url_effective}', direct], text=True)
+            '-o', str(target), '-w', '%{http_code} %{url_effective}', direct]
+        try:
+            status = subprocess.check_output(request, text=True)
+        except subprocess.CalledProcessError as error:
+            # Some hosted resolvers fail on the Korean law portal. Retry DNS
+            # only, preserving the exact HTTPS origin and certificate checks.
+            if error.returncode != 6 or spec['document'] != 'K5':
+                raise
+            status = subprocess.check_output(request + [
+                '--doh-url', 'https://dns.google/dns-query'], text=True)
         require(status == '200 ' + spec['destination'], 'Unexpected destination: ' + status)
         data = target.read_bytes()
     if 'start' in spec:
