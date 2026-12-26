@@ -54,17 +54,19 @@ def check_source(url):
         target = Path(folder) / 'source'
         request = [
             'curl', '-q', '-fsSL', '--proto', '=https', '--proto-redir', '=https',
-            '--max-time', '45', '--retry', '2', '--max-redirs', '4',
+            '--connect-timeout', '12', '--max-time', '45', '--retry', '2', '--max-redirs', '4',
             '-o', str(target), '-w', '%{http_code} %{url_effective}', direct]
+        # Resolve the Korean legislative portal over HTTPS on hosted runners.
+        # Retain the original host, TLS checks, document URL and fingerprint.
+        primary = request.copy()
+        if spec['document'] == 'K5':
+            primary += ['--doh-url', 'https://dns.google/dns-query']
         try:
-            status = subprocess.check_output(request, text=True)
+            status = subprocess.check_output(primary, text=True)
         except subprocess.CalledProcessError as error:
-            # Some hosted resolvers fail on the Korean law portal. Retry DNS
-            # only, preserving the exact HTTPS origin and certificate checks.
-            if error.returncode != 6 or spec['document'] != 'K5':
+            if error.returncode not in (6, 7, 28) or spec['document'] != 'K5':
                 raise
-            status = subprocess.check_output(request + [
-                '--doh-url', 'https://dns.google/dns-query'], text=True)
+            status = subprocess.check_output(request, text=True)
         require(status == '200 ' + spec['destination'], 'Unexpected destination: ' + status)
         data = target.read_bytes()
     if 'start' in spec:
