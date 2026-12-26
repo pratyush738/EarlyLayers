@@ -1,0 +1,631 @@
+{
+  "modelVersion": "0.1-draft",
+  "datasetId": "SET-R002-WATCH-20261115",
+  "datasetVersion": 1,
+  "asOfLocalDate": "2026-11-15",
+  "timezone": "Asia/Kolkata",
+  "baseMain": "7c2ab664ad6136bf9217efe21d0abb161b75bddb",
+  "status": "internal source-watch subset for review; Record 002 remains drafting",
+  "scope": "Nine directly inspected current pages; other draft URLs receive availability checks only. Corporate/registry/regulatory history is not refreshed.",
+  "sources": [
+    {
+      "id": "SRC-STRIUM-HOME",
+      "version": 1,
+      "title": "Strium homepage",
+      "publisher": "SBI Startale Labs as stated by the site",
+      "language": "en",
+      "url": "https://strium.org/",
+      "displayedDate": null,
+      "dateLimits": "Page display only; no inferred legal effective date. Null means a publication/revision date was not established.",
+      "retrievedAtUTC": "2026-11-14T19:17:00.816497+00:00",
+      "lastInspectedLocalDate": "2026-11-15",
+      "freshness": "rechecked",
+      "inspection": {
+        "method": "Primary page text and fresh HTTP response; browser only where specified in locator",
+        "locator": "Release and Stay in the loop; browser inspected after client-side release loading",
+        "httpStatus": 200
+      },
+      "artifact": {
+        "sha256": "698eeeafdc1b586ad0ab1648934aaedba14e5ff3913f7beb5ca8a681091a3670",
+        "byteLength": 64715,
+        "hashScope": "HTTP response body bytes; not a rendered-page or whole-site archive",
+        "storage": "Restricted local working copy only; no raw source committed or off-device archive verified"
+      },
+      "rights": "Public access observed; reuse/redistribution licence not cleared. Link and bounded paraphrase only.",
+      "predecessor": null,
+      "changeNote": "First structured entry in this source-watch subset; earlier unstructured research is retained separately."
+    },
+    {
+      "id": "SRC-STRIUM-PRIVACY",
+      "version": 1,
+      "title": "Strium privacy policy",
+      "publisher": "SBI Startale Labs as stated by the site",
+      "language": "en",
+      "url": "https://strium.org/privacy-policy",
+      "displayedDate": "February 2026",
+      "dateLimits": "Page display only; no inferred legal effective date. Null means a publication/revision date was not established.",
+      "retrievedAtUTC": "2026-11-14T19:17:01.161983+00:00",
+      "lastInspectedLocalDate": "2026-11-15",
+      "freshness": "rechecked",
+      "inspection": {
+        "method": "Primary page text and fresh HTTP response; browser only where specified in locator",
+        "locator": "Opening paragraph; normal browser also inspected",
+        "httpStatus": 200
+      },
+      "artifact": {
+        "sha256": "46a59741a17722066637a47488d6093784e5c9054fe1b92eb343998d8ba9ef1d",
+        "byteLength": 38136,
+        "hashScope": "HTTP response body bytes; not a rendered-page or whole-site archive",
+        "storage": "Restricted local working copy only; no raw source committed or off-device archive verified"
+      },
+      "rights": "Public access observed; reuse/redistribution licence not cleared. Link and bounded paraphrase only.",
+      "predecessor": null,
+      "changeNote": "First structured entry in this source-watch subset; earlier unstructured research is retained separately."
+    },
+    {
+      "id": "SRC-STARTALE-DEVOPS",
+      "version": 1,
+      "title": "Senior DevOps / Infrastructure Engineer",
+      "publisher": "Startale",
+      "language": "en",
+      "url": "https://startale.com/en/career/4016929008",
+      "displayedDate": null,
+      "dateLimits": "Page display only; no inferred legal effective date. Null means a publication/revision date was not established.",
+      "retrievedAtUTC": "2026-11-14T19:17:02.339480+00:00",
+      "lastInspectedLocalDate": "2026-11-15",
+      "freshness": "rechecked",
+      "inspection": {
+        "method": "Primary page text and fresh HTTP response; browser only where specified in locator",
+        "locator": "About Startale / About the Role; primary page text inspected",
+        "httpStatus": 200
+      },
+      "artifact": {
+        "sha256": "78a4f34cce25cf548b3aea867f72a262604af7fd03ab118c132609ec1b6aba8f",
+        "byteLength": 117766,
+        "hashScope": "HTTP response body bytes; not a rendered-page or whole-site archive",
+        "storage": "Restricted local working copy only; no raw source committed or off-device archive verified"
+      },
+      "rights": "Public access observed; reuse/redistribution licence not cleared. Link and bounded paraphrase only.",
+      "predecessor": null,
+      "changeNote": "First structured entry in this source-watch subset; earlier unstructured research is retained separately."
+    },
+    {
+      "id": "SRC-STARTALE-SECURITY",
+      "version": 1,
+      "title": "Product Security Engineer",
+      "publisher": "Startale",
+      "language": "en",
+      "url": "https://startale.com/en/career/5186125008",
+      "displayedDate": null,
+      "dateLimits": "Page display only; no inferred legal effective date. Null means a publication/revision date was not established.",
+      "retrievedAtUTC": "2026-11-14T19:17:03.456848+00:00",
+      "lastInspectedLocalDate": "2026-11-15",
+      "freshness": "rechecked",
+      "inspection": {
+        "method": "Primary page text and fresh HTTP response; browser only where specified in locator",
+        "locator": "About the role, Key responsibilities, Target start date; browser also inspected",
+        "httpStatus": 200
+      },
+      "artifact": {
+        "sha256": "2f64ae4e3fde8a4b531d806ce1cf580ccaa82a0de5f427737866960e5170a490",
+        "byteLength": 119972,
+        "hashScope": "HTTP response body bytes; not a rendered-page or whole-site archive",
+        "storage": "Restricted local working copy only; no raw source committed or off-device archive verified"
+      },
+      "rights": "Public access observed; reuse/redistribution licence not cleared. Link and bounded paraphrase only.",
+      "predecessor": null,
+      "changeNote": "First structured entry in this source-watch subset; earlier unstructured research is retained separately."
+    },
+    {
+      "id": "SRC-STARTALE-RUST",
+      "version": 1,
+      "title": "Senior Rust Blockchain Engineer",
+      "publisher": "Startale",
+      "language": "en",
+      "url": "https://startale.com/en/career/4922565008",
+      "displayedDate": null,
+      "dateLimits": "Page display only; no inferred legal effective date. Null means a publication/revision date was not established.",
+      "retrievedAtUTC": "2026-11-14T19:17:04.493146+00:00",
+      "lastInspectedLocalDate": "2026-11-15",
+      "freshness": "rechecked",
+      "inspection": {
+        "method": "Primary page text and fresh HTTP response; browser only where specified in locator",
+        "locator": "About Us, Position Overview, Requirements; role body distinguished from shared navigation",
+        "httpStatus": 200
+      },
+      "artifact": {
+        "sha256": "3a0367ae03e78a4f7d79dac548003e255f535c517513d9372dc8964278406bc5",
+        "byteLength": 106375,
+        "hashScope": "HTTP response body bytes; not a rendered-page or whole-site archive",
+        "storage": "Restricted local working copy only; no raw source committed or off-device archive verified"
+      },
+      "rights": "Public access observed; reuse/redistribution licence not cleared. Link and bounded paraphrase only.",
+      "predecessor": null,
+      "changeNote": "First structured entry in this source-watch subset; earlier unstructured research is retained separately."
+    },
+    {
+      "id": "SRC-STARTALE-DOCS-INDEX",
+      "version": 1,
+      "title": "Startale documentation index",
+      "publisher": "Startale",
+      "language": "en",
+      "url": "https://docs.startale.com/llms.txt",
+      "displayedDate": null,
+      "dateLimits": "Page display only; no inferred legal effective date. Null means a publication/revision date was not established.",
+      "retrievedAtUTC": "2026-11-14T19:17:05.289309+00:00",
+      "lastInspectedLocalDate": "2026-11-15",
+      "freshness": "rechecked",
+      "inspection": {
+        "method": "Primary page text and fresh HTTP response; browser only where specified in locator",
+        "locator": "Opening scope description and Concepts / Networks link",
+        "httpStatus": 200
+      },
+      "artifact": {
+        "sha256": "3690d9b4317366be6b8ed91e0b32ece022253c3841b9044faeb407a7f20dda1c",
+        "byteLength": 4564,
+        "hashScope": "HTTP response body bytes; not a rendered-page or whole-site archive",
+        "storage": "Restricted local working copy only; no raw source committed or off-device archive verified"
+      },
+      "rights": "Public access observed; reuse/redistribution licence not cleared. Link and bounded paraphrase only.",
+      "predecessor": null,
+      "changeNote": "First structured entry in this source-watch subset; earlier unstructured research is retained separately."
+    },
+    {
+      "id": "SRC-STARTALE-NETWORKS",
+      "version": 1,
+      "title": "Networks — Startale Documentation",
+      "publisher": "Startale",
+      "language": "en",
+      "url": "https://docs.startale.com/concepts/networks",
+      "displayedDate": null,
+      "dateLimits": "Page display only; no inferred legal effective date. Null means a publication/revision date was not established.",
+      "retrievedAtUTC": "2026-11-14T19:17:06.016498+00:00",
+      "lastInspectedLocalDate": "2026-11-15",
+      "freshness": "rechecked",
+      "inspection": {
+        "method": "Primary page text and fresh HTTP response; browser only where specified in locator",
+        "locator": "Network tables and testing scope",
+        "httpStatus": 200
+      },
+      "artifact": {
+        "sha256": "0169dca7b774c0fb11a59857ae6b6ee6dd7a61d3fb69852e9c56b1a286b04bb3",
+        "byteLength": 146309,
+        "hashScope": "HTTP response body bytes; not a rendered-page or whole-site archive",
+        "storage": "Restricted local working copy only; no raw source committed or off-device archive verified"
+      },
+      "rights": "Public access observed; reuse/redistribution licence not cleared. Link and bounded paraphrase only.",
+      "predecessor": null,
+      "changeNote": "First structured entry in this source-watch subset; earlier unstructured research is retained separately."
+    },
+    {
+      "id": "SRC-STARTALE-NEWS",
+      "version": 1,
+      "title": "Startale news index",
+      "publisher": "Startale",
+      "language": "en",
+      "url": "https://startale.com/en/news",
+      "displayedDate": null,
+      "dateLimits": "Page display only; no inferred legal effective date. Null means a publication/revision date was not established.",
+      "retrievedAtUTC": "2026-11-14T19:17:06.889385+00:00",
+      "lastInspectedLocalDate": "2026-11-15",
+      "freshness": "rechecked",
+      "inspection": {
+        "method": "Primary page text and fresh HTTP response; browser only where specified in locator",
+        "locator": "Visible initial listing only; not all 73 articles or Load more results",
+        "httpStatus": 200
+      },
+      "artifact": {
+        "sha256": "587effae048d0701c9343e9c3117b101bd7c85de75370dc76d73101d82cdc0b0",
+        "byteLength": 240105,
+        "hashScope": "HTTP response body bytes; not a rendered-page or whole-site archive",
+        "storage": "Restricted local working copy only; no raw source committed or off-device archive verified"
+      },
+      "rights": "Public access observed; reuse/redistribution licence not cleared. Link and bounded paraphrase only.",
+      "predecessor": null,
+      "changeNote": "First structured entry in this source-watch subset; earlier unstructured research is retained separately."
+    },
+    {
+      "id": "SRC-STARTALE-ANNOUNCEMENT-CURRENT",
+      "version": 1,
+      "title": "Strium announcement",
+      "publisher": "Startale",
+      "language": "en",
+      "url": "https://startale.com/en/news/strium-announcement",
+      "displayedDate": "2026-02-05",
+      "dateLimits": "Page display only; no inferred legal effective date. Null means a publication/revision date was not established.",
+      "retrievedAtUTC": "2026-11-14T19:18:43.565660+00:00",
+      "lastInspectedLocalDate": "2026-11-15",
+      "freshness": "rechecked",
+      "inspection": {
+        "method": "Primary page text and fresh HTTP response; browser only where specified in locator",
+        "locator": "Dated introduction and From Vision to Execution section; current /en/news/ path",
+        "httpStatus": 200
+      },
+      "artifact": {
+        "sha256": "564c50d61a696eae022af3e787bc236ed38a48e57a0f6b435d32a526f71404ef",
+        "byteLength": 103710,
+        "hashScope": "HTTP response body bytes; not a rendered-page or whole-site archive",
+        "storage": "Restricted local working copy only; no raw source committed or off-device archive verified"
+      },
+      "rights": "Public access observed; reuse/redistribution licence not cleared. Link and bounded paraphrase only.",
+      "predecessor": null,
+      "changeNote": "First structured entry in this source-watch subset; earlier unstructured research is retained separately."
+    }
+  ],
+  "claims": [
+    {
+      "id": "CLM-R002-WATCH-001",
+      "version": 1,
+      "classification": "documented",
+      "statement": "The rendered homepage retains a forthcoming-testnet waitlist and loads its February announcement alongside forthcoming release placeholders.",
+      "evidenceCutoffLocalDate": "2026-11-15",
+      "evidence": [
+        {
+          "sourceId": "SRC-STRIUM-HOME",
+          "sourceVersion": 1,
+          "locator": "Release / Stay in the loop",
+          "relationship": "supports"
+        }
+      ],
+      "limits": "Presentation only; initial extracted HTML missed the client-loaded card. No deployment inference.",
+      "reviewState": "prepared for editor/research review; no independent sign-off",
+      "predecessor": null
+    },
+    {
+      "id": "CLM-R002-WATCH-002",
+      "version": 1,
+      "classification": "sponsor_claim",
+      "statement": "The DevOps vacancy describes Strium-specific exchange infrastructure using production-oriented language.",
+      "evidenceCutoffLocalDate": "2026-11-15",
+      "evidence": [
+        {
+          "sourceId": "SRC-STARTALE-DEVOPS",
+          "sourceVersion": 1,
+          "locator": "About the Role",
+          "relationship": "supports"
+        }
+      ],
+      "limits": "Undated recruiting statement; not independently observed operation or implementation proof.",
+      "reviewState": "prepared for editor/research review; no independent sign-off",
+      "predecessor": null
+    },
+    {
+      "id": "CLM-R002-WATCH-003",
+      "version": 1,
+      "classification": "sponsor_claim",
+      "statement": "The Security Engineer vacancy names Strium components and security responsibilities.",
+      "evidenceCutoffLocalDate": "2026-11-15",
+      "evidence": [
+        {
+          "sourceId": "SRC-STARTALE-SECURITY",
+          "sourceVersion": 1,
+          "locator": "About the role / Key responsibilities",
+          "relationship": "supports"
+        }
+      ],
+      "limits": "Responsibilities do not demonstrate completed testing, audit or launch. Q3 2026 target start is not a posting date.",
+      "reviewState": "prepared for editor/research review; no independent sign-off",
+      "predecessor": null
+    },
+    {
+      "id": "CLM-R002-WATCH-004",
+      "version": 1,
+      "classification": "inference",
+      "statement": "Attribution of the Rust role body to Strium remains provisional.",
+      "evidenceCutoffLocalDate": "2026-11-15",
+      "evidence": [
+        {
+          "sourceId": "SRC-STARTALE-RUST",
+          "sourceVersion": 1,
+          "locator": "About Us / Position Overview",
+          "relationship": "supports"
+        },
+        {
+          "sourceId": "SRC-STARTALE-DEVOPS",
+          "sourceVersion": 1,
+          "locator": "About the Role",
+          "relationship": "context"
+        }
+      ],
+      "limits": "Strium appears in shared navigation, not in the Rust role body; framework examples are not deployed-stack identifiers.",
+      "reviewState": "prepared for editor/research review; no independent sign-off",
+      "predecessor": null
+    },
+    {
+      "id": "CLM-R002-WATCH-005",
+      "version": 1,
+      "classification": "documented",
+      "statement": "The policy identifies SBI Startale Labs Pte. Ltd., registration 202541123H, as website operator.",
+      "evidenceCutoffLocalDate": "2026-11-15",
+      "evidence": [
+        {
+          "sourceId": "SRC-STRIUM-PRIVACY",
+          "sourceVersion": 1,
+          "locator": "Opening paragraph",
+          "relationship": "supports"
+        }
+      ],
+      "limits": "Website self-identification, not a fresh registry, ownership or permission check. February 2026 is displayed revision wording.",
+      "reviewState": "prepared for editor/research review; no independent sign-off",
+      "predecessor": null
+    },
+    {
+      "id": "CLM-R002-WATCH-006",
+      "version": 1,
+      "classification": "documented",
+      "statement": "The inspected developer index and Networks page concern the App and Soneium/Ethereum networks.",
+      "evidenceCutoffLocalDate": "2026-11-15",
+      "evidence": [
+        {
+          "sourceId": "SRC-STARTALE-DOCS-INDEX",
+          "sourceVersion": 1,
+          "locator": "Opening scope / Concepts",
+          "relationship": "supports"
+        },
+        {
+          "sourceId": "SRC-STARTALE-NETWORKS",
+          "sourceVersion": 1,
+          "locator": "Network tables / testing scope",
+          "relationship": "supports"
+        }
+      ],
+      "limits": "This bounded pair does not establish Strium endpoints or absence of differently named/private developer material.",
+      "reviewState": "prepared for editor/research review; no independent sign-off",
+      "predecessor": null
+    },
+    {
+      "id": "CLM-R002-WATCH-007",
+      "version": 1,
+      "classification": "sponsor_claim",
+      "statement": "The February release describes internal proofs of concept and future testnet/commercial development.",
+      "evidenceCutoffLocalDate": "2026-11-15",
+      "evidence": [
+        {
+          "sourceId": "SRC-STARTALE-ANNOUNCEMENT-CURRENT",
+          "sourceVersion": 1,
+          "locator": "Dated introduction / From Vision to Execution",
+          "relationship": "supports"
+        }
+      ],
+      "limits": "Historical sponsor account; current retrieval does not turn it into a current deployment receipt.",
+      "reviewState": "prepared for editor/research review; no independent sign-off",
+      "predecessor": null
+    },
+    {
+      "id": "CLM-R002-WATCH-008",
+      "version": 1,
+      "classification": "inference",
+      "statement": "The differing product and recruiting descriptions do not resolve launch maturity.",
+      "evidenceCutoffLocalDate": "2026-11-15",
+      "evidence": [
+        {
+          "sourceId": "SRC-STRIUM-HOME",
+          "sourceVersion": 1,
+          "locator": "Release / Stay in the loop",
+          "relationship": "supports"
+        },
+        {
+          "sourceId": "SRC-STARTALE-DEVOPS",
+          "sourceVersion": 1,
+          "locator": "About the Role",
+          "relationship": "supports"
+        },
+        {
+          "sourceId": "SRC-STARTALE-SECURITY",
+          "sourceVersion": 1,
+          "locator": "Key responsibilities",
+          "relationship": "qualifies"
+        }
+      ],
+      "limits": "Different environments, stale wording and editorial timing are possible explanations, not established facts.",
+      "reviewState": "prepared for editor/research review; no independent sign-off",
+      "predecessor": null
+    },
+    {
+      "id": "CLM-R002-WATCH-009",
+      "version": 1,
+      "classification": "unknown",
+      "statement": "A reproducible Strium network, control structure, instrument/permission/cash path and independently corroborated use are not established in this subset.",
+      "evidenceCutoffLocalDate": "2026-11-15",
+      "evidence": [
+        {
+          "sourceId": "SRC-STRIUM-HOME",
+          "sourceVersion": 1,
+          "locator": "Product / Release / waitlist",
+          "relationship": "context"
+        },
+        {
+          "sourceId": "SRC-STARTALE-NETWORKS",
+          "sourceVersion": 1,
+          "locator": "Scope and network tables",
+          "relationship": "context"
+        },
+        {
+          "sourceId": "SRC-STARTALE-NEWS",
+          "sourceVersion": 1,
+          "locator": "Initial visible listing",
+          "relationship": "context"
+        }
+      ],
+      "limits": "No exhaustive registry, code, news archive or counterparty audit. Search misses do not prove non-existence.",
+      "reviewState": "prepared for editor/research review; no independent sign-off",
+      "predecessor": null
+    }
+  ],
+  "linkAvailability": {
+    "at": "2026-11-14T19:19:14.630680+00:00",
+    "method": "HEAD only",
+    "contentVerification": false,
+    "results": [
+      {
+        "url": "https://data.gov.sg/datasets/d_df7d2d661c0c11a7c367c9ee4bf896c1/view",
+        "status": 200,
+        "finalUrl": "https://data.gov.sg/datasets/d_df7d2d661c0c11a7c367c9ee4bf896c1/view",
+        "method": "HEAD",
+        "contentVerified": false
+      },
+      {
+        "url": "https://docs.startale.com/concepts/networks",
+        "status": 200,
+        "finalUrl": "https://docs.startale.com/concepts/networks",
+        "method": "HEAD",
+        "contentVerified": false
+      },
+      {
+        "url": "https://docs.startale.com/llms.txt",
+        "status": 200,
+        "finalUrl": "https://docs.startale.com/llms.txt",
+        "method": "HEAD",
+        "contentVerified": false
+      },
+      {
+        "url": "https://github.com/StartaleGroup",
+        "status": 200,
+        "finalUrl": "https://github.com/StartaleGroup",
+        "method": "HEAD",
+        "contentVerified": false
+      },
+      {
+        "url": "https://github.com/StartaleGroup/app-sdk/blob/44c3b0616bd6a205eece45450f60a40159984114/.claude-lib/shared/.github/workflows/sync-to-projects.yml",
+        "status": 200,
+        "finalUrl": "https://github.com/StartaleGroup/app-sdk/blob/44c3b0616bd6a205eece45450f60a40159984114/.claude-lib/shared/.github/workflows/sync-to-projects.yml",
+        "method": "HEAD",
+        "contentVerified": false
+      },
+      {
+        "url": "https://startale.com/en",
+        "status": 200,
+        "finalUrl": "https://startale.com/en",
+        "method": "HEAD",
+        "contentVerified": false
+      },
+      {
+        "url": "https://startale.com/en/blog/sbi-fundraise",
+        "status": 308,
+        "method": "HEAD",
+        "contentVerified": false,
+        "recheckStatus": 308,
+        "redirectLocation": "/en/news/sbi-fundraise"
+      },
+      {
+        "url": "https://startale.com/en/blog/sbi-startale-tokenized-stocks-rwa-platform",
+        "status": 308,
+        "method": "HEAD",
+        "contentVerified": false,
+        "recheckStatus": 308,
+        "redirectLocation": "/en/news/sbi-startale-tokenized-stocks-rwa-platform"
+      },
+      {
+        "url": "https://startale.com/en/blog/strium-announcement",
+        "status": 308,
+        "method": "HEAD",
+        "contentVerified": false,
+        "recheckStatus": 308,
+        "redirectLocation": "/en/news/strium-announcement"
+      },
+      {
+        "url": "https://startale.com/en/career/4016929008",
+        "status": 200,
+        "finalUrl": "https://startale.com/en/career/4016929008",
+        "method": "HEAD",
+        "contentVerified": false
+      },
+      {
+        "url": "https://startale.com/ja/career/4922565008",
+        "status": 200,
+        "finalUrl": "https://startale.com/ja/career/4922565008",
+        "method": "HEAD",
+        "contentVerified": false
+      },
+      {
+        "url": "https://strium.org/",
+        "status": 200,
+        "finalUrl": "https://strium.org/",
+        "method": "HEAD",
+        "contentVerified": false
+      },
+      {
+        "url": "https://strium.org/privacy-policy",
+        "status": 200,
+        "finalUrl": "https://strium.org/privacy-policy",
+        "method": "HEAD",
+        "contentVerified": false
+      },
+      {
+        "url": "https://www.fsa.go.jp/en/policy/marketentry/guidebook/reference1.html",
+        "status": 200,
+        "finalUrl": "https://www.fsa.go.jp/en/policy/marketentry/guidebook/reference1.html",
+        "method": "HEAD",
+        "contentVerified": false
+      },
+      {
+        "url": "https://www.sbigroup.co.jp/english/business/financialservice/pts.html",
+        "status": 200,
+        "finalUrl": "https://www.sbigroup.co.jp/english/business/financialservice/pts.html",
+        "method": "HEAD",
+        "contentVerified": false
+      },
+      {
+        "url": "https://www.sbigroup.co.jp/investors/library/presentation/pdf/presen260501.pdf#page=103",
+        "status": 200,
+        "finalUrl": "https://www.sbigroup.co.jp/investors/library/presentation/pdf/presen260501.pdf#page=103",
+        "method": "HEAD",
+        "contentVerified": false
+      },
+      {
+        "url": "https://www.sbigroup.co.jp/investors/share/pdf/28th_convocation_notice.pdf",
+        "status": 200,
+        "finalUrl": "https://www.sbigroup.co.jp/investors/share/pdf/28th_convocation_notice.pdf",
+        "method": "HEAD",
+        "contentVerified": false
+      },
+      {
+        "url": "https://www.sbigroup.co.jp/news/2025/0822_15682.html",
+        "status": 200,
+        "finalUrl": "https://www.sbigroup.co.jp/news/2025/0822_15682.html",
+        "method": "HEAD",
+        "contentVerified": false
+      },
+      {
+        "url": "https://www.sbigroup.co.jp/news/2026/0205_16088.html",
+        "status": 200,
+        "finalUrl": "https://www.sbigroup.co.jp/news/2026/0205_16088.html",
+        "method": "HEAD",
+        "contentVerified": false
+      },
+      {
+        "url": "https://www.sbigroup.co.jp/news/2026/0326_16202.html",
+        "status": 200,
+        "finalUrl": "https://www.sbigroup.co.jp/news/2026/0326_16202.html",
+        "method": "HEAD",
+        "contentVerified": false
+      },
+      {
+        "url": "https://www.sbigroup.co.jp/news/2026/1030_16698.html",
+        "status": 200,
+        "finalUrl": "https://www.sbigroup.co.jp/news/2026/1030_16698.html",
+        "method": "HEAD",
+        "contentVerified": false
+      },
+      {
+        "url": "https://www.startale.com/en/blog/cb-insights-fintech-100",
+        "status": 308,
+        "method": "HEAD",
+        "contentVerified": false,
+        "recheckStatus": 308,
+        "redirectLocation": "/en/news/cb-insights-fintech-100"
+      }
+    ],
+    "limit": "308 responses are redirects, not missing pages; Python client did not follow them. Current February destination GET/read separately; other redirect destination bodies not reverified."
+  },
+  "openGates": [
+    "Independent editorial/research review",
+    "Versioned deployment and control evidence",
+    "Current entity/ownership/permission and product/cash/failure documents",
+    "Independent repeat-use corroboration",
+    "Rights/retention clearance and final publication/source register review",
+    "Exact signed text/date and publication approval"
+  ],
+  "searchLimits": "Scoped official-site searches only; unrelated look-alike networks and third-party reposts excluded. No guessed RPC, signup, transaction, paid lookup or outreach.",
+  "publicationLimits": "Placeholder publication date is unchanged; no signed position. Original Records 003/004/005 and their source cut-offs are unchanged."
+}
