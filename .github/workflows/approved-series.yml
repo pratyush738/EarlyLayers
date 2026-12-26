@@ -1,0 +1,123 @@
+name: EarlyLayers approved six Notes
+on:
+  push:
+    branches: [ops/approved-six-notes]
+  schedule:
+    - cron: '30 3 28-31 12 *'
+    - cron: '30 3 1-2 1 *'
+permissions:
+  contents: read
+  pull-requests: read
+  statuses: read
+env:
+  GH_REPO: pratyush738/EarlyLayers
+  TZ: Asia/Kolkata
+concurrency: approved-series-${{ github.event_name }}
+jobs:
+  select:
+    runs-on: ubuntu-latest
+    outputs:
+      dates: ${{ steps.plan.outputs.dates }}
+    steps:
+      - id: plan
+        run: |
+          dates='["2026-12-28","2026-12-29","2026-12-30","2026-12-31","2027-01-01","2027-01-02"]'
+          if [[ "$GITHUB_EVENT_NAME" == schedule ]]; then
+            dates=$(jq -c --arg day "$(date +%F)" 'map(select(.==$day))' <<< "$dates")
+          fi
+          echo "dates=$dates" >> "$GITHUB_OUTPUT"
+
+  verify:
+    needs: select
+    if: needs.select.outputs.dates != '[]'
+    strategy:
+      fail-fast: false
+      matrix:
+        day: ${{ fromJSON(needs.select.outputs.dates) }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      DAY: ${{ matrix.day }}
+    outputs:
+      day: ${{ steps.final.outputs.day }}
+      head: ${{ steps.final.outputs.head }}
+      pr: ${{ steps.final.outputs.pr }}
+      page: ${{ steps.final.outputs.page }}
+      rss: ${{ steps.final.outputs.rss }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Confirm exact pull request and reviewed Vercel preview
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          note=$(jq -ce --arg d "$DAY" '.notes[$d]' .github/series.json)
+          pr=$(jq -r .pr <<< "$note")
+          head=$(jq -r .head <<< "$note")
+          gh api "repos/$GH_REPO/pulls/$pr" | jq -e --arg head "$head" --arg event "$GITHUB_EVENT_NAME" '
+            .state=="open" and .base.ref=="main" and .head.sha==$head and .changed_files==1 and
+            ($event=="push" or .draft==false)'
+          gh api "repos/$GH_REPO/commits/$head/status" | jq -e --arg url "$(jq -r .preview <<< "$note")" '
+            .statuses[] | select(.context=="Vercel" and .state=="success" and .target_url==$url)' >/dev/null
+      - name: Stage only the approved Note and match cited documents
+        run: |
+          python3 .github/series.py stage "$DAY"
+          python3 .github/series.py before "$DAY"
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version: 24
+      - name: Run tests and site audit
+        working-directory: earlylayers
+        run: |
+          npm ci --ignore-scripts --no-audit
+          npm test
+          npm run build
+      - name: Verify page and RSS, then fetch every citation again
+        id: final
+        run: python3 .github/series.py after "$DAY"
+
+  release:
+    if: github.event_name == 'schedule' && github.ref == 'refs/heads/main' && needs.verify.result == 'success'
+    needs: verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      contents: write
+      statuses: read
+      pull-requests: read
+      issues: write
+    env:
+      DAY: ${{ needs.verify.outputs.day }}
+      PR: ${{ needs.verify.outputs.pr }}
+      APPROVED: ${{ needs.verify.outputs.head }}
+      PAGE: ${{ needs.verify.outputs.page }}
+      RSS: ${{ needs.verify.outputs.rss }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Publish once and check production against the tested build
+        run: |
+          set -euo pipefail
+          test "$DAY" = "$(date +%F)"
+          test "$(date +%H%M)" -ge 0900
+          test "$(gh api "repos/$GH_REPO/git/ref/heads/main" --jq .object.sha)" = "$GITHUB_SHA"
+          gh api "repos/$GH_REPO/pulls/$PR" | jq -e --arg head "$APPROVED" '
+            .state=="open" and .base.ref=="main" and .head.sha==$head and .changed_files==1 and .draft==false'
+          merged=$(gh api --method PUT "repos/$GH_REPO/pulls/$PR/merge" -f sha="$APPROVED" -f merge_method=squash | jq -er 'select(.merged).sha')
+          echo "Merged as $merged"
+          page="https://earlylayers.xyz/notes/$DAY/"
+          for attempt in {1..25}; do
+            if curl -fsS --max-time 12 "$page" -o note &&
+               curl -fsS --max-time 12 https://earlylayers.xyz/rss.xml -o rss &&
+               echo "$PAGE  note" | sha256sum -c - &&
+               echo "$RSS  rss" | sha256sum -c - &&
+               gh api "repos/$GH_REPO/commits/$merged/status" | jq -e '.statuses[] | select(.context=="Vercel" and .state=="success")' >/dev/null; then
+              gh issue comment 11 --body "$DAY · [Note]($page) and [RSS](https://earlylayers.xyz/rss.xml) match tested output. PR #$PR at $merged. [Hosted checks](https://github.com/$GH_REPO/actions/runs/$GITHUB_RUN_ID)."
+              exit 0
+            fi
+            sleep 15
+          done
+          echo "::error::Merged $merged. Live verification incomplete. Inspect deployment, do not publish again."
+          exit 1
