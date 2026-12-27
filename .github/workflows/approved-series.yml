@@ -61,7 +61,8 @@ jobs:
       fail-fast: false
       matrix:
         day: ${{ fromJSON(needs.select.outputs.dates) }}
-    runs-on: ubuntu-latest
+    # A distinct hosted pool for the cross-market audit. Same source, TLS and hash checks.
+    runs-on: ${{ matrix.day == '2027-01-02' && 'ubuntu-24.04-arm' || 'ubuntu-latest' }}
     timeout-minutes: 15
     env:
       DAY: ${{ matrix.day }}
