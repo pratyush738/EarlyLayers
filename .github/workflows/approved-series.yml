@@ -1,10 +1,19 @@
 name: EarlyLayers approved six Notes
 on:
   push:
-    branches: [ops/approved-six-notes]
+    branches: [ops/approved-six-notes, fix/series-timing]
+  workflow_dispatch:
+    inputs:
+      day:
+        description: Release only on this IST date, following a hosted wait timer
+        required: true
+        type: choice
+        options: ['2026-12-28','2026-12-29','2026-12-30','2026-12-31','2027-01-01','2027-01-02']
   schedule:
     - cron: '30 3 28-31 12 *'
     - cron: '30 3 1-2 1 *'
+    - cron: '51 3,5,8 28-31 12 *'
+    - cron: '51 3,5,8 1-2 1 *'
 permissions:
   contents: read
   pull-requests: read
@@ -12,9 +21,16 @@ permissions:
 env:
   GH_REPO: pratyush738/EarlyLayers
   TZ: Asia/Kolkata
-concurrency: approved-series-${{ github.event_name }}
+concurrency:
+  group: approved-series-${{ inputs.day || github.event_name }}
+  cancel-in-progress: false
 jobs:
   select:
+    if: github.event_name == 'push' || github.ref == 'refs/heads/main'
+    environment: ${{ github.event_name == 'workflow_dispatch' && format('Note-{0}', inputs.day) || 'Note-checks' }}
+    env:
+      TARGET: ${{ inputs.day }}
+      GH_TOKEN: ${{ github.token }}
     runs-on: ubuntu-latest
     outputs:
       dates: ${{ steps.plan.outputs.dates }}
@@ -22,8 +38,19 @@ jobs:
       - id: plan
         run: |
           dates='["2026-12-28","2026-12-29","2026-12-30","2026-12-31","2027-01-01","2027-01-02"]'
-          if [[ "$GITHUB_EVENT_NAME" == schedule ]]; then
+          if [[ "$GITHUB_EVENT_NAME" != push ]]; then
+            if [[ "$GITHUB_EVENT_NAME" == workflow_dispatch ]]; then
+              [[ "$TARGET" == "$(date +%F)" ]]
+              wait_for=$(( $(date -d "$TARGET 08:55:00" +%s) - $(date +%s) ))
+              (( wait_for <= 900 ))
+              if (( wait_for > 0 )); then sleep "$wait_for"; fi
+            fi
             dates=$(jq -c --arg day "$(date +%F)" 'map(select(.==$day))' <<< "$dates")
+          fi
+          if [[ "$GITHUB_EVENT_NAME" != push && "$dates" != '[]' ]]; then
+            if gh api "repos/$GH_REPO/contents/earlylayers/src/content/notes/$(date +%F).md?ref=main" --silent 2>/dev/null; then
+              dates='[]'
+            fi
           fi
           echo "dates=$dates" >> "$GITHUB_OUTPUT"
 
@@ -34,7 +61,8 @@ jobs:
       fail-fast: false
       matrix:
         day: ${{ fromJSON(needs.select.outputs.dates) }}
-    runs-on: ubuntu-latest
+    # A distinct hosted pool for the cross-market audit. Same source, TLS and hash checks.
+    runs-on: ${{ matrix.day == '2027-01-02' && 'ubuntu-24.04-arm' || 'ubuntu-latest' }}
     timeout-minutes: 15
     env:
       DAY: ${{ matrix.day }}
@@ -44,9 +72,11 @@ jobs:
       pr: ${{ steps.final.outputs.pr }}
       page: ${{ steps.final.outputs.page }}
       rss: ${{ steps.final.outputs.rss }}
+      base: ${{ steps.final.outputs.base }}
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
+          ref: ${{ github.event_name == 'push' && github.sha || 'main' }}
           fetch-depth: 0
           persist-credentials: false
       - name: Confirm exact pull request and reviewed Vercel preview
@@ -77,13 +107,15 @@ jobs:
           npm run build
       - name: Verify page and RSS, then fetch every citation again
         id: final
-        run: python3 .github/series.py after "$DAY"
+        run: |
+          python3 .github/series.py after "$DAY"
+          echo "base=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
 
   release:
-    if: github.event_name == 'schedule' && github.ref == 'refs/heads/main' && needs.verify.result == 'success'
+    if: (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') && github.ref == 'refs/heads/main' && needs.verify.result == 'success'
     needs: verify
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 24
     permissions:
       contents: write
       statuses: read
@@ -91,6 +123,7 @@ jobs:
       issues: write
     env:
       DAY: ${{ needs.verify.outputs.day }}
+      TESTED_BASE: ${{ needs.verify.outputs.base }}
       PR: ${{ needs.verify.outputs.pr }}
       APPROVED: ${{ needs.verify.outputs.head }}
       PAGE: ${{ needs.verify.outputs.page }}
@@ -101,8 +134,11 @@ jobs:
         run: |
           set -euo pipefail
           test "$DAY" = "$(date +%F)"
+          remaining=$(( $(date -d "$DAY 09:00:00" +%s) - $(date +%s) ))
+          (( remaining <= 600 ))
+          if (( remaining > 0 )); then sleep "$remaining"; fi
           test "$(date +%H%M)" -ge 0900
-          test "$(gh api "repos/$GH_REPO/git/ref/heads/main" --jq .object.sha)" = "$GITHUB_SHA"
+          test "$(gh api "repos/$GH_REPO/git/ref/heads/main" --jq .object.sha)" = "$TESTED_BASE"
           gh api "repos/$GH_REPO/pulls/$PR" | jq -e --arg head "$APPROVED" '
             .state=="open" and .base.ref=="main" and .head.sha==$head and .changed_files==1 and .draft==false'
           merged=$(gh api --method PUT "repos/$GH_REPO/pulls/$PR/merge" -f sha="$APPROVED" -f merge_method=squash | jq -er 'select(.merged).sha')
