@@ -34,10 +34,19 @@ def stage(day):
     # Allow prior approved editions even when another date was held.
     previous = {'2026-12-27': FIRST}
     previous.update({d: n['head'] for d, n in NOTES.items() if d < day})
-    allowed = {note_path(d): sha for d, sha in previous.items()}
+    allowed = {note_path(d): git('rev-parse', sha+':'+note_path(d)).strip()
+               for d, sha in previous.items()}
+    # Retain the original approved head; pin only a separately approved published correction.
+    if '2026-12-28' in previous:
+        corrected = NOTES['2026-12-28']['published_blob']
+        require(re.fullmatch(r'[0-9a-f]{40}', corrected), 'Invalid published correction pin')
+        allowed[note_path('2026-12-28')] = corrected.encode()
+        log_blob = NOTES['2026-12-28']['correction_log_blob']
+        require(re.fullmatch(r'[0-9a-f]{40}', log_blob), 'Invalid correction log pin')
+        allowed['earlylayers/src/pages/disclosure.astro'] = log_blob.encode()
     for path in git('diff', '--name-only', BASE, 'HEAD', '--', 'earlylayers').decode().splitlines():
         require(path in allowed, 'Unreviewed website change: ' + path)
-        require(git('rev-parse', 'HEAD:'+path) == git('rev-parse', allowed[path]+':'+path),
+        require(git('rev-parse', 'HEAD:'+path).strip() == allowed[path],
                 'Changed earlier Note: ' + path)
     note = NOTES[day]
     path = note_path(day)
